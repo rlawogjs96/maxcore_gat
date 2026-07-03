@@ -1,0 +1,42 @@
+{
+  "total_rows": 55000,
+  "by_source": {
+    "jn_additive": 40000,
+    "synth_macrolactone": 7600,
+    "synth_polyether": 7400
+  },
+  "by_regime": {
+    "additive": 40000,
+    "topological": 15000
+  },
+  "by_split": {
+    "train": 50600,
+    "val": 4400
+  },
+  "by_regime_split": {
+    "additive|train": 36800,
+    "additive|val": 3200,
+    "topological|train": 13800,
+    "topological|val": 1200
+  },
+  "leakage_dropped_total": 0,
+  "median_keep_fraction": 0.8974358974358975,
+  "median_cut_bonds_topological": 1.0,
+  "roundtrip_pass_rate": 0.9762384397033239,
+  "additive_detail": {
+    "candidates_scanned": 40103,
+    "kept": 40000,
+    "parse_fail": 0,
+    "mcs_below_60pct": 103,
+    "leak_dropped": 0
+  },
+  "topological_detail": {
+    "kept": 15000,
+    "macrolactone": 7600,
+    "polyether": 7400,
+    "geometrically_valid_sites": 21323,
+    "discarded_sites": 519,
+    "leak_dropped": 0,
+    "roundtrip_pass_rate": 0.9762384397033239
+  }
+}
