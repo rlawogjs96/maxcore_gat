@@ -1,0 +1,16 @@
+{
+  "catalog_parquet": "/data/lukecarlate/MaxCore_GAT/PolyketideClassifier/data/library_a/augmentations/jn/redox_hydroxylation_enriched_v1/catalog.parquet",
+  "n_triplets": 1022,
+  "n_components": 200,
+  "split_counts": {
+    "train": 772,
+    "val": 151,
+    "test": 99
+  },
+  "ratios": [
+    0.75,
+    0.15,
+    0.1
+  ],
+  "class_stratified_split": true
+}

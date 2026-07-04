@@ -1,0 +1,100 @@
+{
+  "name": "test_pksdecomposer",
+  "pks_smiles": "COC(C(O)C(C)C(O)C1CCCCC1)C(O)C(C)C1OC(=O)C1C",
+  "aug_smiles": "COC(C(O)C(C)C1OC(=O)C1C)C(OC1OC(C)CC(N(C)C)C1O)C(C)C(O)C1CCCC(C)C1",
+  "figure": "data/case_study/de_novo_forward/test_pksdecomposer.png",
+  "caption": [
+    "Post-PKS tailoring: c methylation \u2192 glycosylation",
+    "Highlight: 2 core attachment site(s) | 14 product atom(s) in tailoring decoration + interface",
+    "",
+    "Sequence:",
+    "  (1) PKS core \u2014 25 heavy atoms; green = reactive site for tailoring",
+    "  (2) C-methylation",
+    "  (3) O-glycosidic sugar attachment",
+    "  \u2192 final product (+12 tailoring atoms vs core)",
+    "",
+    "Training generator: 02d_generate_stacked_augmentations.py",
+    "Enzyme family: multi-enzyme tailoring cascade",
+    "JN3604IMT rule origin (cofactor-matched from tailoring rules TSV):",
+    "  \u2022 rule0011_01, cofactor METHYL_DONOR_CoF \u2014 enzymes: A8IFQ7, F2YP45, F2YP46, I6ZPR8, O04854",
+    "  \u2022 rule0009_01, cofactor GLUCOSYL_DONOR_CoF \u2014 enzymes: A0A0H3M5A8, A0QZ12, A2DSR8, A2DZE8, A2E3C6",
+    "  \u2022 rule0008_02, cofactor GLUCOSYL_ACCEPTOR_CoF \u2014 enzymes: B1NYI6, B1NYI7, B1NYI9, B1NYJ0, C7F8A4",
+    "Note: Each step maps to a JN cofactor class; order encoded in tailoring_class"
+  ],
+  "core_atoms": 25,
+  "aug_atoms": 37,
+  "pks_labeled_atoms": 25,
+  "tailoring_atoms": 12,
+  "highlight_core_atoms": 2,
+  "highlight_aug_atoms": 14,
+  "source": "stacked",
+  "tailoring_class": "c_methylation+glycosylation",
+  "n_added_atoms": 12,
+  "triplet_id": 5472756,
+  "labeling": "Green = tailoring decoration + PKS attachment site (not full PKS backbone)",
+  "generator": "02d_generate_stacked_augmentations.py",
+  "mechanism": "Sequential post-PKS tailoring (composed single-step edits)",
+  "enzyme_family": "multi-enzyme tailoring cascade",
+  "jn_note": "Each step maps to a JN cofactor class; order encoded in tailoring_class",
+  "jn_cofactor_analog": [
+    "METHYL_DONOR_CoF",
+    "GLUCOSYL_DONOR_CoF",
+    "GLUCOSYL_ACCEPTOR_CoF"
+  ],
+  "jn_rule_samples": [
+    {
+      "rule": "rule0011_01",
+      "enzymes": [
+        "A8IFQ7",
+        "F2YP45",
+        "F2YP46",
+        "I6ZPR8",
+        "O04854",
+        "O04899",
+        "O24144",
+        "O24149"
+      ],
+      "cofactor": "METHYL_DONOR_CoF"
+    },
+    {
+      "rule": "rule0009_01",
+      "enzymes": [
+        "A0A0H3M5A8",
+        "A0QZ12",
+        "A2DSR8",
+        "A2DZE8",
+        "A2E3C6",
+        "A2EK20",
+        "A2ELE6",
+        "A5GFZ5"
+      ],
+      "cofactor": "GLUCOSYL_DONOR_CoF"
+    },
+    {
+      "rule": "rule0008_02",
+      "enzymes": [
+        "B1NYI6",
+        "B1NYI7",
+        "B1NYI9",
+        "B1NYJ0",
+        "C7F8A4",
+        "C9WPJ9",
+        "C9WPK1",
+        "P19449"
+      ],
+      "cofactor": "GLUCOSYL_ACCEPTOR_CoF"
+    }
+  ],
+  "sample_uniprot_ids": [
+    "A8IFQ7",
+    "F2YP45",
+    "F2YP46",
+    "I6ZPR8",
+    "O04854",
+    "O04899",
+    "O24144",
+    "O24149",
+    "A0A0H3M5A8",
+    "A0QZ12"
+  ]
+}

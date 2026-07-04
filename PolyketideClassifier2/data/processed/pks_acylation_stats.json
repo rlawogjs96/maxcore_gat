@@ -1,0 +1,38 @@
+{
+  "inputs": [
+    "../data/processed/pks_products_tier_b_4_12ext_no_stereo_mal_mmal_mxmal_emal_allylmal_hmal_SMILES.txt"
+  ],
+  "output": "../data/processed/pks_acylation_augmentations.parquet",
+  "acyl_fragments": [
+    [
+      "acetate",
+      "CC(=O)O"
+    ],
+    [
+      "propionate",
+      "CCC(=O)O"
+    ],
+    [
+      "malonate_methyl",
+      "COC(=O)CC(=O)O"
+    ],
+    [
+      "maleamate",
+      "NC(=O)C=CC(=O)O"
+    ]
+  ],
+  "max_augs": 4,
+  "seed": 0,
+  "this_run": {
+    "cores_processed": 96778,
+    "cores_skipped": 2646,
+    "augmentations_generated": 376528,
+    "class_counts": {
+      "acetate": 94132,
+      "propionate": 94132,
+      "maleamate": 94132,
+      "malonate_methyl": 94132
+    }
+  },
+  "cumulative_total_rows": 377276
+}

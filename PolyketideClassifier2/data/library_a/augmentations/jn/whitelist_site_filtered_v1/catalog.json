@@ -1,0 +1,18 @@
+{
+  "catalog_parquet": "/data/lukecarlate/MaxCore_GAT/PolyketideClassifier/data/library_a/augmentations/jn/whitelist_site_filtered_v1/catalog.parquet",
+  "n_rows": 300,
+  "n_unique_cores": 50,
+  "n_unique_triplets": 300,
+  "by_source": [
+    {
+      "id": "whitelist_site_filtered_v1",
+      "rows_in_filtered": 300,
+      "rows_in_catalog": 300,
+      "row_fraction": 1.0,
+      "oversample_factor": 1
+    }
+  ],
+  "source_counts": {
+    "synthetic_JN_tailoring": 300
+  }
+}

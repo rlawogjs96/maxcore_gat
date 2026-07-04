@@ -1,0 +1,338 @@
+[
+  {
+    "pks_smiles": "CC1OC(=O)C1C",
+    "reason": "no_tailoring_kept"
+  },
+  {
+    "pks_smiles": "CC1CC(=O)O1",
+    "reason": "no_tailoring_kept"
+  },
+  {
+    "pks_smiles": "O=C1COC(=O)C1",
+    "reason": "no_tailoring_kept"
+  },
+  {
+    "pks_smiles": "O=C1CCCO1",
+    "reason": "no_tailoring_kept"
+  },
+  {
+    "pks_smiles": "CC1C(=O)COC1=O",
+    "reason": "no_tailoring_kept"
+  },
+  {
+    "pks_smiles": "CC1=CCOC1=O",
+    "reason": "no_tailoring_kept"
+  },
+  {
+    "pks_smiles": "O=C1C=CCO1",
+    "reason": "no_tailoring_kept"
+  },
+  {
+    "pks_smiles": "CC1CCOC1=O",
+    "reason": "no_tailoring_kept"
+  },
+  {
+    "pks_smiles": "O=C1CC(=O)C2CCCC2C(=O)O1",
+    "reason": "no_tailoring_kept"
+  },
+  {
+    "pks_smiles": "O=C1CCC2CCCC2C(=O)O1",
+    "reason": "no_tailoring_kept"
+  },
+  {
+    "pks_smiles": "CC1C(=O)OC(=O)C2CCCC2C1=O",
+    "reason": "no_tailoring_kept"
+  },
+  {
+    "pks_smiles": "CC1=CC2CCCC2C(=O)OC1=O",
+    "reason": "no_tailoring_kept"
+  },
+  {
+    "pks_smiles": "O=C1C=CC2CCCC2C(=O)O1",
+    "reason": "no_tailoring_kept"
+  },
+  {
+    "pks_smiles": "CC1CC2CCCC2C(=O)OC1=O",
+    "reason": "no_tailoring_kept"
+  },
+  {
+    "pks_smiles": "O=C1CCC=C1C(=O)C1OC1=O",
+    "reason": "no_tailoring_kept"
+  },
+  {
+    "pks_smiles": "CC1C(=O)OC1C1=CCCC1=O",
+    "reason": "no_tailoring_kept"
+  },
+  {
+    "pks_smiles": "O=C1CCC=C1CC1OC1=O",
+    "reason": "no_tailoring_kept"
+  },
+  {
+    "pks_smiles": "O=C1CC(C2=CCCC2=O)O1",
+    "reason": "no_tailoring_kept"
+  },
+  {
+    "pks_smiles": "O=C1OC1C(=O)c1ccc[nH]1",
+    "reason": "no_tailoring_kept"
+  },
+  {
+    "pks_smiles": "CC1C(=O)OC1c1ccc[nH]1",
+    "reason": "no_tailoring_kept"
+  },
+  {
+    "pks_smiles": "O=C1OC1Cc1ccc[nH]1",
+    "reason": "no_tailoring_kept"
+  },
+  {
+    "pks_smiles": "O=C1CC(c2ccc[nH]2)O1",
+    "reason": "no_tailoring_kept"
+  },
+  {
+    "pks_smiles": "O=C1OC1C(=O)c1c[nH]c(Cl)c1Cl",
+    "reason": "no_tailoring_kept"
+  },
+  {
+    "pks_smiles": "CC1C(=O)OC1c1c[nH]c(Cl)c1Cl",
+    "reason": "no_tailoring_kept"
+  },
+  {
+    "pks_smiles": "O=C1OC1Cc1c[nH]c(Cl)c1Cl",
+    "reason": "no_tailoring_kept"
+  },
+  {
+    "pks_smiles": "O=C1CC(c2c[nH]c(Cl)c2Cl)O1",
+    "reason": "no_tailoring_kept"
+  },
+  {
+    "pks_smiles": "Cc1nc(C(=O)C2OC2=O)cs1",
+    "reason": "no_tailoring_kept"
+  },
+  {
+    "pks_smiles": "Cc1nc(C2OC(=O)C2C)cs1",
+    "reason": "no_tailoring_kept"
+  },
+  {
+    "pks_smiles": "Cc1nc(CC2OC2=O)cs1",
+    "reason": "no_tailoring_kept"
+  },
+  {
+    "pks_smiles": "Cc1nc(C2CC(=O)O2)cs1",
+    "reason": "no_tailoring_kept"
+  },
+  {
+    "pks_smiles": "CC1CNC(=O)C(C)NC(=O)CC1=O",
+    "reason": "no_tailoring_kept"
+  },
+  {
+    "pks_smiles": "CC1CCC(=O)NC(C)C(=O)NC1",
+    "reason": "no_tailoring_kept"
+  },
+  {
+    "pks_smiles": "CC1CNC(=O)C(C)NC(=O)C(C)C1=O",
+    "reason": "no_tailoring_kept"
+  },
+  {
+    "pks_smiles": "CC1=CC(C)CNC(=O)C(C)NC1=O",
+    "reason": "no_tailoring_kept"
+  },
+  {
+    "pks_smiles": "CC1C=CC(=O)NC(C)C(=O)NC1",
+    "reason": "no_tailoring_kept"
+  },
+  {
+    "pks_smiles": "CC1CNC(=O)C(C)NC(=O)C(C)C1",
+    "reason": "no_tailoring_kept"
+  },
+  {
+    "pks_smiles": "CC1OC(=O)CC(=O)C1C",
+    "reason": "no_tailoring_kept"
+  },
+  {
+    "pks_smiles": "CC1CCC(=O)OC1C",
+    "reason": "no_tailoring_kept"
+  },
+  {
+    "pks_smiles": "CC1C(=O)OC(C)C(C)C1=O",
+    "reason": "no_tailoring_kept"
+  },
+  {
+    "pks_smiles": "CC1=CC(C)C(C)OC1=O",
+    "reason": "no_tailoring_kept"
+  },
+  {
+    "pks_smiles": "CC1C=CC(=O)OC1C",
+    "reason": "no_tailoring_kept"
+  },
+  {
+    "pks_smiles": "CC1CC(C)C(C)OC1=O",
+    "reason": "no_tailoring_kept"
+  },
+  {
+    "pks_smiles": "CC1CC(=O)CC(=O)O1",
+    "reason": "no_tailoring_kept"
+  },
+  {
+    "pks_smiles": "CC1CCCC(=O)O1",
+    "reason": "no_tailoring_kept"
+  },
+  {
+    "pks_smiles": "CC1CC(=O)C(C)C(=O)O1",
+    "reason": "no_tailoring_kept"
+  },
+  {
+    "pks_smiles": "CC1=CCC(C)OC1=O",
+    "reason": "no_tailoring_kept"
+  },
+  {
+    "pks_smiles": "CC1CC=CC(=O)O1",
+    "reason": "no_tailoring_kept"
+  },
+  {
+    "pks_smiles": "CC1CCC(C)C(=O)O1",
+    "reason": "no_tailoring_kept"
+  },
+  {
+    "pks_smiles": "O=C1COC(=O)CC(=O)C1",
+    "reason": "no_tailoring_kept"
+  },
+  {
+    "pks_smiles": "O=C1CCCC(=O)OC1",
+    "reason": "no_tailoring_kept"
+  },
+  {
+    "pks_smiles": "CC1C(=O)CC(=O)COC1=O",
+    "reason": "no_tailoring_kept"
+  },
+  {
+    "pks_smiles": "CC1=CCC(=O)COC1=O",
+    "reason": "no_tailoring_kept"
+  },
+  {
+    "pks_smiles": "O=C1CC=CC(=O)OC1",
+    "reason": "no_tailoring_kept"
+  },
+  {
+    "pks_smiles": "CC1CCC(=O)COC1=O",
+    "reason": "no_tailoring_kept"
+  },
+  {
+    "pks_smiles": "O=C1CCCOC(=O)C1",
+    "reason": "no_tailoring_kept"
+  },
+  {
+    "pks_smiles": "O=C1CCCCCO1",
+    "reason": "no_tailoring_kept"
+  },
+  {
+    "pks_smiles": "CC1C(=O)CCCOC1=O",
+    "reason": "no_tailoring_kept"
+  },
+  {
+    "pks_smiles": "CC1=CCCCOC1=O",
+    "reason": "no_tailoring_kept"
+  },
+  {
+    "pks_smiles": "O=C1C=CCCCO1",
+    "reason": "no_tailoring_kept"
+  },
+  {
+    "pks_smiles": "CC1CCCCOC1=O",
+    "reason": "no_tailoring_kept"
+  },
+  {
+    "pks_smiles": "CC1C(=O)COC(=O)CC1=O",
+    "reason": "no_tailoring_kept"
+  },
+  {
+    "pks_smiles": "CC1CCC(=O)OCC1=O",
+    "reason": "no_tailoring_kept"
+  },
+  {
+    "pks_smiles": "CC1C(=O)COC(=O)C(C)C1=O",
+    "reason": "no_tailoring_kept"
+  },
+  {
+    "pks_smiles": "CC1=CC(C)C(=O)COC1=O",
+    "reason": "no_tailoring_kept"
+  },
+  {
+    "pks_smiles": "CC1C=CC(=O)OCC1=O",
+    "reason": "no_tailoring_kept"
+  },
+  {
+    "pks_smiles": "CC1CC(C)C(=O)OCC1=O",
+    "reason": "no_tailoring_kept"
+  },
+  {
+    "pks_smiles": "CC1=CCOC(=O)CC1=O",
+    "reason": "no_tailoring_kept"
+  },
+  {
+    "pks_smiles": "CC1=CCOC(=O)CC1",
+    "reason": "no_tailoring_kept"
+  },
+  {
+    "pks_smiles": "CC1=CCOC(=O)C(C)C1=O",
+    "reason": "no_tailoring_kept"
+  },
+  {
+    "pks_smiles": "CC1=CCOC(=O)C(C)=C1",
+    "reason": "no_tailoring_kept"
+  },
+  {
+    "pks_smiles": "CC1=CCOC(=O)C=C1",
+    "reason": "no_tailoring_kept"
+  },
+  {
+    "pks_smiles": "CC1=CCOC(=O)C(C)C1",
+    "reason": "no_tailoring_kept"
+  },
+  {
+    "pks_smiles": "O=C1C=CCOC(=O)C1",
+    "reason": "no_tailoring_kept"
+  },
+  {
+    "pks_smiles": "O=C1CCC=CCO1",
+    "reason": "no_tailoring_kept"
+  },
+  {
+    "pks_smiles": "CC1C(=O)C=CCOC1=O",
+    "reason": "no_tailoring_kept"
+  },
+  {
+    "pks_smiles": "CC1=CC=CCOC1=O",
+    "reason": "no_tailoring_kept"
+  },
+  {
+    "pks_smiles": "O=C1C=CC=CCO1",
+    "reason": "no_tailoring_kept"
+  },
+  {
+    "pks_smiles": "CC1CC=CCOC1=O",
+    "reason": "no_tailoring_kept"
+  },
+  {
+    "pks_smiles": "CC1CCOC(=O)CC1=O",
+    "reason": "no_tailoring_kept"
+  },
+  {
+    "pks_smiles": "CC1CCOC(=O)CC1",
+    "reason": "no_tailoring_kept"
+  },
+  {
+    "pks_smiles": "CC1CCOC(=O)C(C)C1=O",
+    "reason": "no_tailoring_kept"
+  },
+  {
+    "pks_smiles": "CC1=CC(C)CCOC1=O",
+    "reason": "no_tailoring_kept"
+  },
+  {
+    "pks_smiles": "CC1C=CC(=O)OCC1",
+    "reason": "no_tailoring_kept"
+  },
+  {
+    "pks_smiles": "CC1CCOC(=O)C(C)C1",
+    "reason": "no_tailoring_kept"
+  }
+]

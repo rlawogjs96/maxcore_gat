@@ -1,0 +1,677 @@
+[
+  {
+    "val_loss": 0.22267318861825125,
+    "atom_remove_f1": 0.9411398053576234,
+    "atom_remove_p": 0.9776901342123853,
+    "atom_remove_r": 0.9072238153762119,
+    "bond_cut_f1": 0.872702722976521,
+    "bond_cut_p": 0.8133957910927777,
+    "bond_cut_r": 0.941338295978639,
+    "epoch": 1,
+    "train_loss": 0.8916963908532505,
+    "sec": 103.2,
+    "combo": 1.8138425283341444,
+    "by_tailoring_class": {
+      "additive": {
+        "atom_remove_f1": 0.9475425735231193,
+        "bond_cut_f1": 0.880847071438145,
+        "bond_cut_p": 0.8597592883307169,
+        "bond_cut_r": 0.9029953283869195
+      },
+      "macrolactone": {
+        "atom_remove_f1": 0.0,
+        "bond_cut_f1": 0.9090909090909091,
+        "bond_cut_p": 0.8333333333333334,
+        "bond_cut_r": 1.0
+      },
+      "polyether_fused_or_shared": {
+        "atom_remove_f1": 0.0,
+        "bond_cut_f1": 0.8777385159010601,
+        "bond_cut_p": 0.7850821744627055,
+        "bond_cut_r": 0.9951923076923077
+      },
+      "polyether_multi": {
+        "atom_remove_f1": 0.0,
+        "bond_cut_f1": 0.8511806699615596,
+        "bond_cut_p": 0.7432270438743707,
+        "bond_cut_r": 0.9958239640218439
+      },
+      "polyether_single": {
+        "atom_remove_f1": 0.0,
+        "bond_cut_f1": 0.8791208791208792,
+        "bond_cut_p": 0.7843137254901961,
+        "bond_cut_r": 1.0
+      }
+    }
+  },
+  {
+    "val_loss": 0.16910075673035213,
+    "atom_remove_f1": 0.9573665973665975,
+    "atom_remove_p": 0.9719150133671028,
+    "atom_remove_r": 0.9432473030178888,
+    "bond_cut_f1": 0.8450704225352114,
+    "bond_cut_p": 0.7554507203876067,
+    "bond_cut_r": 0.9588154381422446,
+    "epoch": 2,
+    "train_loss": 0.8127156262606323,
+    "sec": 101.1,
+    "combo": 1.802437019901809,
+    "by_tailoring_class": {
+      "additive": {
+        "atom_remove_f1": 0.961310435048849,
+        "bond_cut_f1": 0.8520218854160116,
+        "bond_cut_p": 0.7855734663110286,
+        "bond_cut_r": 0.9307502061005771
+      },
+      "macrolactone": {
+        "atom_remove_f1": 0.0,
+        "bond_cut_f1": 0.8672086720867208,
+        "bond_cut_p": 0.7655502392344498,
+        "bond_cut_r": 1.0
+      },
+      "polyether_fused_or_shared": {
+        "atom_remove_f1": 0.0,
+        "bond_cut_f1": 0.8464673913043479,
+        "bond_cut_p": 0.7346698113207547,
+        "bond_cut_r": 0.9983974358974359
+      },
+      "polyether_multi": {
+        "atom_remove_f1": 0.0,
+        "bond_cut_f1": 0.8308843173924659,
+        "bond_cut_p": 0.7111822547450263,
+        "bond_cut_r": 0.9990362993896563
+      },
+      "polyether_single": {
+        "atom_remove_f1": 0.0,
+        "bond_cut_f1": 0.8327137546468402,
+        "bond_cut_p": 0.7133757961783439,
+        "bond_cut_r": 1.0
+      }
+    }
+  },
+  {
+    "val_loss": 0.14926249606268746,
+    "atom_remove_f1": 0.9600288780596166,
+    "atom_remove_p": 0.9763357054105953,
+    "atom_remove_r": 0.9442578178342209,
+    "bond_cut_f1": 0.8207217694994179,
+    "bond_cut_p": 0.7114026236125126,
+    "bond_cut_r": 0.9697386519944979,
+    "epoch": 3,
+    "train_loss": 0.7977370188440054,
+    "sec": 95.3,
+    "combo": 1.7807506475590344,
+    "by_tailoring_class": {
+      "additive": {
+        "atom_remove_f1": 0.9635740363980937,
+        "bond_cut_f1": 0.8071220081727963,
+        "bond_cut_p": 0.7016849370686155,
+        "bond_cut_r": 0.9498488595768069
+      },
+      "macrolactone": {
+        "atom_remove_f1": 0.0,
+        "bond_cut_f1": 0.8719346049046321,
+        "bond_cut_p": 0.7729468599033816,
+        "bond_cut_r": 1.0
+      },
+      "polyether_fused_or_shared": {
+        "atom_remove_f1": 0.0,
+        "bond_cut_f1": 0.8497267759562842,
+        "bond_cut_p": 0.7404761904761905,
+        "bond_cut_r": 0.9967948717948718
+      },
+      "polyether_multi": {
+        "atom_remove_f1": 0.0,
+        "bond_cut_f1": 0.8443357783211085,
+        "bond_cut_p": 0.7314662273476112,
+        "bond_cut_r": 0.9983938323160938
+      },
+      "polyether_single": {
+        "atom_remove_f1": 0.0,
+        "bond_cut_f1": 0.7892882311486963,
+        "bond_cut_p": 0.6519208381839348,
+        "bond_cut_r": 1.0
+      }
+    }
+  },
+  {
+    "val_loss": 0.153721130830901,
+    "atom_remove_f1": 0.960917563519361,
+    "atom_remove_p": 0.9761616275465638,
+    "atom_remove_r": 0.9461422914106241,
+    "bond_cut_f1": 0.8756060549983345,
+    "bond_cut_p": 0.8068894952251023,
+    "bond_cut_r": 0.957116271543005,
+    "epoch": 4,
+    "train_loss": 0.7903512505958853,
+    "sec": 104.5,
+    "combo": 1.8365236185176954,
+    "by_tailoring_class": {
+      "additive": {
+        "atom_remove_f1": 0.963777994157741,
+        "bond_cut_f1": 0.8856843209229156,
+        "bond_cut_p": 0.8468287791426423,
+        "bond_cut_r": 0.9282769991755977
+      },
+      "macrolactone": {
+        "atom_remove_f1": 0.0,
+        "bond_cut_f1": 0.898876404494382,
+        "bond_cut_p": 0.8163265306122449,
+        "bond_cut_r": 1.0
+      },
+      "polyether_fused_or_shared": {
+        "atom_remove_f1": 0.0,
+        "bond_cut_f1": 0.8743859649122807,
+        "bond_cut_p": 0.7777777777777778,
+        "bond_cut_r": 0.9983974358974359
+      },
+      "polyether_multi": {
+        "atom_remove_f1": 0.0,
+        "bond_cut_f1": 0.8538059906567738,
+        "bond_cut_p": 0.7459783913565426,
+        "bond_cut_r": 0.9980725987793125
+      },
+      "polyether_single": {
+        "atom_remove_f1": 0.0,
+        "bond_cut_f1": 0.8756841282251759,
+        "bond_cut_p": 0.7788595271210014,
+        "bond_cut_r": 1.0
+      }
+    }
+  },
+  {
+    "val_loss": 0.14942932179995946,
+    "atom_remove_f1": 0.9617954476142948,
+    "atom_remove_p": 0.9765785547391831,
+    "atom_remove_r": 0.9474532295507305,
+    "bond_cut_f1": 0.869654590169952,
+    "bond_cut_p": 0.7958882020962107,
+    "bond_cut_r": 0.958491787361437,
+    "epoch": 5,
+    "train_loss": 0.7834824583461697,
+    "sec": 103.5,
+    "combo": 1.8314500377842466,
+    "by_tailoring_class": {
+      "additive": {
+        "atom_remove_f1": 0.9644962188612098,
+        "bond_cut_f1": 0.8586612678729596,
+        "bond_cut_p": 0.7957317073170732,
+        "bond_cut_r": 0.93239901071723
+      },
+      "macrolactone": {
+        "atom_remove_f1": 0.0,
+        "bond_cut_f1": 0.898876404494382,
+        "bond_cut_p": 0.8163265306122449,
+        "bond_cut_r": 1.0
+      },
+      "polyether_fused_or_shared": {
+        "atom_remove_f1": 0.0,
+        "bond_cut_f1": 0.8935251798561152,
+        "bond_cut_p": 0.8107049608355091,
+        "bond_cut_r": 0.9951923076923077
+      },
+      "polyether_multi": {
+        "atom_remove_f1": 0.0,
+        "bond_cut_f1": 0.8792393926493544,
+        "bond_cut_p": 0.7874936451448907,
+        "bond_cut_r": 0.9951814969482814
+      },
+      "polyether_single": {
+        "atom_remove_f1": 0.0,
+        "bond_cut_f1": 0.8931419457735248,
+        "bond_cut_p": 0.8069164265129684,
+        "bond_cut_r": 1.0
+      }
+    }
+  },
+  {
+    "val_loss": 0.14555877613169807,
+    "atom_remove_f1": 0.9640396387493481,
+    "atom_remove_p": 0.9689871147531938,
+    "atom_remove_r": 0.9591424279666804,
+    "bond_cut_f1": 0.864216381284764,
+    "bond_cut_p": 0.7846580406654344,
+    "bond_cut_r": 0.9617282951695121,
+    "epoch": 6,
+    "train_loss": 0.7792688779992091,
+    "sec": 102.4,
+    "combo": 1.828256020034112,
+    "by_tailoring_class": {
+      "additive": {
+        "atom_remove_f1": 0.9680922911526746,
+        "bond_cut_f1": 0.8420468557336621,
+        "bond_cut_p": 0.7636993961082532,
+        "bond_cut_r": 0.9383072272602363
+      },
+      "macrolactone": {
+        "atom_remove_f1": 0.0,
+        "bond_cut_f1": 0.9090909090909091,
+        "bond_cut_p": 0.8333333333333334,
+        "bond_cut_r": 1.0
+      },
+      "polyether_fused_or_shared": {
+        "atom_remove_f1": 0.0,
+        "bond_cut_f1": 0.9023593466424683,
+        "bond_cut_p": 0.8248175182481752,
+        "bond_cut_r": 0.9959935897435898
+      },
+      "polyether_multi": {
+        "atom_remove_f1": 0.0,
+        "bond_cut_f1": 0.8962920046349943,
+        "bond_cut_p": 0.8161434977578476,
+        "bond_cut_r": 0.9938965628011565
+      },
+      "polyether_single": {
+        "atom_remove_f1": 0.0,
+        "bond_cut_f1": 0.877742946708464,
+        "bond_cut_p": 0.7821229050279329,
+        "bond_cut_r": 1.0
+      }
+    }
+  },
+  {
+    "val_loss": 0.14727724028485162,
+    "atom_remove_f1": 0.96258470272301,
+    "atom_remove_p": 0.9811652578430816,
+    "atom_remove_r": 0.9446947972142564,
+    "bond_cut_f1": 0.8642020231424205,
+    "bond_cut_p": 0.7852277987171857,
+    "bond_cut_r": 0.9608382555222914,
+    "epoch": 7,
+    "train_loss": 0.7776327845649739,
+    "sec": 108.2,
+    "combo": 1.8267867258654304,
+    "by_tailoring_class": {
+      "additive": {
+        "atom_remove_f1": 0.9652035605658956,
+        "bond_cut_f1": 0.8595438175270108,
+        "bond_cut_p": 0.7956486138729676,
+        "bond_cut_r": 0.9345974168727672
+      },
+      "macrolactone": {
+        "atom_remove_f1": 0.0,
+        "bond_cut_f1": 0.896358543417367,
+        "bond_cut_p": 0.8121827411167513,
+        "bond_cut_r": 1.0
+      },
+      "polyether_fused_or_shared": {
+        "atom_remove_f1": 0.0,
+        "bond_cut_f1": 0.873990873990874,
+        "bond_cut_p": 0.7776389756402249,
+        "bond_cut_r": 0.9975961538461539
+      },
+      "polyether_multi": {
+        "atom_remove_f1": 0.0,
+        "bond_cut_f1": 0.8671875000000001,
+        "bond_cut_p": 0.7664611590628854,
+        "bond_cut_r": 0.9983938323160938
+      },
+      "polyether_single": {
+        "atom_remove_f1": 0.0,
+        "bond_cut_f1": 0.8743169398907104,
+        "bond_cut_p": 0.7766990291262136,
+        "bond_cut_r": 1.0
+      }
+    }
+  },
+  {
+    "val_loss": 0.13598604900496347,
+    "atom_remove_f1": 0.9596338493407608,
+    "atom_remove_p": 0.9842094685768424,
+    "atom_remove_r": 0.9362556329373207,
+    "bond_cut_f1": 0.868764110407108,
+    "bond_cut_p": 0.7898430775342647,
+    "bond_cut_r": 0.9652075410631928,
+    "epoch": 8,
+    "train_loss": 0.7673038018804421,
+    "sec": 99.4,
+    "combo": 1.8283979597478688,
+    "by_tailoring_class": {
+      "additive": {
+        "atom_remove_f1": 0.9610597140454162,
+        "bond_cut_f1": 0.8492353414649249,
+        "bond_cut_p": 0.7729065704947594,
+        "bond_cut_r": 0.9422918384171476
+      },
+      "macrolactone": {
+        "atom_remove_f1": 0.0,
+        "bond_cut_f1": 0.9195402298850576,
+        "bond_cut_p": 0.851063829787234,
+        "bond_cut_r": 1.0
+      },
+      "polyether_fused_or_shared": {
+        "atom_remove_f1": 0.0,
+        "bond_cut_f1": 0.901918204849801,
+        "bond_cut_p": 0.8224422442244225,
+        "bond_cut_r": 0.9983974358974359
+      },
+      "polyether_multi": {
+        "atom_remove_f1": 0.0,
+        "bond_cut_f1": 0.8948126801152739,
+        "bond_cut_p": 0.8113404755683303,
+        "bond_cut_r": 0.9974301317057501
+      },
+      "polyether_single": {
+        "atom_remove_f1": 0.0,
+        "bond_cut_f1": 0.888888888888889,
+        "bond_cut_p": 0.8,
+        "bond_cut_r": 1.0
+      }
+    }
+  },
+  {
+    "val_loss": 0.13726187569754464,
+    "atom_remove_f1": 0.9597168993202227,
+    "atom_remove_p": 0.9836004472605293,
+    "atom_remove_r": 0.9369657244298785,
+    "bond_cut_f1": 0.8948638660532469,
+    "bond_cut_p": 0.8379829083974857,
+    "bond_cut_r": 0.9600291285702727,
+    "epoch": 9,
+    "train_loss": 0.7657171112761109,
+    "sec": 102.8,
+    "combo": 1.8545807653734696,
+    "by_tailoring_class": {
+      "additive": {
+        "atom_remove_f1": 0.9615729581254555,
+        "bond_cut_f1": 0.8798291593865267,
+        "bond_cut_p": 0.8315596330275229,
+        "bond_cut_r": 0.9340478153338829
+      },
+      "macrolactone": {
+        "atom_remove_f1": 0.0,
+        "bond_cut_f1": 0.9302325581395349,
+        "bond_cut_p": 0.8695652173913043,
+        "bond_cut_r": 1.0
+      },
+      "polyether_fused_or_shared": {
+        "atom_remove_f1": 0.0,
+        "bond_cut_f1": 0.9201773835920178,
+        "bond_cut_p": 0.8539094650205762,
+        "bond_cut_r": 0.9975961538461539
+      },
+      "polyether_multi": {
+        "atom_remove_f1": 0.0,
+        "bond_cut_f1": 0.9135620674422029,
+        "bond_cut_p": 0.8433931484502447,
+        "bond_cut_r": 0.9964664310954063
+      },
+      "polyether_single": {
+        "atom_remove_f1": 0.0,
+        "bond_cut_f1": 0.9150326797385622,
+        "bond_cut_p": 0.8433734939759037,
+        "bond_cut_r": 1.0
+      }
+    }
+  },
+  {
+    "val_loss": 0.13448989978858403,
+    "atom_remove_f1": 0.9612727653338916,
+    "atom_remove_p": 0.9828767123287672,
+    "atom_remove_r": 0.9405981155264236,
+    "bond_cut_f1": 0.8748991713720027,
+    "bond_cut_p": 0.7999329534026148,
+    "bond_cut_r": 0.9653693664535966,
+    "epoch": 10,
+    "train_loss": 0.7650596255632802,
+    "sec": 101.6,
+    "combo": 1.8361719367058944,
+    "by_tailoring_class": {
+      "additive": {
+        "atom_remove_f1": 0.9632084574401142,
+        "bond_cut_f1": 0.8563225564848334,
+        "bond_cut_p": 0.7845379688929551,
+        "bond_cut_r": 0.9425666391865897
+      },
+      "macrolactone": {
+        "atom_remove_f1": 0.0,
+        "bond_cut_f1": 0.9195402298850576,
+        "bond_cut_p": 0.851063829787234,
+        "bond_cut_r": 1.0
+      },
+      "polyether_fused_or_shared": {
+        "atom_remove_f1": 0.0,
+        "bond_cut_f1": 0.9067734887108522,
+        "bond_cut_p": 0.8311081441922563,
+        "bond_cut_r": 0.9975961538461539
+      },
+      "polyether_multi": {
+        "atom_remove_f1": 0.0,
+        "bond_cut_f1": 0.9014656798722972,
+        "bond_cut_p": 0.8221281101111699,
+        "bond_cut_r": 0.9977513652425313
+      },
+      "polyether_single": {
+        "atom_remove_f1": 0.0,
+        "bond_cut_f1": 0.8839779005524863,
+        "bond_cut_p": 0.7920792079207921,
+        "bond_cut_r": 1.0
+      }
+    }
+  },
+  {
+    "val_loss": 0.13241748643772944,
+    "atom_remove_f1": 0.9643165547786845,
+    "atom_remove_p": 0.9839411079214393,
+    "atom_remove_r": 0.9454595111293186,
+    "bond_cut_f1": 0.8726116976582764,
+    "bond_cut_p": 0.7954575729319302,
+    "bond_cut_r": 0.9663403187960191,
+    "epoch": 11,
+    "train_loss": 0.7645481468787487,
+    "sec": 105.3,
+    "combo": 1.836928252436961,
+    "by_tailoring_class": {
+      "additive": {
+        "atom_remove_f1": 0.9666592203730594,
+        "bond_cut_f1": 0.8496909765142151,
+        "bond_cut_p": 0.7721860256122219,
+        "bond_cut_r": 0.9444902445726848
+      },
+      "macrolactone": {
+        "atom_remove_f1": 0.0,
+        "bond_cut_f1": 0.9221902017291067,
+        "bond_cut_p": 0.8556149732620321,
+        "bond_cut_r": 1.0
+      },
+      "polyether_fused_or_shared": {
+        "atom_remove_f1": 0.0,
+        "bond_cut_f1": 0.9087591240875913,
+        "bond_cut_p": 0.8344504021447721,
+        "bond_cut_r": 0.9975961538461539
+      },
+      "polyether_multi": {
+        "atom_remove_f1": 0.0,
+        "bond_cut_f1": 0.9072044424959813,
+        "bond_cut_p": 0.832171581769437,
+        "bond_cut_r": 0.9971088981689689
+      },
+      "polyether_single": {
+        "atom_remove_f1": 0.0,
+        "bond_cut_f1": 0.8867775138558986,
+        "bond_cut_p": 0.7965860597439545,
+        "bond_cut_r": 1.0
+      }
+    }
+  },
+  {
+    "val_loss": 0.13224686252219336,
+    "atom_remove_f1": 0.9645184648805214,
+    "atom_remove_p": 0.9839474955251868,
+    "atom_remove_r": 0.9458418680868497,
+    "bond_cut_f1": 0.892536528565526,
+    "bond_cut_p": 0.8329360628154795,
+    "bond_cut_r": 0.9613237316935027,
+    "epoch": 12,
+    "train_loss": 0.7621602633779139,
+    "sec": 104.2,
+    "combo": 1.8570549934460474,
+    "by_tailoring_class": {
+      "additive": {
+        "atom_remove_f1": 0.9668071801457246,
+        "bond_cut_f1": 0.8779009798865395,
+        "bond_cut_p": 0.8269370901141608,
+        "bond_cut_r": 0.9355592195658148
+      },
+      "macrolactone": {
+        "atom_remove_f1": 0.0,
+        "bond_cut_f1": 0.9195402298850576,
+        "bond_cut_p": 0.851063829787234,
+        "bond_cut_r": 1.0
+      },
+      "polyether_fused_or_shared": {
+        "atom_remove_f1": 0.0,
+        "bond_cut_f1": 0.9169117647058824,
+        "bond_cut_p": 0.8471467391304348,
+        "bond_cut_r": 0.999198717948718
+      },
+      "polyether_multi": {
+        "atom_remove_f1": 0.0,
+        "bond_cut_f1": 0.9106907171139463,
+        "bond_cut_p": 0.8378305450620616,
+        "bond_cut_r": 0.9974301317057501
+      },
+      "polyether_single": {
+        "atom_remove_f1": 0.0,
+        "bond_cut_f1": 0.9150326797385622,
+        "bond_cut_p": 0.8433734939759037,
+        "bond_cut_r": 1.0
+      }
+    }
+  },
+  {
+    "val_loss": 0.1315000062755176,
+    "atom_remove_f1": 0.9654472956638926,
+    "atom_remove_p": 0.9825518918613201,
+    "atom_remove_r": 0.9489280349583504,
+    "bond_cut_f1": 0.8972004986965885,
+    "bond_cut_p": 0.8415308291991496,
+    "bond_cut_r": 0.9607573428270896,
+    "epoch": 13,
+    "train_loss": 0.7649604186089802,
+    "sec": 104.2,
+    "combo": 1.8626477943604811,
+    "by_tailoring_class": {
+      "additive": {
+        "atom_remove_f1": 0.9680565036289931,
+        "bond_cut_f1": 0.8798139054019126,
+        "bond_cut_p": 0.8304464503537449,
+        "bond_cut_r": 0.9354218191810937
+      },
+      "macrolactone": {
+        "atom_remove_f1": 0.0,
+        "bond_cut_f1": 0.943952802359882,
+        "bond_cut_p": 0.8938547486033519,
+        "bond_cut_r": 1.0
+      },
+      "polyether_fused_or_shared": {
+        "atom_remove_f1": 0.0,
+        "bond_cut_f1": 0.925251022685013,
+        "bond_cut_p": 0.8632893823733518,
+        "bond_cut_r": 0.9967948717948718
+      },
+      "polyether_multi": {
+        "atom_remove_f1": 0.0,
+        "bond_cut_f1": 0.919111111111111,
+        "bond_cut_p": 0.8529007423700853,
+        "bond_cut_r": 0.9964664310954063
+      },
+      "polyether_single": {
+        "atom_remove_f1": 0.0,
+        "bond_cut_f1": 0.9218106995884773,
+        "bond_cut_p": 0.8549618320610687,
+        "bond_cut_r": 1.0
+      }
+    }
+  },
+  {
+    "val_loss": 0.13168544226459095,
+    "atom_remove_f1": 0.9601516427969673,
+    "atom_remove_p": 0.988036410923277,
+    "atom_remove_r": 0.9337976239246211,
+    "bond_cut_f1": 0.902084601339014,
+    "bond_cut_p": 0.8512456026994041,
+    "bond_cut_r": 0.9593818270086577,
+    "epoch": 14,
+    "train_loss": 0.7610545935438832,
+    "sec": 104.7,
+    "combo": 1.8622362441359814,
+    "by_tailoring_class": {
+      "additive": {
+        "atom_remove_f1": 0.9613124525543341,
+        "bond_cut_f1": 0.8907254361799817,
+        "bond_cut_p": 0.8521586345381527,
+        "bond_cut_r": 0.9329486122561144
+      },
+      "macrolactone": {
+        "atom_remove_f1": 0.0,
+        "bond_cut_f1": 0.927536231884058,
+        "bond_cut_p": 0.8648648648648649,
+        "bond_cut_r": 1.0
+      },
+      "polyether_fused_or_shared": {
+        "atom_remove_f1": 0.0,
+        "bond_cut_f1": 0.9229058561897702,
+        "bond_cut_p": 0.8586206896551725,
+        "bond_cut_r": 0.9975961538461539
+      },
+      "polyether_multi": {
+        "atom_remove_f1": 0.0,
+        "bond_cut_f1": 0.9149093054121811,
+        "bond_cut_p": 0.8456924754634678,
+        "bond_cut_r": 0.9964664310954063
+      },
+      "polyether_single": {
+        "atom_remove_f1": 0.0,
+        "bond_cut_f1": 0.9195402298850576,
+        "bond_cut_p": 0.851063829787234,
+        "bond_cut_r": 1.0
+      }
+    }
+  },
+  {
+    "val_loss": 0.1315447222334998,
+    "atom_remove_f1": 0.9648548959565731,
+    "atom_remove_p": 0.9838206074368436,
+    "atom_remove_r": 0.9466065820019118,
+    "bond_cut_f1": 0.8877798055793512,
+    "bond_cut_p": 0.8224982746721877,
+    "bond_cut_r": 0.9643175014159722,
+    "epoch": 15,
+    "train_loss": 0.7626572906319237,
+    "sec": 103.5,
+    "combo": 1.8526347015359244,
+    "by_tailoring_class": {
+      "additive": {
+        "atom_remove_f1": 0.96717034308596,
+        "bond_cut_f1": 0.8689418929205786,
+        "bond_cut_p": 0.8070940372378035,
+        "bond_cut_r": 0.9410552349546579
+      },
+      "macrolactone": {
+        "atom_remove_f1": 0.0,
+        "bond_cut_f1": 0.93841642228739,
+        "bond_cut_p": 0.8839779005524862,
+        "bond_cut_r": 1.0
+      },
+      "polyether_fused_or_shared": {
+        "atom_remove_f1": 0.0,
+        "bond_cut_f1": 0.9211403184005924,
+        "bond_cut_p": 0.856159669649002,
+        "bond_cut_r": 0.9967948717948718
+      },
+      "polyether_multi": {
+        "atom_remove_f1": 0.0,
+        "bond_cut_f1": 0.9121621621621622,
+        "bond_cut_p": 0.8403247631935047,
+        "bond_cut_r": 0.9974301317057501
+      },
+      "polyether_single": {
+        "atom_remove_f1": 0.0,
+        "bond_cut_f1": 0.9068825910931174,
+        "bond_cut_p": 0.8296296296296296,
+        "bond_cut_r": 1.0
+      }
+    }
+  }
+]

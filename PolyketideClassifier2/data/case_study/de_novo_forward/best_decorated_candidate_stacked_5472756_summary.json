@@ -1,0 +1,182 @@
+{
+  "name": "best_decorated_candidate_stacked_5472756",
+  "pks_smiles": "COC(C(O)C(C)C(O)C1CCCCC1)C(O)C(C)C1OC(=O)C1C",
+  "aug_smiles": "COC(C(O)C(C)C1OC(=O)C1C)C(OC1OC(C)CC(N(C)C)C1O)C(C)C(O)C1CCCC(C)C1",
+  "figure": "data/case_study/de_novo_forward/best_decorated_candidate_stacked_5472756.png",
+  "caption": [
+    "Post-PKS tailoring: c methylation \u2192 glycosylation",
+    "Highlight: 3-panel cascade \u2014 green = PKS core; pink = step-1 tailoring (panel 2) then step-2 tailoring (panel 3)",
+    "",
+    "Sequence:",
+    "  (1) PKS core \u2014 25 heavy atoms; green = reactive site for tailoring",
+    "  (2) C-methylation \u2014 see panel 2",
+    "  (3) O-glycosidic sugar attachment \u2014 see panel 3",
+    "  (4) final product (+12 tailoring atoms vs core)",
+    "",
+    "Training generator: 02d_generate_stacked_augmentations.py",
+    "Enzyme family: multi-enzyme tailoring cascade",
+    "JN3604IMT rule origin (scaffold-ranked from tailoring rules TSV):",
+    "  \u2022 rule0043_12 [c_methylation], cofactor METHYL_DONOR_CoF, rule scaffold aliphatic \u2014 enzymes: A3KI18, A4FG18, C4R7Z3, D3KYU3, D5FKJ3",
+    "      retrieval level L3/3",
+    "  \u2022 rule0008_02 [glycosylation], cofactor GLUCOSYL_DONOR_CoF, rule scaffold phenolic \u2014 enzymes: B1NYI6, B1NYI7, B1NYI9, B1NYJ0, C7F8A4",
+    "      retrieval level L2/3",
+    "      note: Substrate scaffold not matched to a PKS-tailoring enzyme context.",
+    "Overall enzyme retrieval: L2/3 (L1=cofactor, L2=reaction center, L3=scaffold-aware)",
+    "Note: Each step maps to a JN cofactor class; order encoded in tailoring_class"
+  ],
+  "core_atoms": 25,
+  "aug_atoms": 37,
+  "pks_labeled_atoms": 25,
+  "tailoring_atoms": 12,
+  "highlight_core_atoms": 2,
+  "highlight_aug_atoms": 14,
+  "product_pks_atoms": 25,
+  "product_tailoring_atoms": 11,
+  "intermediate_atoms": 26,
+  "step1_tailoring_atoms": 1,
+  "step2_tailoring_atoms": 11,
+  "stacked_panels": 3,
+  "source": "stacked",
+  "tailoring_class": "c_methylation+glycosylation",
+  "n_added_atoms": 12,
+  "triplet_id": 5472756,
+  "labeling": "Product: green = PKS core (25 atoms); pink = post-PKS tailoring (11 atoms)",
+  "generator": "02d_generate_stacked_augmentations.py",
+  "mechanism": "Sequential post-PKS tailoring (composed single-step edits)",
+  "enzyme_family": "multi-enzyme tailoring cascade",
+  "jn_note": "Each step maps to a JN cofactor class; order encoded in tailoring_class",
+  "jn_cofactor_analog": [
+    "METHYL_DONOR_CoF",
+    "GLUCOSYL_DONOR_CoF",
+    "GLUCOSYL_ACCEPTOR_CoF"
+  ],
+  "jn_rule_samples": [
+    {
+      "rule": "rule0043_12",
+      "enzymes": [
+        "A3KI18",
+        "A4FG18",
+        "C4R7Z3",
+        "D3KYU3",
+        "D5FKJ3",
+        "E9NH27",
+        "E9NH31",
+        "E9NH33"
+      ],
+      "edit_class": "c_methylation",
+      "smarts": "[#6;$([#6&!R]-[#6&!R]):1].[#6:2]-[#16+:3]>>[#16+0:3].[#6:1]-[#6:2]",
+      "reactants": "Any;METHYL_DONOR_CoF",
+      "rule_scaffold": "aliphatic",
+      "acceptor_match_score": 10.0,
+      "scaffold_compat_score": 4.0,
+      "rank_score": 18.0,
+      "cofactor": "METHYL_DONOR_CoF",
+      "step": "c_methylation",
+      "retrieval_source": "scaffold_ranked",
+      "retrieval_tiers": {
+        "retrieval_level": 3,
+        "L1_cofactor": true,
+        "L2_reaction_center": true,
+        "L3_scaffold_aware": true,
+        "substrate_scaffold": "polyketide_macrolide",
+        "rule_scaffold": "aliphatic",
+        "notes": []
+      }
+    },
+    {
+      "rule": "rule0008_02",
+      "enzymes": [
+        "B1NYI6",
+        "B1NYI7",
+        "B1NYI9",
+        "B1NYJ0",
+        "C7F8A4",
+        "C9WPJ9",
+        "C9WPK1",
+        "P19449"
+      ],
+      "edit_class": "glycosylation",
+      "smarts": "[#6;$([#6&R]1(-&!@[#8&!R]-&!@[#6&R]2-&@[#8&R]-&@[#6&R](-&@[#6&R](-&@[#6&R](-&@[#6&R]-&@2-&!@[#8&!R])-&!@[#8&!R])-&!@[#8&!R]-&!@[#6&R]2-&@[#8&R]-&@[#6&R](-&@[#6&R](-&@[#6&R](-&@[#6&R]-&@2-&!@[#8&!R])-&!@[#8&!R])-&!@[#8&!R]-&!@[#6&R]2-&@[#8&R]-&@[#6&R](-&@[#6&R](-&@[#6&R](-&@[#6&R]-&@2-&!@[#8&!R])-&!@[#8&!R])-&!@[#8&!R]-&!@[#6&R]2-&@[#8&R]-&@[#6&R](-&@[#6&R](-&@[#6&R](-&@[#6&R]-&@2-&!@[#8&!R])-&!@[#8&!R])-&!@[#8&!R]-&!@[#6&!R])-&!@[#6&!R]-&!@[#8&!R])-&!@[#6&!R]-&!@[#8&!R])-&!@[#6&!R]-&!@[#8&!R])-&!@[#6&!R]-&!@[#8&!R])-&@[#6&R](-&!@[#6&!R]-&!@[#8&!R])-&@[#8&R]-&@[#6&R](-&@[#6&R](-&@[#6&R]-&@1-&!@[#8&!R])-&!@[#8&!R])-&!@[#8&!R]):1]-[#8;$([#8&!R](-[#6&R]1-&@[#6&R](-&!@[#6&!R]-&!@[#8&!R])-&@[#8&R]-&@[#6&R](-&@[#6&R](-&@[#6&R]-&@1-&!@[#8&!R])-&!@[#8&!R])-&!@[#8&!R])-[#6&R]1-&@[#8&R]-&@[#6&R](-&@[#6&R](-&@[#6&R](-&@[#6&R]-&@1-&!@[#8&!R])-&!@[#8&!R])-&!@[#8&!R]-&!@[#6&R]1-&@[#8&R]-&@[#6&R](-&@[#6&R](-&@[#6&R](-&@[#6&R]-&@1-&!@[#8&!R])-&!@[#8&!R])-&!@[#8&!R]-&!@[#6&R]1-&@[#8&R]-&@[#6&R](-&@[#6&R](-&@[#6&R](-&@[#6&R]-&@1-&!@[#8&!R])-&!@[#8&!R])-&!@[#8&!R]-&!@[#6&R]1-&@[#8&R]-&@[#6&R](-&@[#6&R](-&@[#6&R](-&@[#6&R]-&@1-&!@[#8&!R])-&!@[#8&!R])-&!@[#8&!R]-&!@[#6&!R])-&!@[#6&!R]-&!@[#8&!R])-&!@[#6&!R]-&!@[#8&!R])-&!@[#6&!R]-&!@[#8&!R])-&!@[#6&!R]-&!@[#8&!R]):2].[#8:3]>>[#6:1]-[#8:3].[#8:2]",
+      "reactants": "Any;GLUCOSYL_ACCEPTOR_CoF",
+      "rule_scaffold": "phenolic",
+      "cofactor": "GLUCOSYL_DONOR_CoF",
+      "acceptor_match_score": 10.0,
+      "scaffold_compat_score": -3.0,
+      "rank_score": 16.0,
+      "step": "glycosylation",
+      "retrieval_source": "scaffold_ranked",
+      "retrieval_tiers": {
+        "retrieval_level": 2,
+        "L1_cofactor": true,
+        "L2_reaction_center": true,
+        "L3_scaffold_aware": false,
+        "substrate_scaffold": "polyketide_macrolide",
+        "rule_scaffold": "phenolic",
+        "notes": [
+          "Substrate scaffold not matched to a PKS-tailoring enzyme context."
+        ]
+      }
+    }
+  ],
+  "enzyme_retrieval": {
+    "retrieval_ladder": {
+      "L1": "cofactor / donor class",
+      "L2": "reaction-center class (O/C/N, \u2026)",
+      "L3": "scaffold-aware rule + enzyme"
+    },
+    "overall_retrieval_level": 2,
+    "step_assessments": [
+      {
+        "step": "c_methylation",
+        "rule": "rule0043_12",
+        "enzymes": [
+          "A3KI18",
+          "A4FG18",
+          "C4R7Z3",
+          "D3KYU3",
+          "D5FKJ3"
+        ],
+        "retrieval_level": 3,
+        "L1_cofactor": true,
+        "L2_reaction_center": true,
+        "L3_scaffold_aware": true,
+        "substrate_scaffold": "polyketide_macrolide",
+        "rule_scaffold": "aliphatic",
+        "notes": []
+      },
+      {
+        "step": "glycosylation",
+        "rule": "rule0008_02",
+        "enzymes": [
+          "B1NYI6",
+          "B1NYI7",
+          "B1NYI9",
+          "B1NYJ0",
+          "C7F8A4"
+        ],
+        "retrieval_level": 2,
+        "L1_cofactor": true,
+        "L2_reaction_center": true,
+        "L3_scaffold_aware": false,
+        "substrate_scaffold": "polyketide_macrolide",
+        "rule_scaffold": "phenolic",
+        "notes": [
+          "Substrate scaffold not matched to a PKS-tailoring enzyme context."
+        ]
+      }
+    ]
+  },
+  "sample_uniprot_ids": [
+    "A3KI18",
+    "A4FG18",
+    "C4R7Z3",
+    "D3KYU3",
+    "D5FKJ3",
+    "E9NH27",
+    "E9NH31",
+    "E9NH33",
+    "B1NYI6",
+    "B1NYI7"
+  ],
+  "intermediate_smiles": "COC(C(O)C(C)C(O)C1CCCC(C)C1)C(O)C(C)C1OC(=O)C1C"
+}

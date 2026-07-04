@@ -1,0 +1,125 @@
+{
+  "name": "integrated_tailoring_train_v1",
+  "train_manifest": "/data/lukecarlate/MaxCore_GAT/PolyketideClassifier2/data/atom_attribution/maxcore/train_manifest.json",
+  "atom_labels_path": "/data/lukecarlate/MaxCore_GAT/PolyketideClassifier2/data/library_a/augmentations/jn/integrated_tailoring_train_v1/atom_labels.parquet",
+  "chunks_dir": "/data/lukecarlate/MaxCore_GAT/PolyketideClassifier2/data/library_a/augmentations/jn/integrated_tailoring_train_v1/atom_label_chunks",
+  "split_map_path": "/data/lukecarlate/MaxCore_GAT/PolyketideClassifier2/data/library_a/augmentations/jn/integrated_tailoring_train_v1/split_map.parquet",
+  "catalog_parquet": "/data/lukecarlate/MaxCore_GAT/PolyketideClassifier2/data/library_a/augmentations/jn/integrated_tailoring_train_v1/catalog.parquet",
+  "n_labeled_triplets": 652,
+  "stats": {
+    "train": {
+      "n_atom_rows": 21529,
+      "n_molecules": 489,
+      "n_triplets": 489,
+      "pks_atom_fraction_mean": 0.7003112081378605,
+      "by_source": [
+        {
+          "source": "balanced_base",
+          "n_atoms": 7915,
+          "pks_frac": 0.47997473152242576
+        },
+        {
+          "source": "glycosylation",
+          "n_atoms": 2881,
+          "pks_frac": 0.6844845539743145
+        },
+        {
+          "source": "redox_quota",
+          "n_atoms": 2266,
+          "pks_frac": 0.9713150926743159
+        },
+        {
+          "source": "sequential",
+          "n_atoms": 1929,
+          "pks_frac": 0.71850699844479
+        },
+        {
+          "source": "small_tailoring",
+          "n_atoms": 4540,
+          "pks_frac": 0.9623348017621145
+        },
+        {
+          "source": "stacked",
+          "n_atoms": 1998,
+          "pks_frac": 0.6756756756756757
+        }
+      ]
+    },
+    "val": {
+      "n_atom_rows": 3763,
+      "n_molecules": 98,
+      "n_triplets": 98,
+      "pks_atom_fraction_mean": 0.786340685623173,
+      "by_source": [
+        {
+          "source": "balanced_base",
+          "n_atoms": 857,
+          "pks_frac": 0.5320886814469078
+        },
+        {
+          "source": "glycosylation",
+          "n_atoms": 412,
+          "pks_frac": 0.7063106796116505
+        },
+        {
+          "source": "redox_quota",
+          "n_atoms": 1165,
+          "pks_frac": 0.9690987124463519
+        },
+        {
+          "source": "sequential",
+          "n_atoms": 301,
+          "pks_frac": 0.707641196013289
+        },
+        {
+          "source": "small_tailoring",
+          "n_atoms": 666,
+          "pks_frac": 0.9384384384384384
+        },
+        {
+          "source": "stacked",
+          "n_atoms": 362,
+          "pks_frac": 0.6767955801104972
+        }
+      ]
+    },
+    "test": {
+      "n_atom_rows": 2618,
+      "n_molecules": 65,
+      "n_triplets": 65,
+      "pks_atom_fraction_mean": 0.7776928953399541,
+      "by_source": [
+        {
+          "source": "balanced_base",
+          "n_atoms": 699,
+          "pks_frac": 0.5264663805436338
+        },
+        {
+          "source": "glycosylation",
+          "n_atoms": 253,
+          "pks_frac": 0.7351778656126482
+        },
+        {
+          "source": "redox_quota",
+          "n_atoms": 635,
+          "pks_frac": 0.9700787401574803
+        },
+        {
+          "source": "sequential",
+          "n_atoms": 213,
+          "pks_frac": 0.7323943661971831
+        },
+        {
+          "source": "small_tailoring",
+          "n_atoms": 573,
+          "pks_frac": 0.9493891797556719
+        },
+        {
+          "source": "stacked",
+          "n_atoms": 245,
+          "pks_frac": 0.6775510204081633
+        }
+      ]
+    }
+  }
+}

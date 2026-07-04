@@ -1,0 +1,33 @@
+{
+  "inputs": [
+    "../data/processed/pks_products_tier_c_13_28ext_no_stereo_mal_mmal_mxmal_emal_allylmal_butmal_hmal_isobutmal_disobutmal_dcp_hexmal_pilot5k_SMILES.txt"
+  ],
+  "output": "../data/processed/pks_halogenation_augmentations.parquet",
+  "max_augs": 4,
+  "site_rxns": [
+    "aromatic",
+    "alpha_carbonyl",
+    "allylic"
+  ],
+  "seed": 1,
+  "triplet_id_start": 4000000,
+  "this_run": {
+    "cores_processed": 4867,
+    "cores_skipped": 58,
+    "augmentations_generated": 16787,
+    "site_class_counts": {
+      "aromatic": 8793,
+      "alpha_carbonyl": 690,
+      "allylic": 7304
+    }
+  },
+  "cumulative_total_rows": 43211,
+  "augs_per_core": {
+    "mean": 3.4907465169473904,
+    "max": 4
+  },
+  "atoms_added": {
+    "mean": 1.0,
+    "median": 1.0
+  }
+}

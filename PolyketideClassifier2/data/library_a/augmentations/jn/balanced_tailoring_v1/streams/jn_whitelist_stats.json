@@ -1,0 +1,54 @@
+{
+  "inputs": [
+    "../data/processed/libraries/library_a/pks_library_a_bulk_no_stereo_SMILES.txt"
+  ],
+  "gen": 1,
+  "max_augs": 6,
+  "ruleset": "PKS_TAILORING_WHITELIST_SITE_FILTERED_V1",
+  "dataset_version": "whitelist_site_filtered_v1",
+  "allowed_parent_rules": [
+    "rule0002",
+    "rule0003",
+    "rule0004",
+    "rule0009",
+    "rule0011",
+    "rule0024",
+    "rule0042",
+    "rule0043"
+  ],
+  "edit_quotas": {
+    "halogenation": 1,
+    "methylation": 1,
+    "o_methylation": 1,
+    "oxidation": 2,
+    "acylation": 1
+  },
+  "batch_size_setting": 50,
+  "triplet_id_start": 31000000,
+  "this_batch": {
+    "cores_processed": 50,
+    "cores_successful": 50,
+    "cores_skipped": 0,
+    "augmentations_generated": 300
+  },
+  "cumulative": {
+    "total_augmentations": 300,
+    "total_skipped": 0
+  },
+  "this_batch_skip_reasons": {
+    "no_products": 0,
+    "no_tailoring_kept": 0,
+    "rdkit_error": 0
+  },
+  "this_batch_augs_per_core": {
+    "mean": 6.0,
+    "median": 6.0,
+    "max": 6
+  },
+  "this_batch_atoms_added": {
+    "mean": 2.513333333333333,
+    "median": 1.0,
+    "min": -3,
+    "max": 11
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "catalog_parquet": "/data/lukecarlate/max_subset/PolyketideClassifier/data/processed/maxcore_triplets_catalog.parquet",
+  "n_triplets": 2702506,
+  "n_components": 794082,
+  "split_counts": {
+    "train": 2162005,
+    "val": 270251,
+    "test": 270250
+  },
+  "ratios": [
+    0.8,
+    0.1,
+    0.1
+  ]
+}

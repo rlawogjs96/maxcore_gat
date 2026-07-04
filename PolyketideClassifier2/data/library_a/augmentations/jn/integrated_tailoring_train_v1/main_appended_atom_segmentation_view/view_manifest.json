@@ -1,0 +1,41 @@
+{
+  "source_baseline": "PolyketideClassifier2/data/library_a/augmentations/jn/integrated_tailoring_train_v1",
+  "main_task": "appended/new-tailoring-atom segmentation",
+  "excluded_from_main": [
+    "alcohol_oxidation"
+  ],
+  "auxiliary_task": "reaction-center-only redox transformations",
+  "auxiliary_subset_name": "redox_reaction_center_candidates",
+  "splits": {
+    "train": {
+      "main_atom_rows": 20335,
+      "main_triplets": 455,
+      "aux_alcohol_oxidation_atom_rows": 1194,
+      "aux_alcohol_oxidation_triplets": 34,
+      "main_pks_atom_fraction": 0.6843865256946152,
+      "alcohol_oxidation_in_main": 0
+    },
+    "val": {
+      "main_atom_rows": 3183,
+      "main_triplets": 80,
+      "aux_alcohol_oxidation_atom_rows": 580,
+      "aux_alcohol_oxidation_triplets": 18,
+      "main_pks_atom_fraction": 0.7530631479736098,
+      "alcohol_oxidation_in_main": 0
+    },
+    "test": {
+      "main_atom_rows": 2336,
+      "main_triplets": 57,
+      "aux_alcohol_oxidation_atom_rows": 282,
+      "aux_alcohol_oxidation_triplets": 8,
+      "main_pks_atom_fraction": 0.7542808219178082,
+      "alcohol_oxidation_in_main": 0
+    }
+  },
+  "auxiliary_total": {
+    "atom_rows": 2056,
+    "triplets": 60,
+    "tailoring_atoms": 60,
+    "pks_atoms": 1996
+  }
+}

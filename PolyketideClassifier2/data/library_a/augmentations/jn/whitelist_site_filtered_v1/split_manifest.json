@@ -1,0 +1,50 @@
+{
+  "name": "whitelist_site_filtered_v1",
+  "train_manifest": "/data/lukecarlate/MaxCore_GAT/PolyketideClassifier/data/atom_attribution/maxcore/train_manifest.json",
+  "atom_labels_path": "/data/lukecarlate/MaxCore_GAT/PolyketideClassifier/data/library_a/augmentations/jn/whitelist_site_filtered_v1/atom_labels.parquet",
+  "chunks_dir": "/data/lukecarlate/MaxCore_GAT/PolyketideClassifier/data/library_a/augmentations/jn/whitelist_site_filtered_v1/atom_label_chunks",
+  "split_map_path": "/data/lukecarlate/MaxCore_GAT/PolyketideClassifier/data/library_a/augmentations/jn/whitelist_site_filtered_v1/split_map.parquet",
+  "catalog_parquet": "/data/lukecarlate/MaxCore_GAT/PolyketideClassifier/data/library_a/augmentations/jn/whitelist_site_filtered_v1/catalog.parquet",
+  "n_labeled_triplets": 300,
+  "stats": {
+    "train": {
+      "n_atom_rows": 8070,
+      "n_molecules": 240,
+      "n_triplets": 240,
+      "pks_atom_fraction_mean": 0.9214374225526641,
+      "by_source": [
+        {
+          "source": "synthetic_JN_tailoring",
+          "n_atoms": 8070,
+          "pks_frac": 0.9214374225526641
+        }
+      ]
+    },
+    "val": {
+      "n_atom_rows": 870,
+      "n_molecules": 30,
+      "n_triplets": 30,
+      "pks_atom_fraction_mean": 0.9103448275862069,
+      "by_source": [
+        {
+          "source": "synthetic_JN_tailoring",
+          "n_atoms": 870,
+          "pks_frac": 0.9103448275862069
+        }
+      ]
+    },
+    "test": {
+      "n_atom_rows": 880,
+      "n_molecules": 30,
+      "n_triplets": 30,
+      "pks_atom_fraction_mean": 0.9102272727272728,
+      "by_source": [
+        {
+          "source": "synthetic_JN_tailoring",
+          "n_atoms": 880,
+          "pks_frac": 0.9102272727272728
+        }
+      ]
+    }
+  }
+}

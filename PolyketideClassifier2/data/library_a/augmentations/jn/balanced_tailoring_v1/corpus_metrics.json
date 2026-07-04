@@ -1,0 +1,100 @@
+{
+  "catalog_parquet": "/data/lukecarlate/MaxCore_GAT/PolyketideClassifier/data/library_a/augmentations/jn/balanced_tailoring_v1/catalog.parquet",
+  "n_rows": 159,
+  "n_unique_cores": 44,
+  "source_counts": {
+    "sequential_heavy": 64,
+    "glycosylation_heavy": 55,
+    "glycosylation": 13,
+    "sequential": 10,
+    "synthetic_JN_tailoring": 9,
+    "stacked": 8
+  },
+  "tailoring_burden_counts": {
+    "multi_step": 82,
+    "large": 69,
+    "small": 8
+  },
+  "tailoring_class_counts": {
+    "None": 68,
+    "o_methylation+glycosylation": 6,
+    "hetero_methylation": 4,
+    "hydroxylation_proxy": 4,
+    "c_methylation+glycosylation": 3,
+    "o_methylation+glycosylation+glycosylation+glycosylation+c_methylation+glycosylation": 2,
+    "glycosylation+c_methylation+c_methylation+glycosylation+glycosylation+glycosylation": 2,
+    "glycosylation+o_methylation+glycosylation+glycosylation": 2,
+    "glycosylation+glycosylation+glycosylation": 2,
+    "glycosylation+glycosylation+glycosylation+o_methylation": 1,
+    "glycosylation+glycosylation+o_methylation+acylation+glycosylation": 1,
+    "glycosylation+glycosylation+c_methylation+glycosylation+c_methylation+o_methylation": 1,
+    "glycosylation+glycosylation+glycosylation+o_methylation+acylation+o_methylation": 1,
+    "o_methylation+glycosylation+glycosylation+acylation+acylation+glycosylation": 1,
+    "c_methylation+glycosylation+acylation+c_methylation+glycosylation+acylation": 1,
+    "glycosylation+glycosylation+o_methylation+glycosylation+glycosylation": 1,
+    "glycosylation+oxidation+glycosylation+o_methylation+glycosylation+c_methylation": 1,
+    "glycosylation+glycosylation+oxidation+glycosylation+glycosylation": 1,
+    "glycosylation+c_methylation+o_methylation+glycosylation+c_methylation": 1,
+    "c_methylation+glycosylation+glycosylation+c_methylation+c_methylation": 1,
+    "acylation+c_methylation+glycosylation+glycosylation+acylation": 1,
+    "c_methylation+glycosylation+glycosylation+o_methylation+glycosylation+glycosylation": 1,
+    "glycosylation+c_methylation+glycosylation+acylation+o_methylation+c_methylation": 1,
+    "glycosylation+glycosylation+o_methylation+c_methylation+glycosylation+acylation": 1,
+    "glycosylation+acylation+c_methylation+glycosylation+glycosylation": 1,
+    "glycosylation+acylation+acylation+glycosylation+glycosylation": 1,
+    "o_methylation+glycosylation+glycosylation+c_methylation+o_methylation+glycosylation": 1,
+    "glycosylation+acylation+c_methylation+c_methylation+glycosylation+acylation": 1,
+    "glycosylation+c_methylation+glycosylation+glycosylation+o_methylation+c_methylation": 1,
+    "o_methylation+c_methylation+glycosylation+c_methylation+acylation+glycosylation": 1,
+    "glycosylation+acylation+c_methylation+oxidation+glycosylation+o_methylation": 1,
+    "glycosylation+glycosylation+glycosylation+c_methylation": 1,
+    "acylation+glycosylation+glycosylation+glycosylation+c_methylation": 1,
+    "acylation+c_methylation+glycosylation+glycosylation+glycosylation": 1,
+    "glycosylation+c_methylation+glycosylation+glycosylation+o_methylation+acylation": 1,
+    "glycosylation+o_methylation+glycosylation+o_methylation+o_methylation": 1,
+    "glycosylation+o_methylation+glycosylation+glycosylation+c_methylation+glycosylation": 1,
+    "acylation+glycosylation+c_methylation+glycosylation+glycosylation": 1,
+    "acylation+glycosylation+glycosylation+acylation": 1,
+    "c_methylation+c_methylation+glycosylation+glycosylation+o_methylation+c_methylation": 1,
+    "glycosylation+o_methylation+c_methylation+glycosylation+glycosylation+glycosylation": 1,
+    "glycosylation+o_methylation+acylation+glycosylation+acylation+o_methylation": 1,
+    "glycosylation+glycosylation+o_methylation+glycosylation": 1,
+    "acylation+o_methylation+glycosylation+c_methylation+glycosylation": 1,
+    "oxidation+glycosylation+glycosylation+glycosylation+o_methylation+o_methylation": 1,
+    "oxidation+glycosylation+glycosylation+c_methylation+glycosylation+o_methylation": 1,
+    "glycosylation+glycosylation+glycosylation+acylation+c_methylation+glycosylation": 1,
+    "c_methylation+glycosylation+c_methylation+acylation": 1,
+    "glycosylation+o_methylation+o_methylation+glycosylation": 1,
+    "c_methylation+c_methylation+c_methylation+c_methylation": 1
+  },
+  "parent_rule_counts": {
+    "None": 150,
+    "rule0011": 4,
+    "rule0004": 4,
+    "rule0009": 1
+  },
+  "n_added_atoms": {
+    "min": 1.0,
+    "median": 31.0,
+    "p90": 50.0,
+    "max": 64.0,
+    "bins": {
+      "negative": 0,
+      "zero": 0,
+      "small_1_2": 8,
+      "medium_3_6": 2,
+      "large_7_plus": 149
+    }
+  },
+  "embedded_tailoring_atom_indices": {
+    "missing_rows": 150,
+    "empty_embedded_rows": 0,
+    "mean_len": 0.11949685534591195,
+    "median_len": 0.0
+  },
+  "split_pks_atom_fraction": {
+    "train": 0.4805246160943782,
+    "val": 0.6010126582278481,
+    "test": 0.4774011299435028
+  }
+}

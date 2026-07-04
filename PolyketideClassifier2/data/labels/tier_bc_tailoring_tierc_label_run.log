@@ -1,0 +1,7 @@
+Resume: skipping 59987 / 65789 triplets already labeled
+Flushed chunk 0: +1000 triplets (106593 atom rows) | 60987/65789 (92.7%) | 1.5 triplet/s
+Flushed chunk 1: +1000 triplets (105926 atom rows) | 61987/65789 (94.2%) | 1.0 triplet/s
+Flushed chunk 2: +1000 triplets (102617 atom rows) | 62987/65789 (95.7%) | 1.1 triplet/s
+Flushed chunk 3: +1000 triplets (107542 atom rows) | 63987/65789 (97.3%) | 1.0 triplet/s
+Flushed chunk 4: +1000 triplets (104176 atom rows) | 64987/65789 (98.8%) | 1.0 triplet/s
+Done: +5802 triplets this run, 0 failed aug mols, 65789/65789 labeled (100.0%)

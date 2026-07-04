@@ -1,0 +1,61 @@
+{
+  "name": "acylation_malonate_methyl_5788873",
+  "pks_smiles": "C=CCC(C(=O)O)C(=O)CC(=O)C(O)C(O)C(OC)C(=O)C=CC(O)C(=O)C(OC)C(=O)c1cc(N)cc(O)c1",
+  "aug_smiles": "C=CCC(C(=O)O)C(=O)CC(=O)C(OC(CC(=O)O)OC)C(O)C(OC)C(=O)C=CC(O)C(=O)C(OC)C(=O)c1cc(N)cc(O)c1",
+  "figure": "data/case_study/training_aug/acylation_malonate_methyl_5788873.png",
+  "caption": [
+    "Post-PKS tailoring: malonate methyl",
+    "Highlight: 1 core attachment site(s) | 8 product atom(s) in tailoring decoration + interface",
+    "",
+    "Sequence:",
+    "  (1) PKS core \u2014 40 heavy atoms; green = reactive site for tailoring",
+    "  (2) O- or N-acylation with acetate / propionate / malonate fragments",
+    "  \u2192 product (+7 tailoring atoms); green = added decoration + bond to core",
+    "",
+    "Training generator: 02e_generate_acylation_augmentations.py",
+    "Enzyme family: acyltransferases (AT)",
+    "JN3604IMT rule origin (cofactor-matched from tailoring rules TSV):",
+    "  \u2022 rule0042_01, cofactor ACETYL-COA \u2014 enzymes: A0A0J9X276, B0V6J7, O25094, Q0P9D1, Q5FAE1",
+    "Note: Biomimetic acyl fragments; JN acyl-CoA rules on the DORAnet path"
+  ],
+  "core_atoms": 40,
+  "aug_atoms": 47,
+  "pks_labeled_atoms": 40,
+  "tailoring_atoms": 7,
+  "highlight_core_atoms": 1,
+  "highlight_aug_atoms": 8,
+  "source": "acylation",
+  "tailoring_class": "malonate_methyl",
+  "n_added_atoms": 7,
+  "triplet_id": 5788873,
+  "labeling": "Green = tailoring decoration + PKS attachment site (not full PKS backbone)",
+  "generator": "02e_generate_acylation_augmentations.py",
+  "mechanism": "O- or N-acylation with acetate / propionate / malonate fragments",
+  "enzyme_family": "acyltransferases (AT)",
+  "jn_note": "Biomimetic acyl fragments; JN acyl-CoA rules on the DORAnet path",
+  "jn_cofactor_analog": [
+    "ACETYL-COA"
+  ],
+  "jn_rule_samples": [
+    {
+      "rule": "rule0042_01",
+      "enzymes": [
+        "A0A0J9X276",
+        "B0V6J7",
+        "O25094",
+        "Q0P9D1",
+        "Q5FAE1",
+        "Q8FBQ3"
+      ],
+      "cofactor": "ACETYL-COA"
+    }
+  ],
+  "sample_uniprot_ids": [
+    "A0A0J9X276",
+    "B0V6J7",
+    "O25094",
+    "Q0P9D1",
+    "Q5FAE1",
+    "Q8FBQ3"
+  ]
+}

@@ -1,0 +1,114 @@
+{
+  "name": "library_a_jn_whitelist_bulk_v1",
+  "dataset_name": "library_a_jn_whitelist_bulk_v1",
+  "goal": "Bulk Library A MAXCore_GAT appended-tailoring-atom corpus from JN whitelist and biomimetic large/multi-step streams",
+  "purpose": "MAXCore_GAT main appended/new-tailoring-atom segmentation corpus; not an enzyme predictor or experimentally validated post-PKS product set",
+  "source": "Library A 1M PKS cores with JN rule-derived synthetic tailoring augmentations plus curated glycosylation, stacked, and sequential streams",
+  "augmentation_type": "JN rule-derived synthetic tailoring augmentations",
+  "is_experimental": false,
+  "rule_policy": "whitelist_site_filtered_v1: parent whitelist + site-aware filter + product sanity QC + confidence tier; alcohol_oxidation and carbonyl_reduction excluded from main appended-atom task",
+  "uses_case_study": false,
+  "uses_permissive_bulk": false,
+  "audit_policy": "not_audited for bulk; selective class-level spot checks only for representatives/top-ranked examples",
+  "main_task": "appended/new-tailoring-atom segmentation",
+  "excluded_from_main": [
+    "alcohol_oxidation",
+    "carbonyl_reduction"
+  ],
+  "auxiliary_task": "reaction-center-only redox transformations stored separately when needed",
+  "target_train_pks_atom_fraction": [
+    0.7,
+    0.78
+  ],
+  "max_train_pks_atom_fraction_limit": 0.8,
+  "min_train_pks_atom_fraction_limit": 0.65,
+  "seed": 47,
+  "split_ratios": [
+    0.8,
+    0.1,
+    0.1
+  ],
+  "class_stratified_split": true,
+  "source_stratified_split": true,
+  "sources": [
+    {
+      "id": "jn_whitelist_main",
+      "parquet": "data/library_a/augmentations/jn/library_a_jn_whitelist_bulk_v1/streams/jn_whitelist.parquet",
+      "source_tag": "synthetic_JN_tailoring",
+      "row_fraction": 1.0,
+      "max_rows": 60000,
+      "filter_implausible": false,
+      "require_nonempty_tailoring_atoms": true,
+      "drop_tailoring_classes": [
+        "alcohol_oxidation",
+        "carbonyl_reduction"
+      ],
+      "note": "Bulk whitelist_site_filtered_v1 JN stream; alcohol_oxidation and carbonyl_reduction are reaction-center tasks and are excluded from main appended-atom segmentation"
+    },
+    {
+      "id": "glycosylation",
+      "parquet": "data/library_a/augmentations/jn/library_a_jn_whitelist_bulk_v1/streams/glycosylation.parquet",
+      "source_tag": "glycosylation",
+      "row_fraction": 1.0,
+      "max_rows": 100000,
+      "filter_implausible": false,
+      "note": "Curated polyketide sugar append stream for large tailoring atoms"
+    },
+    {
+      "id": "stacked",
+      "parquet": "data/library_a/augmentations/jn/library_a_jn_whitelist_bulk_v1/streams/stacked.parquet",
+      "source_tag": "stacked",
+      "row_fraction": 1.0,
+      "max_rows": 80000,
+      "filter_implausible": false,
+      "note": "Two-step compositional tailoring stream"
+    },
+    {
+      "id": "sequential",
+      "parquet": "data/library_a/augmentations/jn/library_a_jn_whitelist_bulk_v1/streams/sequential.parquet",
+      "source_tag": "sequential",
+      "row_fraction": 1.0,
+      "max_rows": 80000,
+      "filter_implausible": false,
+      "note": "Site-aware random-walk multi-step tailoring stream"
+    }
+  ],
+  "exclude_paths": [
+    "data/previous_runs/",
+    "data/case_study/",
+    "data/processed/libraries/library_a/augmentations/jn/"
+  ],
+  "paths": {
+    "filtered_dir": "data/library_a/augmentations/jn/library_a_jn_whitelist_bulk_v1/maxcore_filtered",
+    "catalog_parquet": "data/library_a/augmentations/jn/library_a_jn_whitelist_bulk_v1/catalog.parquet",
+    "label_chunks_dir": "data/library_a/augmentations/jn/library_a_jn_whitelist_bulk_v1/atom_label_chunks",
+    "label_monolith": "data/library_a/augmentations/jn/library_a_jn_whitelist_bulk_v1/atom_labels.parquet",
+    "split_map": "data/library_a/augmentations/jn/library_a_jn_whitelist_bulk_v1/split_map.parquet",
+    "out_dir": "data/library_a/augmentations/jn/library_a_jn_whitelist_bulk_v1/main_appended_atom_segmentation_view"
+  },
+  "train_args_maxcore": {
+    "profile": "maxcore",
+    "pos_weight": 0.2,
+    "early_stop_metric": "val_loss",
+    "mibig_early_stop": false,
+    "epochs": 20,
+    "batch_size": 32,
+    "lr": 0.0003
+  },
+  "stratify_tailoring_classes": [
+    "hetero_methylation",
+    "c_methylation",
+    "hydroxylation_proxy",
+    "glycosylation",
+    "o_methylation+glycosylation",
+    "c_methylation+glycosylation"
+  ],
+  "notes": [
+    "This manifest is prepared before all streams finish; run build stages only after jn_whitelist, glycosylation, stacked, and sequential parquets exist.",
+    "JN rule matches are chemical compatibility signals, not validated PKS-tailoring enzyme assignments.",
+    "Main view is for PKS core vs newly appended tailoring atoms; reaction-center-only alcohol_oxidation belongs to an auxiliary redox task.",
+    "Split assignment is component-aware and source-stratified to keep glycosylation, stacked, sequential, and JN whitelist coverage in train/val/test.",
+    "Observed appended-heavy streams still have PKS atom fraction around 0.70-0.76 because PKS cores remain larger than most appended tailoring groups.",
+    "Catalog caps keep the first bulk corpus reviewable; increase max_rows only after preflight and raw_set evaluation pass."
+  ]
+}

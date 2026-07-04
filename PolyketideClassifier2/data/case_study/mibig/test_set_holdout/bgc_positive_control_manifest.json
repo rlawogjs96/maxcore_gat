@@ -1,0 +1,59 @@
+{
+  "raw_set": "/data/lukecarlate/MaxCore_GAT/raw_set.csv",
+  "threshold": 0.5,
+  "positive_control_definition": "MCS map last module intermediate (max module_num) -> final product; mapped atoms = PKS (1), unmapped = tailoring (0)",
+  "n_bgc_labeled_ok": 64,
+  "models": {
+    "atom_gat": {
+      "model": "atom_gat",
+      "n_bgc_ok": 64,
+      "n_bgc_total_attempted": 64,
+      "n_atoms_evaluated": 3358,
+      "positive_control_pks_rate": 0.2939249553305539,
+      "pred_pks_rate": 0.5637284097677189,
+      "atom_auprc": 0.3752755729752034,
+      "atom_f1": 0.5083333333333333,
+      "atom_accuracy": 0.5783204288266826,
+      "pks_recall_mean": 0.7444820885521016,
+      "tailoring_recall_mean": 0.4715047400437386,
+      "pks_fraction_mae": 0.29765940706210825,
+      "pks_fraction_pearson_r": 0.36020584144836926,
+      "atom_roc_auc": 0.6500358733548787,
+      "by_tailoring_regime": {
+        "additive": {
+          "n_bgc": 39,
+          "n_atoms": 2094,
+          "positive_control_pks_rate": 0.32903533906399235,
+          "pred_pks_rate": 0.6351480420248329,
+          "atom_accuracy": 0.5563514804202483,
+          "pks_recall_mean": 0.793047739283738,
+          "tailoring_recall_mean": 0.4011016801984917,
+          "ref_strict_mcs_coverage_mean": 0.6917893790004126,
+          "ref_relaxed_mcs_coverage_mean": 0.7155342704709091,
+          "recovered_subset_precision_mean": 0.8831978144603255,
+          "recovered_subset_recall_mean": 0.737999329228219,
+          "recovered_subset_f1_mean": 0.7860605480916217,
+          "atom_auprc": 0.399539264294979
+        },
+        "topological": {
+          "n_bgc": 25,
+          "n_atoms": 1264,
+          "positive_control_pks_rate": 0.23575949367088608,
+          "pred_pks_rate": 0.4454113924050633,
+          "atom_accuracy": 0.6147151898734177,
+          "pks_recall_mean": 0.6687196734107488,
+          "tailoring_recall_mean": 0.5813335134023238,
+          "ref_strict_mcs_coverage_mean": 0.4167504979037427,
+          "ref_relaxed_mcs_coverage_mean": 0.7218329390612559,
+          "recovered_subset_precision_mean": 0.9235903529656752,
+          "recovered_subset_recall_mean": 0.5438121758104154,
+          "recovered_subset_f1_mean": 0.6258137566392226,
+          "atom_auprc": 0.3171481473128677
+        }
+      },
+      "checkpoint": "../models/maxcore_gat_library_a_jn_whitelist_bulk_v1/best_atom_gat.pt",
+      "epoch": 16,
+      "val_auprc": 0.9998528193576588
+    }
+  }
+}

@@ -1,0 +1,58 @@
+{
+  "name": "halogenation_allylic_4013062",
+  "pks_smiles": "C=CCC(=CC(CC(OC)C(O)C(O)C(=O)C(CC)C(O)c1ccc(N)cc1)OC)C(=O)C(C)C(=O)O",
+  "aug_smiles": "*C(*=*)C(=CC(CC(OC)C(O)C(O)C(=O)C(CC)C(O)c1ccc(N)cc1)OC)C(=O)C(C)C(=O)O",
+  "figure": "data/case_study/training_aug/halogenation_allylic_4013062.png",
+  "caption": [
+    "Post-PKS tailoring: allylic",
+    "Highlight: 1 core attachment site(s) | 4 product atom(s) in tailoring decoration + interface",
+    "",
+    "Sequence:",
+    "  (1) PKS core \u2014 37 heavy atoms; green = reactive site for tailoring",
+    "  (2) C\u2013H halogenation (Cl/Br) at aromatic, \u03b1-carbonyl, or allylic sites",
+    "  \u2192 product (+3 tailoring atoms); green = added decoration + bond to core",
+    "",
+    "Training generator: 02c_generate_halogenation_augmentations.py",
+    "Enzyme family: halogenases (FADH\u2082-dependent, radical SAM)",
+    "JN3604IMT rule origin (cofactor-matched from tailoring rules TSV):",
+    "  \u2022 rule0183_1, cofactor HCl \u2014 enzymes: A5JTM5, C7EW69, O85078, Q9LCU3",
+    "Note: Biomimetic site SMARTS; JN halogen rules used on the DORAnet path"
+  ],
+  "core_atoms": 37,
+  "aug_atoms": 38,
+  "pks_labeled_atoms": 35,
+  "tailoring_atoms": 3,
+  "highlight_core_atoms": 1,
+  "highlight_aug_atoms": 4,
+  "source": "halogenation",
+  "tailoring_class": "allylic",
+  "n_added_atoms": 1,
+  "triplet_id": 4013062,
+  "labeling": "Green = tailoring decoration + PKS attachment site (not full PKS backbone)",
+  "generator": "02c_generate_halogenation_augmentations.py",
+  "mechanism": "C\u2013H halogenation (Cl/Br) at aromatic, \u03b1-carbonyl, or allylic sites",
+  "enzyme_family": "halogenases (FADH\u2082-dependent, radical SAM)",
+  "jn_note": "Biomimetic site SMARTS; JN halogen rules used on the DORAnet path",
+  "jn_cofactor_analog": [
+    "HBr",
+    "HCl"
+  ],
+  "jn_rule_samples": [
+    {
+      "rule": "rule0183_1",
+      "enzymes": [
+        "A5JTM5",
+        "C7EW69",
+        "O85078",
+        "Q9LCU3"
+      ],
+      "cofactor": "HCl"
+    }
+  ],
+  "sample_uniprot_ids": [
+    "A5JTM5",
+    "C7EW69",
+    "O85078",
+    "Q9LCU3"
+  ]
+}

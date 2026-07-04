@@ -1,0 +1,27 @@
+{
+  "raw_set": "/data/lukecarlate/MaxCore_GAT/raw_set.csv",
+  "threshold": 0.5,
+  "positive_control_definition": "MCS map last module intermediate (max module_num) -> final product; mapped atoms = PKS (1), unmapped = tailoring (0)",
+  "n_bgc_labeled_ok": 81,
+  "models": {
+    "atom_gat": {
+      "model": "atom_gat",
+      "n_bgc_ok": 81,
+      "n_bgc_total_attempted": 81,
+      "n_atoms_evaluated": 4109,
+      "positive_control_pks_rate": 0.29642248722316866,
+      "pred_pks_rate": 0.5894378194207837,
+      "atom_auprc": 0.3652519550194432,
+      "atom_f1": 0.5087912087912088,
+      "atom_accuracy": 0.5648576295935751,
+      "pks_recall_mean": 0.7572138083981856,
+      "tailoring_recall_mean": 0.4518806590794792,
+      "pks_fraction_mae": 0.31781761994061525,
+      "pks_fraction_pearson_r": 0.3338717252131803,
+      "atom_roc_auc": 0.6358529301342313,
+      "checkpoint": "/data/lukecarlate/MaxCore_GAT/PolyketideClassifier2/models/maxcore_gat_library_a_jn_whitelist_bulk_v1/best_atom_gat.pt",
+      "epoch": 14,
+      "val_auprc": 0.9998515384994213
+    }
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "triplets_path": "../data/processed/pks_tailoring_augmentations.parquet",
+  "n_triplets": 58388,
+  "n_components": 6182,
+  "split_counts": {
+    "train": 46710,
+    "test": 5839,
+    "val": 5839
+  },
+  "ratios": [
+    0.8,
+    0.1,
+    0.1
+  ]
+}

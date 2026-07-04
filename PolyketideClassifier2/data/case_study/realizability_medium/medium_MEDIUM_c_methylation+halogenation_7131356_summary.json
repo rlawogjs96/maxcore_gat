@@ -1,0 +1,357 @@
+{
+  "name": "medium_MEDIUM_c_methylation+halogenation_7131356",
+  "pks_smiles": "CCC1C(=O)CC(C(CC)C(O)c2ccc(N)cc2)OC1=O",
+  "aug_smiles": "*c1cc(C(O)C(C(C)C)C2CC(=O)C(CC)C(=O)O2)ccc1N",
+  "figure": "data/case_study/realizability_medium/medium_MEDIUM_c_methylation+halogenation_7131356.png",
+  "caption": [
+    "Post-PKS tailoring: c methylation \u2192 halogenation",
+    "Highlight: 3-panel cascade \u2014 green = PKS core; pink = step-1 tailoring (panel 2) then step-2 tailoring (panel 3)",
+    "",
+    "Sequence:",
+    "  (1) PKS core \u2014 22 heavy atoms; green = reactive site for tailoring",
+    "  (2) C-methylation \u2014 see panel 2",
+    "  (3) C\u2013H halogenation \u2014 see panel 3",
+    "  (4) final product (+2 tailoring atoms vs core)",
+    "",
+    "Training generator: 02d_generate_stacked_augmentations.py",
+    "Enzyme family: multi-enzyme tailoring cascade",
+    "JN3604IMT rule origin (scaffold-ranked from tailoring rules TSV):",
+    "  \u2022 rule0043_12 [c_methylation], cofactor METHYL_DONOR_CoF, rule scaffold aliphatic \u2014 enzymes: E9NH33, F5HSX5, G0YUP0, G0YUP4, I1RJD6",
+    "      retrieval level L2/3",
+    "      note: Substrate matched rule acceptor, but curated enzyme context is not PKS-tailoring.",
+    "  \u2022 rule0183_2 [halogenation], cofactor HBr, rule scaffold generic \u2014 enzymes: A4PEU6, A8CFB7",
+    "      retrieval level L2/3",
+    "      note: No non-trivial acceptor SMARTS on rule; only atom-map stubs like [#8:3] were filtered.",
+    "Overall enzyme retrieval: L2/3 (L1=cofactor, L2=reaction center, L3=scaffold-aware)",
+    "Note: Each step maps to a JN cofactor class; order encoded in tailoring_class",
+    "",
+    "Biological realizability audit (chemistry-first, not JN enzyme IDs):",
+    "  Verdict: MEDIUM",
+    "  Known tailoring chemistry and actinomycete enzyme families exist, but direct PKS cascade or scaffold precedent is partial or unobserved for this sequence.",
+    "  Cascade precedent: PARTIAL \u00b7 scaffold: macrolide (YES NP precedent)",
+    "  Related NPs: Halogenated aromatic polyketides with methyl groups (elloramycin class)",
+    "  Step 1 (c_methylation): chemistry RARE, enzyme support MODERATE, PKS precedent PARTIAL",
+    "      families: PKS-associated SAM C-methyltransferases, Filipin / tautomycin C-MTases",
+    "  Step 2 (halogenation): chemistry KNOWN, enzyme support STRONG, PKS precedent YES",
+    "      families: FADH2-dependent tryptophan/halogenase family, Radical SAM halogenases"
+  ],
+  "realizability": {
+    "pks_smiles": "CCC1C(=O)CC(C(CC)C(O)c2ccc(N)cc2)OC1=O",
+    "aug_smiles": "*c1cc(C(O)C(C(C)C)C2CC(=O)C(CC)C(=O)O2)ccc1N",
+    "tailoring_class": "c_methylation+halogenation",
+    "steps": [
+      {
+        "edit_class": "c_methylation",
+        "substrate_smiles": "CCC1C(=O)CC(C(CC)C(O)c2ccc(N)cc2)OC1=O",
+        "structural_feasibility": {
+          "feasible": true,
+          "reason": "Substrate contains a plausible reaction handle for this edit class.",
+          "handles": [
+            "methylatable_CH2"
+          ]
+        },
+        "chemistry_score": "RARE",
+        "chemistry_rationale": "SAM-dependent C-methylation occurs on polyketide scaffolds (e.g. tautomycin, filipin, aklanonic acid) but is less common than O-methylation and often targets activated or pre-functionalized carbons.",
+        "enzyme_families": [
+          {
+            "name": "PKS-associated SAM C-methyltransferases (DnrC / aklanonic acid MTase class)",
+            "support": "MODERATE",
+            "actinomycete": true,
+            "pks_examples": [
+              "doxorubicin",
+              "aklavinone"
+            ]
+          },
+          {
+            "name": "Filipin / tautomycin C-MTases",
+            "support": "MODERATE",
+            "actinomycete": true,
+            "pks_examples": [
+              "filipin",
+              "tautomycin"
+            ]
+          },
+          {
+            "name": "General SAM methyltransferases (non-PKS-specialized)",
+            "support": "WEAK",
+            "actinomycete": true,
+            "pks_examples": []
+          }
+        ],
+        "enzyme_family_support": "MODERATE",
+        "pks_precedent": "PARTIAL",
+        "pks_precedent_examples": [
+          "MIBiG BGC0000218 dnrC (anthracycline C-methylation)",
+          "MIBiG BGC0000265 aklanonic acid C-methylation"
+        ],
+        "jn_weak_evidence": {}
+      },
+      {
+        "edit_class": "halogenation",
+        "substrate_smiles": "CCC(C1CC(=O)C(C(C)C)C(=O)O1)C(O)c1ccc(N)cc1",
+        "structural_feasibility": {
+          "feasible": true,
+          "reason": "Substrate contains a plausible reaction handle for this edit class.",
+          "handles": [
+            "aromatic_CH",
+            "activated_CH2"
+          ]
+        },
+        "chemistry_score": "KNOWN",
+        "chemistry_rationale": "FADH2-dependent and radical SAM halogenases install Cl/Br on aromatic and activated positions in bacterial natural product pathways including polyketide-derived scaffolds.",
+        "enzyme_families": [
+          {
+            "name": "FADH2-dependent tryptophan/halogenase family (Hal/SgcC3-like)",
+            "support": "STRONG",
+            "actinomycete": true,
+            "pks_examples": [
+              "salinosporamide pathway",
+              "rebeccamycin"
+            ]
+          },
+          {
+            "name": "Radical SAM halogenases",
+            "support": "MODERATE",
+            "actinomycete": true,
+            "pks_examples": [
+              "cryptophycin",
+              "polyketide hybrid halogenation"
+            ]
+          }
+        ],
+        "enzyme_family_support": "STRONG",
+        "pks_precedent": "YES",
+        "pks_precedent_examples": [
+          "MIBiG BGC0000899 salinosporamide (halogenated polyketide-derived)",
+          "MIBiG BGC0000219 elloramycin chlorination"
+        ],
+        "jn_weak_evidence": {}
+      }
+    ],
+    "cascade": {
+      "sequence": "c_methylation+halogenation",
+      "sequence_precedent": "PARTIAL",
+      "sequence_notes": "Both chemistries known on PKS-derived scaffolds; combined sequence less common than glycosylation stacks.",
+      "precedent_products": [
+        "Halogenated aromatic polyketides with methyl groups (elloramycin class)"
+      ],
+      "actinomycete_enzyme_classes": true,
+      "pks_core_scaffold": "macrolide",
+      "final_scaffold_family": "macrolide",
+      "final_scaffold_description": "Macrolactone-containing polyketide.",
+      "scaffold_precedent": "YES"
+    },
+    "verdict": "MEDIUM",
+    "verdict_reason": "Known tailoring chemistry and actinomycete enzyme families exist, but direct PKS cascade or scaffold precedent is partial or unobserved for this sequence."
+  },
+  "core_atoms": 22,
+  "aug_atoms": 24,
+  "pks_labeled_atoms": 22,
+  "tailoring_atoms": 2,
+  "highlight_core_atoms": 2,
+  "highlight_aug_atoms": 4,
+  "product_pks_atoms": 22,
+  "product_tailoring_atoms": 1,
+  "intermediate_atoms": 23,
+  "step1_tailoring_atoms": 1,
+  "step2_tailoring_atoms": 1,
+  "stacked_panels": 3,
+  "source": "stacked",
+  "tailoring_class": "c_methylation+halogenation",
+  "n_added_atoms": 2,
+  "triplet_id": 7131356,
+  "labeling": "Green = tailoring decoration + PKS attachment site (not full PKS backbone)",
+  "generator": "02d_generate_stacked_augmentations.py",
+  "mechanism": "Sequential post-PKS tailoring (composed single-step edits)",
+  "enzyme_family": "multi-enzyme tailoring cascade",
+  "jn_note": "Each step maps to a JN cofactor class; order encoded in tailoring_class",
+  "jn_cofactor_analog": [
+    "METHYL_DONOR_CoF",
+    "HBr",
+    "HCl"
+  ],
+  "jn_rule_samples": [
+    {
+      "rule": "rule0043_12",
+      "enzymes": [
+        "E9NH33",
+        "F5HSX5",
+        "G0YUP0",
+        "G0YUP4",
+        "I1RJD6",
+        "A3KI18",
+        "A4FG18",
+        "C4R7Z3"
+      ],
+      "edit_class": "c_methylation",
+      "smarts": "[#6;$([#6&!R]-[#6&!R]):1].[#6:2]-[#16+:3]>>[#16+0:3].[#6:1]-[#6:2]",
+      "reactants": "Any;METHYL_DONOR_CoF",
+      "rule_scaffold": "aliphatic",
+      "substrate_scaffold": "polyketide_macrolide",
+      "cofactor_match": true,
+      "cofactor_match_score": 1.0,
+      "reaction_center_match": true,
+      "reaction_center_match_score": 1.0,
+      "scaffold_match": true,
+      "scaffold_compat_score": 4.0,
+      "acceptor_detail": {
+        "acceptor_queries": [
+          "[#6;$([#6&!R]-[#6&!R]):1]"
+        ],
+        "matched_queries": [
+          "[#6;$([#6&!R]-[#6&!R]):1]"
+        ],
+        "match_type": "strict",
+        "acceptor_match_score": 10.0,
+        "loose_match_score": 0.0
+      },
+      "acceptor_match_score": 10.0,
+      "curated_enzyme_context_score": -6.0,
+      "curated_enzyme_context_parts": {
+        "edit_class_match": 3.0,
+        "scaffold_class_match": 0.0,
+        "pathway_context_match": 0.0,
+        "misannotation_penalty": -6.0
+      },
+      "rank_score": 14.0,
+      "retrieval_tiers": {
+        "retrieval_level": 2,
+        "L1_cofactor": true,
+        "L2_reaction_center": true,
+        "L3_scaffold_aware": false,
+        "substrate_scaffold": "polyketide_macrolide",
+        "rule_scaffold": "aliphatic",
+        "acceptor_match_type": "strict",
+        "matched_acceptor_queries": [
+          "[#6;$([#6&!R]-[#6&!R]):1]"
+        ],
+        "top_enzyme_context_score": 0.0,
+        "notes": [
+          "Substrate matched rule acceptor, but curated enzyme context is not PKS-tailoring."
+        ]
+      },
+      "retrieval_source": "scaffold_ranked",
+      "cofactor": "METHYL_DONOR_CoF",
+      "step": "c_methylation"
+    },
+    {
+      "rule": "rule0183_2",
+      "enzymes": [
+        "A4PEU6",
+        "A8CFB7"
+      ],
+      "edit_class": "halogenation",
+      "smarts": "[#17:1].[#6;$([#6&R]1-&@[#6&R](-&!@[#17&!R])-&@[#6&R](-&!@[#17&!R])-&@[#6&R]-&@[#6&R](-&@[#6&R]-&@1-&!@[#17&!R])-&!@[#17&!R]):2]-[#8:3]>>[#6:2]-[#17:1].[#8:3]",
+      "reactants": "HCl;Any",
+      "rule_scaffold": "generic",
+      "substrate_scaffold": "polyketide_macrolide",
+      "cofactor_match": true,
+      "cofactor_match_score": 1.0,
+      "reaction_center_match": true,
+      "reaction_center_match_score": 1.0,
+      "scaffold_match": false,
+      "scaffold_compat_score": 1.0,
+      "acceptor_detail": {
+        "acceptor_queries": [],
+        "matched_queries": [],
+        "match_type": "none",
+        "acceptor_match_score": 0.0,
+        "loose_match_score": 0.0
+      },
+      "acceptor_match_score": 0.0,
+      "curated_enzyme_context_score": 0.0,
+      "curated_enzyme_context_parts": {
+        "edit_class_match": 0.0,
+        "scaffold_class_match": 0.0,
+        "pathway_context_match": 0.0,
+        "misannotation_penalty": 0.0
+      },
+      "rank_score": 1.0,
+      "retrieval_tiers": {
+        "retrieval_level": 2,
+        "L1_cofactor": true,
+        "L2_reaction_center": true,
+        "L3_scaffold_aware": false,
+        "substrate_scaffold": "polyketide_macrolide",
+        "rule_scaffold": "generic",
+        "acceptor_match_type": "none",
+        "matched_acceptor_queries": [],
+        "top_enzyme_context_score": 0.0,
+        "notes": [
+          "No non-trivial acceptor SMARTS on rule; only atom-map stubs like [#8:3] were filtered."
+        ]
+      },
+      "retrieval_source": "scaffold_ranked",
+      "cofactor": "HBr",
+      "step": "halogenation"
+    }
+  ],
+  "enzyme_retrieval": {
+    "retrieval_ladder": {
+      "L1": "cofactor / donor class",
+      "L2": "reaction-center class (O/C/N, \u2026)",
+      "L3": "scaffold-aware rule + enzyme"
+    },
+    "overall_retrieval_level": 2,
+    "step_assessments": [
+      {
+        "step": "c_methylation",
+        "rule": "rule0043_12",
+        "enzymes": [
+          "E9NH33",
+          "F5HSX5",
+          "G0YUP0",
+          "G0YUP4",
+          "I1RJD6"
+        ],
+        "retrieval_level": 2,
+        "L1_cofactor": true,
+        "L2_reaction_center": true,
+        "L3_scaffold_aware": false,
+        "substrate_scaffold": "polyketide_macrolide",
+        "rule_scaffold": "aliphatic",
+        "acceptor_match_type": "strict",
+        "matched_acceptor_queries": [
+          "[#6;$([#6&!R]-[#6&!R]):1]"
+        ],
+        "top_enzyme_context_score": 0.0,
+        "notes": [
+          "Substrate matched rule acceptor, but curated enzyme context is not PKS-tailoring."
+        ]
+      },
+      {
+        "step": "halogenation",
+        "rule": "rule0183_2",
+        "enzymes": [
+          "A4PEU6",
+          "A8CFB7"
+        ],
+        "retrieval_level": 2,
+        "L1_cofactor": true,
+        "L2_reaction_center": true,
+        "L3_scaffold_aware": false,
+        "substrate_scaffold": "polyketide_macrolide",
+        "rule_scaffold": "generic",
+        "acceptor_match_type": "none",
+        "matched_acceptor_queries": [],
+        "top_enzyme_context_score": 0.0,
+        "notes": [
+          "No non-trivial acceptor SMARTS on rule; only atom-map stubs like [#8:3] were filtered."
+        ]
+      }
+    ]
+  },
+  "sample_uniprot_ids": [
+    "E9NH33",
+    "F5HSX5",
+    "G0YUP0",
+    "G0YUP4",
+    "I1RJD6",
+    "A3KI18",
+    "A4FG18",
+    "C4R7Z3",
+    "A4PEU6",
+    "A8CFB7"
+  ],
+  "intermediate_smiles": "CCC1C(=O)CC(C(C(C)C)C(O)c2ccc(N)cc2)OC1=O"
+}

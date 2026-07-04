@@ -1,0 +1,88 @@
+{
+  "catalog_parquet": "/data/lukecarlate/MaxCore_GAT/PolyketideClassifier2/data/library_a/augmentations/jn/integrated_tailoring_train_v1/catalog.parquet",
+  "n_rows": 652,
+  "n_unique_cores": 113,
+  "n_unique_triplets": 652,
+  "by_source": [
+    {
+      "id": "balanced_base",
+      "rows_in_filtered": 159,
+      "rows_in_catalog": 159,
+      "row_fraction": 1.0,
+      "max_rows": null,
+      "oversample_factor": 1
+    },
+    {
+      "id": "small_hetero_methylation",
+      "rows_in_filtered": 93,
+      "rows_in_catalog": 60,
+      "row_fraction": 1.0,
+      "max_rows": 60,
+      "oversample_factor": 1
+    },
+    {
+      "id": "small_c_methylation",
+      "rows_in_filtered": 47,
+      "rows_in_catalog": 47,
+      "row_fraction": 1.0,
+      "max_rows": 60,
+      "oversample_factor": 1
+    },
+    {
+      "id": "small_hydroxylation",
+      "rows_in_filtered": 100,
+      "rows_in_catalog": 80,
+      "row_fraction": 1.0,
+      "max_rows": 80,
+      "oversample_factor": 1
+    },
+    {
+      "id": "redox_carbonyl_reduction",
+      "rows_in_filtered": 265,
+      "rows_in_catalog": 60,
+      "row_fraction": 1.0,
+      "max_rows": 60,
+      "oversample_factor": 1
+    },
+    {
+      "id": "redox_alcohol_oxidation",
+      "rows_in_filtered": 302,
+      "rows_in_catalog": 60,
+      "row_fraction": 1.0,
+      "max_rows": 60,
+      "oversample_factor": 1
+    },
+    {
+      "id": "glycosylation_standard",
+      "rows_in_filtered": 264,
+      "rows_in_catalog": 80,
+      "row_fraction": 1.0,
+      "max_rows": 80,
+      "oversample_factor": 1
+    },
+    {
+      "id": "stacked_standard",
+      "rows_in_filtered": 165,
+      "rows_in_catalog": 60,
+      "row_fraction": 1.0,
+      "max_rows": 60,
+      "oversample_factor": 1
+    },
+    {
+      "id": "sequential_standard",
+      "rows_in_filtered": 194,
+      "rows_in_catalog": 60,
+      "row_fraction": 1.0,
+      "max_rows": 60,
+      "oversample_factor": 1
+    }
+  ],
+  "source_counts": {
+    "small_tailoring": 181,
+    "balanced_base": 159,
+    "redox_quota": 120,
+    "glycosylation": 79,
+    "sequential": 57,
+    "stacked": 56
+  }
+}

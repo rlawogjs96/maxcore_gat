@@ -1,0 +1,36 @@
+Processed 200/4855 cores | rows: 597
+Processed 400/4855 cores | rows: 1197
+Processed 600/4855 cores | rows: 1797
+Processed 800/4855 cores | rows: 2397
+Processed 1000/4855 cores | rows: 2997
+Processed 1200/4855 cores | rows: 3597
+Processed 1400/4855 cores | rows: 4197
+Processed 1600/4855 cores | rows: 4797
+Processed 1800/4855 cores | rows: 5397
+Processed 2000/4855 cores | rows: 5997
+Processed 2200/4855 cores | rows: 6597
+Processed 2400/4855 cores | rows: 7197
+Processed 2600/4855 cores | rows: 7797
+Processed 2800/4855 cores | rows: 8397
+Processed 3000/4855 cores | rows: 8997
+Processed 3200/4855 cores | rows: 9597
+Processed 3400/4855 cores | rows: 10197
+Processed 3600/4855 cores | rows: 10797
+Processed 3800/4855 cores | rows: 11397
+Processed 4000/4855 cores | rows: 11997
+Processed 4200/4855 cores | rows: 12597
+Processed 4400/4855 cores | rows: 13197
+Processed 4600/4855 cores | rows: 13797
+Processed 4800/4855 cores | rows: 14397
+Wrote 14562 unique candidate SMILES -> ../data/processed/de_novo_sequential_candidates_SMILES.txt
+
+============================================================
+SEQUENTIAL TAILORING SUMMARY
+============================================================
+Cores processed:     4855
+Cores skipped:       1
+Products generated:  14562
+Total rows:          14562
+Step breakdown:      {'c_methylation': 10161, 'halogenation': 2822, 'o_methylation': 6532, 'glycosylation': 12600, 'acylation': 3362, 'oxidation': 848}
+Seq length counts:   {4: 3591, 2: 3686, 3: 3652, 1: 3633}
+============================================================

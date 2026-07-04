@@ -1,0 +1,56 @@
+{
+  "purpose": "Library A/B/C core paths and augmentation roots. Do not delete tier-era parquets blindly.",
+  "keep_in_place": [
+    "genai_*.parquet",
+    "code/pks_augmentation_pairs*.parquet",
+    "data/labels/**",
+    "data/case_study/**"
+  ],
+  "safe_to_archive_to_legacy_pre_artificial": [
+    "pks_glycosylation_augmentations.parquet",
+    "pks_halogenation_augmentations.parquet",
+    "pks_acylation_augmentations.parquet",
+    "pks_stacked_augmentations.parquet",
+    "pks_sequential_tier_a_augmentations.parquet",
+    "pks_sequential_tier_b_natprod_augmentations.parquet",
+    "pks_tailoring_augmentations.parquet",
+    "pks_tailoring_tier_a_4_7_gen1_augmentations.parquet",
+    "pks_tailoring_tier_bc_augmentations.parquet",
+    "pks_*_ided.parquet",
+    "pks_*.pre_realism_v1.parquet",
+    "maxcore_filtered/",
+    "maxcore_triplets_catalog.parquet"
+  ],
+  "libraries": {
+    "library_a": {
+      "extensions": "4-7",
+      "cores": "libraries/library_a/pks_library_a_bulk_no_stereo_SMILES.txt",
+      "n_unique": 1000000,
+      "generator": "01_generate_artificial_PKS_cores.py --profile library_a",
+      "augmentations": "libraries/library_a/augmentations/"
+    },
+    "library_b": {
+      "extensions": "7-12",
+      "cores": "libraries/library_b/pks_library_b_7_12ext_no_stereo_SMILES.txt",
+      "n_unique": 64646,
+      "source": "filtered from pks_products_tier_b_4_12ext_* (removed 32332 cores with ext 4-6)",
+      "augmentations": "libraries/library_b/augmentations/"
+    },
+    "library_c": {
+      "extensions": "13-28",
+      "cores": "libraries/library_c/pks_library_c_13_28ext_no_stereo_SMILES.txt",
+      "n_unique": 97425,
+      "source": "symlink to pks_products_tier_c_13_28ext_*",
+      "augmentations": "libraries/library_c/augmentations/"
+    }
+  },
+  "superseded_pilot_outputs": {
+    "pks_library_b_stereo_linear_with_stereo_SMILES.txt": "4-7 ext pilot; superseded by library_a band + library_b 7-12",
+    "pks_library_c_macrocyclic_with_stereo_SMILES.txt": "4-7 ext macrocycle pilot; superseded"
+  },
+  "tier_source_corpora": {
+    "tier_b_4_12ext": "pks_products_tier_b_4_12ext_no_stereo_mal_mmal_mxmal_emal_allylmal_hmal_SMILES.txt",
+    "tier_c_13_28ext": "pks_products_tier_c_13_28ext_no_stereo_mal_mmal_mxmal_emal_allylmal_butmal_hmal_isobutmal_disobutmal_dcp_hexmal_SMILES.txt"
+  },
+  "note": "Active training manifest: data/atom_attribution/maxcore/train_manifest.json"
+}

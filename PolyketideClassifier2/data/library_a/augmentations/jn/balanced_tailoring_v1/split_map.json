@@ -1,0 +1,15 @@
+{
+  "catalog_parquet": "/data/lukecarlate/MaxCore_GAT/PolyketideClassifier/data/library_a/augmentations/jn/balanced_tailoring_v1/catalog.parquet",
+  "n_triplets": 159,
+  "n_components": 44,
+  "split_counts": {
+    "train": 127,
+    "val": 16,
+    "test": 16
+  },
+  "ratios": [
+    0.8,
+    0.1,
+    0.1
+  ]
+}

@@ -1,0 +1,58 @@
+{
+  "name": "enzymatic_tailoring_acylation_row",
+  "pks_smiles": "C=CCC(C(=O)O)C(O)C(OC)C(O)C(C)CC",
+  "aug_smiles": "C=CCC(C(O)C(OC)C(O)C(C)CC)C(O)(O)CC(=O)SCCNC(=O)CCNC(=O)[C@H](O)C(C)(C)COP(=O)(O)OP(=O)(O)OC[C@H]1O[C@@H](n2cnc3c(N)ncnc32)[C@H](O)[C@@H]1OP(=O)(O)O",
+  "figure": "data/case_study/training_aug/enzymatic_tailoring_acylation_row.png",
+  "caption": [
+    "Post-PKS tailoring: acylation",
+    "Highlight: 1 core attachment site(s) | 53 product atom(s) in tailoring decoration + interface",
+    "",
+    "Sequence:",
+    "  (1) PKS core \u2014 18 heavy atoms; green = reactive site for tailoring",
+    "  (2) DORAnet forward expansion on JN3604IMT tailoring ruleset (acylation edit)",
+    "  \u2192 product (+52 tailoring atoms); green = added decoration + bond to core",
+    "",
+    "Training generator: 02_generate_PKS_augmentations.py",
+    "JN3604IMT rule origin (cofactor-matched from tailoring rules TSV):",
+    "  \u2022 rule0042_01, cofactor ACETYL-COA \u2014 enzymes: A0A0J9X276, B0V6J7, O25094, Q0P9D1, Q5FAE1"
+  ],
+  "core_atoms": 18,
+  "aug_atoms": 69,
+  "pks_labeled_atoms": 17,
+  "tailoring_atoms": 52,
+  "highlight_core_atoms": 1,
+  "highlight_aug_atoms": 53,
+  "source": "enzymatic_tailoring",
+  "tailoring_class": "acylation",
+  "n_added_atoms": 51,
+  "triplet_id": null,
+  "labeling": "Green = tailoring decoration + PKS attachment site (not full PKS backbone)",
+  "generator": "02_generate_PKS_augmentations.py",
+  "mechanism": "DORAnet forward expansion on JN3604IMT tailoring ruleset (acylation edit)",
+  "jn_ruleset": "JN3604IMT_tailoring_rules.tsv (PKS_TAILORING cofactor filter)",
+  "jn_cofactors": [
+    "ACETYL-COA"
+  ],
+  "jn_rule_samples": [
+    {
+      "rule": "rule0042_01",
+      "enzymes": [
+        "A0A0J9X276",
+        "B0V6J7",
+        "O25094",
+        "Q0P9D1",
+        "Q5FAE1",
+        "Q8FBQ3"
+      ],
+      "cofactor": "ACETYL-COA"
+    }
+  ],
+  "sample_uniprot_ids": [
+    "A0A0J9X276",
+    "B0V6J7",
+    "O25094",
+    "Q0P9D1",
+    "Q5FAE1",
+    "Q8FBQ3"
+  ]
+}

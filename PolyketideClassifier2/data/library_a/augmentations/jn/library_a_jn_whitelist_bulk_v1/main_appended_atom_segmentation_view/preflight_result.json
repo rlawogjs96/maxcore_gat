@@ -1,0 +1,12 @@
+{
+  "train_pks_atom_fraction_mean": 0.7564089325213977,
+  "min_limit": 0.65,
+  "max_limit": 0.8,
+  "target": [
+    0.7,
+    0.78
+  ],
+  "passed": true,
+  "ready_to_train": true,
+  "action": "Proceed to 24_train_atom_gat.py --profile maxcore"
+}

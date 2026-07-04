@@ -1,0 +1,101 @@
+{
+  "catalog_parquet": "/data/lukecarlate/MaxCore_GAT/PolyketideClassifier2/data/library_a/augmentations/jn/library_a_jn_whitelist_bulk_v1/catalog.parquet",
+  "n_rows": 320000,
+  "n_unique_cores": 86679,
+  "source_counts": {
+    "glycosylation": 100000,
+    "stacked": 80000,
+    "sequential": 80000,
+    "synthetic_JN_tailoring": 60000
+  },
+  "tailoring_burden_counts": {
+    "multi_step": 159985,
+    "large": 110532,
+    "small": 47383,
+    "medium": 2100
+  },
+  "tailoring_class_counts": {
+    "None": 100000,
+    "c_methylation+glycosylation": 28914,
+    "o_methylation+glycosylation": 26395,
+    "hydroxylation_proxy": 20172,
+    "hetero_methylation": 19587,
+    "o_methylation+halogenation": 14528,
+    "c_methylation+halogenation": 13308,
+    "glycosylation": 9863,
+    "c_methylation": 8289,
+    "glycosylation+glycosylation": 3968,
+    "c_methylation+c_methylation": 2524,
+    "glycosylation+c_methylation": 2437,
+    "glycosylation+o_methylation": 2388,
+    "acyl_transfer": 2100,
+    "oxidation+glycosylation": 1719,
+    "o_methylation+c_methylation": 1567,
+    "c_methylation+c_methylation+c_methylation": 1209,
+    "glycosylation+glycosylation+o_methylation": 1190,
+    "glycosylation+acylation": 1151,
+    "c_methylation+o_methylation": 1132,
+    "glycosylation+glycosylation+c_methylation": 1113,
+    "acylation+glycosylation": 998,
+    "o_methylation+o_methylation": 892,
+    "c_methylation+c_methylation+c_methylation+c_methylation": 811,
+    "c_methylation+glycosylation+glycosylation": 790,
+    "glycosylation+c_methylation+glycosylation": 767,
+    "glycosylation+halogenation": 701,
+    "halogenation+glycosylation": 687,
+    "glycosylation+o_methylation+glycosylation": 677,
+    "acylation+c_methylation": 627,
+    "o_methylation+c_methylation+c_methylation": 618,
+    "glycosylation+c_methylation+c_methylation": 618,
+    "o_methylation+glycosylation+glycosylation": 607,
+    "glycosylation+glycosylation+glycosylation": 587,
+    "c_methylation+acylation": 581,
+    "glycosylation+o_methylation+c_methylation": 569,
+    "glycosylation+glycosylation+acylation": 559,
+    "c_methylation+glycosylation+c_methylation": 552,
+    "glycosylation+o_methylation+o_methylation": 533,
+    "glycosylation+c_methylation+o_methylation": 526,
+    "c_methylation+glycosylation+o_methylation": 495,
+    "o_methylation+acylation": 478,
+    "acylation+o_methylation": 473,
+    "o_methylation+glycosylation+c_methylation": 433,
+    "c_methylation+c_methylation+glycosylation": 424,
+    "o_methylation+c_methylation+c_methylation+c_methylation": 412,
+    "c_methylation+o_methylation+glycosylation": 402,
+    "glycosylation+glycosylation+c_methylation+c_methylation": 399,
+    "o_methylation+c_methylation+glycosylation": 393,
+    "o_methylation+glycosylation+o_methylation": 384
+  },
+  "parent_rule_counts": {
+    "None": 260000,
+    "rule0004": 20172,
+    "rule0011": 19587,
+    "rule0009": 9863,
+    "rule0043": 8278,
+    "rule0042": 2100
+  },
+  "n_added_atoms": {
+    "min": 1.0,
+    "median": 11.0,
+    "p90": 22.0,
+    "max": 45.0,
+    "bins": {
+      "negative": 0,
+      "zero": 0,
+      "small_1_2": 84825,
+      "medium_3_6": 11677,
+      "large_7_plus": 223498
+    }
+  },
+  "embedded_tailoring_atom_indices": {
+    "missing_rows": 260000,
+    "empty_embedded_rows": 0,
+    "mean_len": 0.52971875,
+    "median_len": 0.0
+  },
+  "split_pks_atom_fraction": {
+    "train": 0.7564089325213977,
+    "val": 0.7495865796769974,
+    "test": 0.7491608940100198
+  }
+}

@@ -1,0 +1,50 @@
+[
+  {
+    "id": "jn_whitelist",
+    "input": "/data/lukecarlate/MaxCore_GAT/PolyketideClassifier/data/library_a/augmentations/jn/balanced_tailoring_v1/streams/jn_whitelist.parquet",
+    "output": "/data/lukecarlate/MaxCore_GAT/PolyketideClassifier/data/library_a/augmentations/jn/balanced_tailoring_v1/maxcore_filtered/jn_whitelist.parquet",
+    "rows_in": 300,
+    "rows_out": 289,
+    "dropped": 11
+  },
+  {
+    "id": "glycosylation",
+    "input": "/data/lukecarlate/MaxCore_GAT/PolyketideClassifier/data/library_a/augmentations/jn/balanced_tailoring_v1/streams/glycosylation.parquet",
+    "output": "/data/lukecarlate/MaxCore_GAT/PolyketideClassifier/data/library_a/augmentations/jn/balanced_tailoring_v1/maxcore_filtered/glycosylation.parquet",
+    "rows_in": 264,
+    "rows_out": 264,
+    "dropped": 0
+  },
+  {
+    "id": "stacked",
+    "input": "/data/lukecarlate/MaxCore_GAT/PolyketideClassifier/data/library_a/augmentations/jn/balanced_tailoring_v1/streams/stacked.parquet",
+    "output": "/data/lukecarlate/MaxCore_GAT/PolyketideClassifier/data/library_a/augmentations/jn/balanced_tailoring_v1/maxcore_filtered/stacked.parquet",
+    "rows_in": 165,
+    "rows_out": 165,
+    "dropped": 0
+  },
+  {
+    "id": "sequential",
+    "input": "/data/lukecarlate/MaxCore_GAT/PolyketideClassifier/data/library_a/augmentations/jn/balanced_tailoring_v1/streams/sequential.parquet",
+    "output": "/data/lukecarlate/MaxCore_GAT/PolyketideClassifier/data/library_a/augmentations/jn/balanced_tailoring_v1/maxcore_filtered/sequential.parquet",
+    "rows_in": 194,
+    "rows_out": 194,
+    "dropped": 0
+  },
+  {
+    "id": "glycosylation_heavy",
+    "input": "/data/lukecarlate/MaxCore_GAT/PolyketideClassifier/data/library_a/augmentations/jn/balanced_tailoring_v1/streams/glycosylation_heavy.parquet",
+    "output": "/data/lukecarlate/MaxCore_GAT/PolyketideClassifier/data/library_a/augmentations/jn/balanced_tailoring_v1/maxcore_filtered/glycosylation_heavy.parquet",
+    "rows_in": 352,
+    "rows_out": 55,
+    "dropped": 297
+  },
+  {
+    "id": "sequential_heavy",
+    "input": "/data/lukecarlate/MaxCore_GAT/PolyketideClassifier/data/library_a/augmentations/jn/balanced_tailoring_v1/streams/sequential_heavy.parquet",
+    "output": "/data/lukecarlate/MaxCore_GAT/PolyketideClassifier/data/library_a/augmentations/jn/balanced_tailoring_v1/maxcore_filtered/sequential_heavy.parquet",
+    "rows_in": 289,
+    "rows_out": 64,
+    "dropped": 225
+  }
+]

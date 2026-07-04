@@ -1,0 +1,54 @@
+{
+  "dataset_name": "whitelist_site_filtered_v1",
+  "purpose": "MAXCore_GAT atom-label corpus",
+  "source": "Library A PKS cores",
+  "inputs": [
+    "../data/processed/libraries/library_a/pks_library_a_bulk_no_stereo_SMILES.txt"
+  ],
+  "output": "../data/library_a/augmentations/jn/redox_hydroxylation_enriched_v1/streams/jn_whitelist_more_cores.parquet",
+  "stats": "../data/library_a/augmentations/jn/redox_hydroxylation_enriched_v1/streams/jn_whitelist_more_cores_stats.json",
+  "skipped": "../data/library_a/augmentations/jn/redox_hydroxylation_enriched_v1/streams/jn_whitelist_more_cores_skipped.tsv",
+  "augmentation_type": "synthetic_JN_tailoring",
+  "is_experimental": false,
+  "rule_policy": "parent whitelist + site-aware filter + product sanity QC",
+  "parent_rules": [
+    "rule0002",
+    "rule0003",
+    "rule0004",
+    "rule0009",
+    "rule0011",
+    "rule0024",
+    "rule0042",
+    "rule0043"
+  ],
+  "uses_case_study": false,
+  "uses_permissive_bulk": false,
+  "audit_policy": "not_audited for bulk; selective audit only for representatives",
+  "schema": {
+    "primary": [
+      "pks_smiles",
+      "aug_smiles",
+      "atom_labels",
+      "core_atom_indices",
+      "tailoring_atom_indices",
+      "parent_rule",
+      "variant_rule",
+      "tailoring_class",
+      "confidence",
+      "site_pass",
+      "sanity_pass",
+      "n_added_atoms",
+      "augmentation_type",
+      "is_experimental",
+      "audit_status"
+    ],
+    "compatibility": [
+      "triplet_id",
+      "anchor_smiles",
+      "positive_smiles"
+    ],
+    "not_generated": [
+      "negative_smiles"
+    ]
+  }
+}

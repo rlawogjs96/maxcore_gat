@@ -1,0 +1,26 @@
+{
+  "inputs": [
+    "/data/lukecarlate/max_subset/PolyketideClassifier/data/processed/libraries/library_a/pks_library_a_bulk_no_stereo_SMILES.txt"
+  ],
+  "output_dir": "/data/lukecarlate/max_subset/PolyketideClassifier/data/processed/libraries/library_a/augmentations/jn",
+  "modes": [
+    "doranet"
+  ],
+  "runs": [
+    {
+      "mode": "doranet",
+      "script": "02_generate_PKS_augmentations.py",
+      "source_tag": "enzymatic_tailoring",
+      "paths": {
+        "output": "/data/lukecarlate/max_subset/PolyketideClassifier/data/processed/libraries/library_a/augmentations/jn/pks_jn_jn3604imt_gen2_augmentations.parquet",
+        "stats": "/data/lukecarlate/max_subset/PolyketideClassifier/data/processed/libraries/library_a/augmentations/jn/pks_jn_jn3604imt_gen2_stats.json",
+        "skipped": "/data/lukecarlate/max_subset/PolyketideClassifier/data/processed/libraries/library_a/augmentations/jn/pks_jn_jn3604imt_gen2_skipped.json"
+      },
+      "jn_rules": true,
+      "jn_ruleset": "JN3604IMT",
+      "command": "/home/lukecarlate/.conda/envs/biopks/bin/mpirun -np 48 /home/lukecarlate/.conda/envs/biopks/bin/python /data/lukecarlate/max_subset/PolyketideClassifier/scripts/02_generate_PKS_augmentations.py --input /data/lukecarlate/max_subset/PolyketideClassifier/data/processed/libraries/library_a/pks_library_a_bulk_no_stereo_SMILES.txt --output /data/lukecarlate/max_subset/PolyketideClassifier/data/processed/libraries/library_a/augmentations/jn/pks_jn_jn3604imt_gen2_augmentations.parquet --stats /data/lukecarlate/max_subset/PolyketideClassifier/data/processed/libraries/library_a/augmentations/jn/pks_jn_jn3604imt_gen2_stats.json --skipped /data/lukecarlate/max_subset/PolyketideClassifier/data/processed/libraries/library_a/augmentations/jn/pks_jn_jn3604imt_gen2_skipped.json --triplet-id-start 20000000 --gen 2 --max-augs 6 --ruleset JN3604IMT --batch-size 5000",
+      "returncode": -9,
+      "status": "failed"
+    }
+  ]
+}

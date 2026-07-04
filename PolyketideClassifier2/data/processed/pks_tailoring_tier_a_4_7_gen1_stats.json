@@ -1,0 +1,43 @@
+{
+  "inputs": [
+    "/data/lukecarlate/max_subset/PolyketideClassifier/data/processed/pks_products_tier_a_4_7ext_no_stereo_mal_mmal_mxmal_emal_allylmal_hmal_SMILES.txt"
+  ],
+  "gen": 1,
+  "max_augs": 6,
+  "ruleset": "PKS_TAILORING",
+  "edit_quotas": {
+    "halogenation": 1,
+    "methylation": 1,
+    "o_methylation": 1,
+    "oxidation": 2,
+    "acylation": 1
+  },
+  "batch_size_setting": 5000,
+  "triplet_id_start": 10000001,
+  "this_batch": {
+    "cores_processed": 5000,
+    "cores_successful": 5000,
+    "cores_skipped": 0,
+    "augmentations_generated": 30000
+  },
+  "cumulative": {
+    "total_augmentations": 30000,
+    "total_skipped": 0
+  },
+  "this_batch_skip_reasons": {
+    "no_products": 0,
+    "no_tailoring_kept": 0,
+    "rdkit_error": 0
+  },
+  "this_batch_augs_per_core": {
+    "mean": 6.0,
+    "median": 6.0,
+    "max": 6
+  },
+  "this_batch_atoms_added": {
+    "mean": 4.5559666666666665,
+    "median": 3.0,
+    "min": 1,
+    "max": 22
+  }
+}

@@ -1,0 +1,50 @@
+{
+  "catalog_parquet": "/data/lukecarlate/MaxCore_GAT/PolyketideClassifier/data/library_a/augmentations/jn/small_tailoring_enriched_balanced_v1/catalog.parquet",
+  "n_rows": 346,
+  "n_unique_cores": 50,
+  "n_unique_triplets": 346,
+  "by_source": [
+    {
+      "id": "jn_small_tailoring",
+      "rows_in_filtered": 244,
+      "rows_in_catalog": 244,
+      "row_fraction": 1.0,
+      "oversample_factor": 1
+    },
+    {
+      "id": "glycosylation",
+      "rows_in_filtered": 264,
+      "rows_in_catalog": 8,
+      "row_fraction": 0.03,
+      "oversample_factor": 1
+    },
+    {
+      "id": "stacked",
+      "rows_in_filtered": 165,
+      "rows_in_catalog": 5,
+      "row_fraction": 0.03,
+      "oversample_factor": 1
+    },
+    {
+      "id": "glycosylation_heavy",
+      "rows_in_filtered": 55,
+      "rows_in_catalog": 41,
+      "row_fraction": 0.75,
+      "oversample_factor": 1
+    },
+    {
+      "id": "sequential_heavy",
+      "rows_in_filtered": 64,
+      "rows_in_catalog": 48,
+      "row_fraction": 0.75,
+      "oversample_factor": 1
+    }
+  ],
+  "source_counts": {
+    "synthetic_JN_tailoring": 244,
+    "sequential_heavy": 48,
+    "glycosylation_heavy": 41,
+    "glycosylation": 8,
+    "stacked": 5
+  }
+}

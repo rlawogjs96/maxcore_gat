@@ -1,0 +1,41 @@
+{
+  "library_profile": "library_b",
+  "release_mode": "linear_released",
+  "target_unique": 75000,
+  "n_unique": 75000,
+  "min_ext": 4,
+  "max_ext": 7,
+  "macrocycle_min_ring": 12,
+  "extender_codes": [
+    "Malonyl-CoA",
+    "Methylmalonyl-CoA",
+    "mxmal",
+    "emal",
+    "allylmal",
+    "butmal",
+    "hmal",
+    "isobutmal",
+    "D-isobutmal",
+    "DCP",
+    "hexmal"
+  ],
+  "stereochemistry": "kept",
+  "extension_distribution": {
+    "4": 21849,
+    "5": 19588,
+    "6": 17507,
+    "7": 16056
+  },
+  "reject_reasons": {
+    "halogen_tailoring": 95516,
+    "no_terminal_carboxylate": 50326,
+    "glycosylation": 1399
+  },
+  "validation": {
+    "exclude_coa": true,
+    "exclude_glycosylation": true,
+    "exclude_halogen_on_core": true,
+    "linear_requires_terminal_carboxylate": true,
+    "macrocyclic_requires_ring_ge": false
+  }
+}

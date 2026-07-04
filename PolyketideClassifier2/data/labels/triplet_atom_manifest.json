@@ -1,0 +1,10 @@
+{
+  "method": "pks_precursor_atoms(pks, aug)",
+  "input": "/data/lukecarlate/MaxCore_GAT/PolyketideClassifier2/data/library_a/augmentations/jn/library_a_jn_whitelist_bulk_v1/catalog.parquet",
+  "output": "/data/lukecarlate/MaxCore_GAT/PolyketideClassifier2/data/library_a/augmentations/jn/library_a_jn_whitelist_bulk_v1/atom_labels.parquet",
+  "chunks_dir": "/data/lukecarlate/MaxCore_GAT/PolyketideClassifier2/data/library_a/augmentations/jn/library_a_jn_whitelist_bulk_v1/atom_label_chunks",
+  "n_triplets_labeled_total": 320000,
+  "n_triplets_total": 320000,
+  "n_triplets_this_run": 5000,
+  "resume": true
+}

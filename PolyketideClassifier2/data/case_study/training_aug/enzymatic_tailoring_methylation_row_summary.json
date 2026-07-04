@@ -1,0 +1,62 @@
+{
+  "name": "enzymatic_tailoring_methylation_row",
+  "pks_smiles": "C=CCC(C(=O)C1CCCCC1)C1OC(=O)C1CC",
+  "aug_smiles": "C=C(C)CC(C(=O)C1CCCCC1)C1OC(=O)C1CC",
+  "figure": "data/case_study/training_aug/enzymatic_tailoring_methylation_row.png",
+  "caption": [
+    "Post-PKS tailoring: methylation",
+    "Highlight: 1 core attachment site(s) | 2 product atom(s) in tailoring decoration + interface",
+    "",
+    "Sequence:",
+    "  (1) PKS core \u2014 19 heavy atoms; green = reactive site for tailoring",
+    "  (2) DORAnet forward expansion on JN3604IMT tailoring ruleset (methylation edit)",
+    "  \u2192 product (+1 tailoring atoms); green = added decoration + bond to core",
+    "",
+    "Training generator: 02_generate_PKS_augmentations.py",
+    "JN3604IMT rule origin (cofactor-matched from tailoring rules TSV):",
+    "  \u2022 rule0011_01, cofactor METHYL_DONOR_CoF \u2014 enzymes: A8IFQ7, F2YP45, F2YP46, I6ZPR8, O04854"
+  ],
+  "core_atoms": 19,
+  "aug_atoms": 20,
+  "pks_labeled_atoms": 19,
+  "tailoring_atoms": 1,
+  "highlight_core_atoms": 1,
+  "highlight_aug_atoms": 2,
+  "source": "enzymatic_tailoring",
+  "tailoring_class": "methylation",
+  "n_added_atoms": 1,
+  "triplet_id": null,
+  "labeling": "Green = tailoring decoration + PKS attachment site (not full PKS backbone)",
+  "generator": "02_generate_PKS_augmentations.py",
+  "mechanism": "DORAnet forward expansion on JN3604IMT tailoring ruleset (methylation edit)",
+  "jn_ruleset": "JN3604IMT_tailoring_rules.tsv (PKS_TAILORING cofactor filter)",
+  "jn_cofactors": [
+    "METHYL_DONOR_CoF"
+  ],
+  "jn_rule_samples": [
+    {
+      "rule": "rule0011_01",
+      "enzymes": [
+        "A8IFQ7",
+        "F2YP45",
+        "F2YP46",
+        "I6ZPR8",
+        "O04854",
+        "O04899",
+        "O24144",
+        "O24149"
+      ],
+      "cofactor": "METHYL_DONOR_CoF"
+    }
+  ],
+  "sample_uniprot_ids": [
+    "A8IFQ7",
+    "F2YP45",
+    "F2YP46",
+    "I6ZPR8",
+    "O04854",
+    "O04899",
+    "O24144",
+    "O24149"
+  ]
+}

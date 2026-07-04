@@ -1,0 +1,74 @@
+[
+  {
+    "id": "balanced_base",
+    "input": "/data/lukecarlate/MaxCore_GAT/PolyketideClassifier2/data/library_a/augmentations/jn/balanced_tailoring_v1/catalog.parquet",
+    "output": "/data/lukecarlate/MaxCore_GAT/PolyketideClassifier2/data/library_a/augmentations/jn/integrated_tailoring_train_v1/maxcore_filtered/balanced_base.parquet",
+    "rows_in": 159,
+    "rows_out": 159,
+    "dropped": 0
+  },
+  {
+    "id": "small_hetero_methylation",
+    "input": "/data/lukecarlate/MaxCore_GAT/PolyketideClassifier2/data/library_a/augmentations/jn/small_tailoring_enriched_balanced_v1/catalog.parquet",
+    "output": "/data/lukecarlate/MaxCore_GAT/PolyketideClassifier2/data/library_a/augmentations/jn/integrated_tailoring_train_v1/maxcore_filtered/small_hetero_methylation.parquet",
+    "rows_in": 346,
+    "rows_out": 93,
+    "dropped": 253
+  },
+  {
+    "id": "small_c_methylation",
+    "input": "/data/lukecarlate/MaxCore_GAT/PolyketideClassifier2/data/library_a/augmentations/jn/small_tailoring_enriched_balanced_v1/catalog.parquet",
+    "output": "/data/lukecarlate/MaxCore_GAT/PolyketideClassifier2/data/library_a/augmentations/jn/integrated_tailoring_train_v1/maxcore_filtered/small_c_methylation.parquet",
+    "rows_in": 346,
+    "rows_out": 47,
+    "dropped": 299
+  },
+  {
+    "id": "small_hydroxylation",
+    "input": "/data/lukecarlate/MaxCore_GAT/PolyketideClassifier2/data/library_a/augmentations/jn/small_tailoring_enriched_balanced_v1/catalog.parquet",
+    "output": "/data/lukecarlate/MaxCore_GAT/PolyketideClassifier2/data/library_a/augmentations/jn/integrated_tailoring_train_v1/maxcore_filtered/small_hydroxylation.parquet",
+    "rows_in": 346,
+    "rows_out": 100,
+    "dropped": 246
+  },
+  {
+    "id": "redox_carbonyl_reduction",
+    "input": "/data/lukecarlate/MaxCore_GAT/PolyketideClassifier2/data/library_a/augmentations/jn/redox_hydroxylation_enriched_v1_1/streams/jn_whitelist_redox_quota.parquet",
+    "output": "/data/lukecarlate/MaxCore_GAT/PolyketideClassifier2/data/library_a/augmentations/jn/integrated_tailoring_train_v1/maxcore_filtered/redox_carbonyl_reduction.parquet",
+    "rows_in": 1200,
+    "rows_out": 265,
+    "dropped": 935
+  },
+  {
+    "id": "redox_alcohol_oxidation",
+    "input": "/data/lukecarlate/MaxCore_GAT/PolyketideClassifier2/data/library_a/augmentations/jn/redox_hydroxylation_enriched_v1_1/streams/jn_whitelist_redox_quota.parquet",
+    "output": "/data/lukecarlate/MaxCore_GAT/PolyketideClassifier2/data/library_a/augmentations/jn/integrated_tailoring_train_v1/maxcore_filtered/redox_alcohol_oxidation.parquet",
+    "rows_in": 1200,
+    "rows_out": 302,
+    "dropped": 898
+  },
+  {
+    "id": "glycosylation_standard",
+    "input": "/data/lukecarlate/MaxCore_GAT/PolyketideClassifier2/data/library_a/augmentations/jn/balanced_tailoring_v1/streams/glycosylation.parquet",
+    "output": "/data/lukecarlate/MaxCore_GAT/PolyketideClassifier2/data/library_a/augmentations/jn/integrated_tailoring_train_v1/maxcore_filtered/glycosylation_standard.parquet",
+    "rows_in": 264,
+    "rows_out": 264,
+    "dropped": 0
+  },
+  {
+    "id": "stacked_standard",
+    "input": "/data/lukecarlate/MaxCore_GAT/PolyketideClassifier2/data/library_a/augmentations/jn/balanced_tailoring_v1/streams/stacked.parquet",
+    "output": "/data/lukecarlate/MaxCore_GAT/PolyketideClassifier2/data/library_a/augmentations/jn/integrated_tailoring_train_v1/maxcore_filtered/stacked_standard.parquet",
+    "rows_in": 165,
+    "rows_out": 165,
+    "dropped": 0
+  },
+  {
+    "id": "sequential_standard",
+    "input": "/data/lukecarlate/MaxCore_GAT/PolyketideClassifier2/data/library_a/augmentations/jn/balanced_tailoring_v1/streams/sequential.parquet",
+    "output": "/data/lukecarlate/MaxCore_GAT/PolyketideClassifier2/data/library_a/augmentations/jn/integrated_tailoring_train_v1/maxcore_filtered/sequential_standard.parquet",
+    "rows_in": 194,
+    "rows_out": 194,
+    "dropped": 0
+  }
+]

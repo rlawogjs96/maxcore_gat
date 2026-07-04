@@ -1,0 +1,37 @@
+{
+  "batch_size_setting": 10000,
+  "this_batch": {
+    "processed": 10000,
+    "successful": 10000,
+    "skipped": 0
+  },
+  "cumulative": {
+    "total_successful": 30000,
+    "total_skipped": 0
+  },
+  "this_batch_skip_reasons": {
+    "no_enzymatic": 0,
+    "no_synthetic": 0,
+    "all_synthetic_match_enzymatic": 0,
+    "rdkit_error": 0
+  },
+  "this_batch_similarity": {
+    "enzymatic": {
+      "mean": 0.9589732310548567,
+      "median": 0.9620253164556962,
+      "min": 0.8421052631578947,
+      "max": 1.0
+    },
+    "synthetic": {
+      "mean": 0.9180838157090948,
+      "median": 0.9344262295081968,
+      "min": 0.6170212765957447,
+      "max": 1.0
+    }
+  },
+  "this_batch_synthetic_rank_distribution": {
+    "rank_1": 8796,
+    "rank_2": 1204,
+    "rank_3_plus": 0
+  }
+}

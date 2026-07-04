@@ -1,0 +1,25 @@
+[
+  {
+    "figure": "data/case_study/training_aug/tier_b_gen2_batch_core3_gen1_baseline.png",
+    "pks_smiles": "C=CCC1=CCC(=O)C(CC=C)C(=O)C(CC)C(=O)C(CC=C)C(O)CCC(C)C(C(C)C)OC(=O)CCCC(=O)C(OC)CC(C)C1O",
+    "aug_smiles": "C=CCC1=CCC(=O)C(CC=C)C(=O)C(CC)C(=O)C(CC=C)C(O[C@H]2O[C@H](CO)[C@@H](O)[C@H](O)[C@H]2O)CCC(C)C(C(C)C)OC(=O)CCCC(=O)C(OC)CC(C)C1O",
+    "note": "Plausible O-glycosylation example (+11 HA). CoA (+51) and macrocycle graft (+56) examples removed.",
+    "tailoring_class": "glycosylation",
+    "n_added_atoms": 11
+  },
+  {
+    "figure": "data/case_study/training_aug/tier_b_natprod_gen4_input_core1.png",
+    "pks_smiles": "C=CCCC(=O)[C@@H](C(=O)[C@@H](CC)[C@@H](O)[C@@H](O)C(=O)[C@@H](C)/C=C(\\O)C(=O)O)C(C)C",
+    "note": "Input core for Tier B natprod gen4 DORAnet job (4 hops). Aug products pending parquet flush."
+  },
+  {
+    "figure": "data/case_study/training_aug/tier_b_natprod_gen4_input_core2.png",
+    "pks_smiles": "C=CC[C@@H](/C=C(\\C(C)C)[C@H](O)[C@H](C(=O)[C@H](CCCC)C[C@H](C(=O)O)C(C)C)C(C)C)C[C@@H](OC)C(=O)c1c[nH]c(Cl)c1Cl",
+    "note": "Input core for Tier B natprod gen4 DORAnet job (4 hops). Aug products pending parquet flush."
+  },
+  {
+    "figure": "data/case_study/training_aug/tier_b_natprod_gen4_input_core3.png",
+    "pks_smiles": "C=CC/C(=C\\[C@H](C(C)C)[C@@H](O)[C@@H](C(C)C)[C@@H](O)C(CCCCc1c[nH]c(Cl)c1Cl)C(=O)[C@@H](CCCCc1c[nH]c(Cl)c1Cl)[C@@H](O)CC)C(=O)O",
+    "note": "Input core for Tier B natprod gen4 DORAnet job (4 hops). Aug products pending parquet flush."
+  }
+]

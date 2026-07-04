@@ -1,0 +1,34 @@
+[
+  {
+    "id": "jn_whitelist_main",
+    "input": "/data/lukecarlate/MaxCore_GAT/PolyketideClassifier2/data/library_a/augmentations/jn/library_a_jn_whitelist_bulk_v1/streams/jn_whitelist.parquet",
+    "output": "/data/lukecarlate/MaxCore_GAT/PolyketideClassifier2/data/library_a/augmentations/jn/library_a_jn_whitelist_bulk_v1/maxcore_filtered/jn_whitelist_main.parquet",
+    "rows_in": 6000000,
+    "rows_out": 5677344,
+    "dropped": 322656
+  },
+  {
+    "id": "glycosylation",
+    "input": "/data/lukecarlate/MaxCore_GAT/PolyketideClassifier2/data/library_a/augmentations/jn/library_a_jn_whitelist_bulk_v1/streams/glycosylation.parquet",
+    "output": "/data/lukecarlate/MaxCore_GAT/PolyketideClassifier2/data/library_a/augmentations/jn/library_a_jn_whitelist_bulk_v1/maxcore_filtered/glycosylation.parquet",
+    "rows_in": 112158,
+    "rows_out": 112158,
+    "dropped": 0
+  },
+  {
+    "id": "stacked",
+    "input": "/data/lukecarlate/MaxCore_GAT/PolyketideClassifier2/data/library_a/augmentations/jn/library_a_jn_whitelist_bulk_v1/streams/stacked.parquet",
+    "output": "/data/lukecarlate/MaxCore_GAT/PolyketideClassifier2/data/library_a/augmentations/jn/library_a_jn_whitelist_bulk_v1/maxcore_filtered/stacked.parquet",
+    "rows_in": 114158,
+    "rows_out": 114158,
+    "dropped": 0
+  },
+  {
+    "id": "sequential",
+    "input": "/data/lukecarlate/MaxCore_GAT/PolyketideClassifier2/data/library_a/augmentations/jn/library_a_jn_whitelist_bulk_v1/streams/sequential.parquet",
+    "output": "/data/lukecarlate/MaxCore_GAT/PolyketideClassifier2/data/library_a/augmentations/jn/library_a_jn_whitelist_bulk_v1/maxcore_filtered/sequential.parquet",
+    "rows_in": 99845,
+    "rows_out": 99845,
+    "dropped": 0
+  }
+]

@@ -1,0 +1,32 @@
+{
+  "gen": 1,
+  "max_augs": 6,
+  "ruleset": "PKS_TAILORING",
+  "batch_size_setting": 10000,
+  "this_batch": {
+    "cores_processed": 10000,
+    "cores_successful": 9916,
+    "cores_skipped": 84,
+    "augmentations_generated": 58388
+  },
+  "cumulative": {
+    "total_augmentations": 58388,
+    "total_skipped": 84
+  },
+  "this_batch_skip_reasons": {
+    "no_products": 0,
+    "no_tailoring_kept": 84,
+    "rdkit_error": 0
+  },
+  "this_batch_augs_per_core": {
+    "mean": 5.888261395724082,
+    "median": 6.0,
+    "max": 6
+  },
+  "this_batch_atoms_added": {
+    "mean": 14.094608481194767,
+    "median": 4.0,
+    "min": 1,
+    "max": 51
+  }
+}

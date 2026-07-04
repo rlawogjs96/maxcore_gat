@@ -1,0 +1,12 @@
+Flushed chunk 0: +5000 triplets (234810 atom rows) | 5000/59987 (8.3%) | 365.4 triplet/s
+Flushed chunk 1: +5000 triplets (271585 atom rows) | 10000/59987 (16.7%) | 37.1 triplet/s
+Flushed chunk 2: +5000 triplets (272387 atom rows) | 15000/59987 (25.0%) | 50.1 triplet/s
+Flushed chunk 3: +5000 triplets (279530 atom rows) | 20000/59987 (33.3%) | 56.7 triplet/s
+Flushed chunk 4: +5000 triplets (288039 atom rows) | 25000/59987 (41.7%) | 57.5 triplet/s
+Flushed chunk 5: +5000 triplets (295084 atom rows) | 30000/59987 (50.0%) | 50.8 triplet/s
+Flushed chunk 6: +5000 triplets (286287 atom rows) | 35000/59987 (58.3%) | 53.5 triplet/s
+Flushed chunk 7: +5000 triplets (285442 atom rows) | 40000/59987 (66.7%) | 50.1 triplet/s
+Flushed chunk 8: +5000 triplets (293335 atom rows) | 45000/59987 (75.0%) | 49.4 triplet/s
+Flushed chunk 9: +5000 triplets (293696 atom rows) | 50000/59987 (83.4%) | 48.4 triplet/s
+Flushed chunk 10: +5000 triplets (282942 atom rows) | 55000/59987 (91.7%) | 49.1 triplet/s
+Done: +59987 triplets this run, 0 failed aug mols, 59987/59987 labeled (100.0%)

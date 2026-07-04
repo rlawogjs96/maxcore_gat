@@ -1,0 +1,343 @@
+{
+  "name": "medium_MEDIUM_o_methylation+halogenation_6845982",
+  "pks_smiles": "COC(C(=O)O)C(O)CCCCC=Cc1ccccc1",
+  "aug_smiles": "*c1cccc(C=CCCCCC(OC)C(OC)C(=O)O)c1",
+  "figure": "data/case_study/realizability_medium/medium_MEDIUM_o_methylation+halogenation_6845982.png",
+  "caption": [
+    "Post-PKS tailoring: o methylation \u2192 halogenation",
+    "Highlight: 3-panel cascade \u2014 green = PKS core; pink = step-1 tailoring (panel 2) then step-2 tailoring (panel 3)",
+    "",
+    "Sequence:",
+    "  (1) PKS core \u2014 20 heavy atoms; green = reactive site for tailoring",
+    "  (2) O-methylation \u2014 see panel 2",
+    "  (3) C\u2013H halogenation \u2014 see panel 3",
+    "  (4) final product (+2 tailoring atoms vs core)",
+    "",
+    "Training generator: 02d_generate_stacked_augmentations.py",
+    "Enzyme family: multi-enzyme tailoring cascade",
+    "JN3604IMT rule origin (scaffold-ranked from tailoring rules TSV):",
+    "  \u2022 rule0011_50 [o_methylation], cofactor METHYL_DONOR_CoF, rule scaffold hetero_aromatic \u2014 enzymes: A6XNE5",
+    "      retrieval level L2/3",
+    "      note: Rule scaffold incompatible with substrate scaffold class.",
+    "  \u2022 rule0183_2 [halogenation], cofactor HBr, rule scaffold generic \u2014 enzymes: A4PEU6, A8CFB7",
+    "      retrieval level L2/3",
+    "      note: No non-trivial acceptor SMARTS on rule; only atom-map stubs like [#8:3] were filtered.",
+    "Overall enzyme retrieval: L2/3 (L1=cofactor, L2=reaction center, L3=scaffold-aware)",
+    "Note: Each step maps to a JN cofactor class; order encoded in tailoring_class",
+    "",
+    "Biological realizability audit (chemistry-first, not JN enzyme IDs):",
+    "  Verdict: MEDIUM",
+    "  Known tailoring chemistry and actinomycete enzyme families exist, but direct PKS cascade or scaffold precedent is partial or unobserved for this sequence.",
+    "  Cascade precedent: PARTIAL \u00b7 scaffold: hybrid (PARTIAL NP precedent)",
+    "  Related NPs: Chlorinated/methylated aromatic polyketides",
+    "  Step 1 (o_methylation): chemistry KNOWN, enzyme support STRONG, PKS precedent YES",
+    "      families: EryG-like macrolide O-methyltransferases, TcmN / DnrK-like aromatic polyketide O-MTases",
+    "  Step 2 (halogenation): chemistry KNOWN, enzyme support STRONG, PKS precedent YES",
+    "      families: FADH2-dependent tryptophan/halogenase family, Radical SAM halogenases"
+  ],
+  "realizability": {
+    "pks_smiles": "COC(C(=O)O)C(O)CCCCC=Cc1ccccc1",
+    "aug_smiles": "*c1cccc(C=CCCCCC(OC)C(OC)C(=O)O)c1",
+    "tailoring_class": "o_methylation+halogenation",
+    "steps": [
+      {
+        "edit_class": "o_methylation",
+        "substrate_smiles": "COC(C(=O)O)C(O)CCCCC=Cc1ccccc1",
+        "structural_feasibility": {
+          "feasible": true,
+          "reason": "Substrate contains a plausible reaction handle for this edit class.",
+          "handles": [
+            "alcohol_OH"
+          ]
+        },
+        "chemistry_score": "KNOWN",
+        "chemistry_rationale": "SAM-dependent O-methylation of polyketide aglycones and glycosyl residues is common in macrolide and aromatic polyketide tailoring.",
+        "enzyme_families": [
+          {
+            "name": "EryG-like macrolide O-methyltransferases",
+            "support": "STRONG",
+            "actinomycete": true,
+            "pks_examples": [
+              "erythromycin 3''-O-methyltransferase"
+            ]
+          },
+          {
+            "name": "TcmN / DnrK-like aromatic polyketide O-MTases",
+            "support": "STRONG",
+            "actinomycete": true,
+            "pks_examples": [
+              "tetracenomycin",
+              "doxorubicin"
+            ]
+          },
+          {
+            "name": "Glycosyl-position O-MTases (MycG-like)",
+            "support": "STRONG",
+            "actinomycete": true,
+            "pks_examples": [
+              "mycinamicin",
+              "neocarzinostatin"
+            ]
+          }
+        ],
+        "enzyme_family_support": "STRONG",
+        "pks_precedent": "YES",
+        "pks_precedent_examples": [
+          "MIBiG BGC0000055 eryG (erythromycin)",
+          "MIBiG BGC0000275 tcmN (tetracenomycin)",
+          "MIBiG BGC0000102 mycinamicin sugar O-methylation"
+        ],
+        "jn_weak_evidence": {}
+      },
+      {
+        "edit_class": "halogenation",
+        "substrate_smiles": "COC(=O)C(OC)C(O)CCCCC=Cc1ccccc1",
+        "structural_feasibility": {
+          "feasible": true,
+          "reason": "Substrate contains a plausible reaction handle for this edit class.",
+          "handles": [
+            "aromatic_CH",
+            "allylic_CH2",
+            "activated_CH2"
+          ]
+        },
+        "chemistry_score": "KNOWN",
+        "chemistry_rationale": "FADH2-dependent and radical SAM halogenases install Cl/Br on aromatic and activated positions in bacterial natural product pathways including polyketide-derived scaffolds.",
+        "enzyme_families": [
+          {
+            "name": "FADH2-dependent tryptophan/halogenase family (Hal/SgcC3-like)",
+            "support": "STRONG",
+            "actinomycete": true,
+            "pks_examples": [
+              "salinosporamide pathway",
+              "rebeccamycin"
+            ]
+          },
+          {
+            "name": "Radical SAM halogenases",
+            "support": "MODERATE",
+            "actinomycete": true,
+            "pks_examples": [
+              "cryptophycin",
+              "polyketide hybrid halogenation"
+            ]
+          }
+        ],
+        "enzyme_family_support": "STRONG",
+        "pks_precedent": "YES",
+        "pks_precedent_examples": [
+          "MIBiG BGC0000899 salinosporamide (halogenated polyketide-derived)",
+          "MIBiG BGC0000219 elloramycin chlorination"
+        ],
+        "jn_weak_evidence": {}
+      }
+    ],
+    "cascade": {
+      "sequence": "o_methylation+halogenation",
+      "sequence_precedent": "PARTIAL",
+      "sequence_notes": "Individual steps well-supported; full two-step precedent on same aglycone is pathway-specific.",
+      "precedent_products": [
+        "Chlorinated/methylated aromatic polyketides"
+      ],
+      "actinomycete_enzyme_classes": true,
+      "pks_core_scaffold": "generic",
+      "final_scaffold_family": "hybrid",
+      "final_scaffold_description": "Mixed aromatic and ether-rich polyketide features.",
+      "scaffold_precedent": "PARTIAL"
+    },
+    "verdict": "MEDIUM",
+    "verdict_reason": "Known tailoring chemistry and actinomycete enzyme families exist, but direct PKS cascade or scaffold precedent is partial or unobserved for this sequence."
+  },
+  "core_atoms": 20,
+  "aug_atoms": 22,
+  "pks_labeled_atoms": 20,
+  "tailoring_atoms": 2,
+  "highlight_core_atoms": 2,
+  "highlight_aug_atoms": 4,
+  "product_pks_atoms": 20,
+  "product_tailoring_atoms": 1,
+  "intermediate_atoms": 21,
+  "step1_tailoring_atoms": 1,
+  "step2_tailoring_atoms": 1,
+  "stacked_panels": 3,
+  "source": "stacked",
+  "tailoring_class": "o_methylation+halogenation",
+  "n_added_atoms": 2,
+  "triplet_id": 6845982,
+  "labeling": "Green = tailoring decoration + PKS attachment site (not full PKS backbone)",
+  "generator": "02d_generate_stacked_augmentations.py",
+  "mechanism": "Sequential post-PKS tailoring (composed single-step edits)",
+  "enzyme_family": "multi-enzyme tailoring cascade",
+  "jn_note": "Each step maps to a JN cofactor class; order encoded in tailoring_class",
+  "jn_cofactor_analog": [
+    "METHYL_DONOR_CoF",
+    "HBr",
+    "HCl"
+  ],
+  "jn_rule_samples": [
+    {
+      "rule": "rule0011_50",
+      "enzymes": [
+        "A6XNE5"
+      ],
+      "edit_class": "o_methylation",
+      "smarts": "[#6:1]-[#16+:2].[#8;$([#8&!R]-[#6&!R]);!$([#8&!R]-[#6&!R](-&!@[#6&!R]-&!@[#6&!R]-&!@[#6&!R]-&!@[#6&!R](=&!@[#6&!R]-&!@[#6&!R]=&!@[#6&!R]-&!@[#6&!R](=&!@[#6&!R]-&!@[#6&!R]=&!@[#6&!R]-&!@[#6&!R](=&!@[#6&!R]-&!@[#6&!R]=&!@[#6&!R]-&!@[#6&!R]=&!@[#6&!R](-&!@[#6&!R]=&!@[#6&!R]-&!@[#6&!R]=&!@[#6&!R](-&!@[#6&!R])-&!@[#6&!R])-&!@[#6&!R])-&!@[#6&!R])-&!@[#6&!R])-&!@[#6&!R])(-&!@[#6&!R])-&!@[#6&!R]);!$([#8&!R]-[#6&!R](-&!@[#6&!R]-&!@[#6&!R]=&!@[#6&!R]-&!@[#6&!R](=&!@[#6&!R]-&!@[#6&!R]=&!@[#6&!R]-&!@[#6&!R](=&!@[#6&!R]-&!@[#6&!R]=&!@[#6&!R]-&!@[#6&!R](=&!@[#6&!R]-&!@[#6&!R]=&!@[#6&!R]-&!@[#6&!R]=&!@[#6&!R](-&!@[#6&!R]=&!@[#6&!R]-&!@[#6&!R]=&!@[#6&!R](-&!@[#6&!R])-&!@[#6&!R])-&!@[#6&!R])-&!@[#6&!R])-&!@[#6&!R])-&!@[#6&!R])(-&!@[#6&!R])-&!@[#6&!R]);!$([#8&!R]-[#6&!R](-&!@[#6&!R](-&!@[#6&!R]-&!@[#6&!R]-&!@[#6&!R]-&!@[#6&!R]-&!@[#6&!R](-&!@[#6&!R]-&!@[#6&!R](-&!@[#6&!R]-&!@[#6&!R]-&!@[#6&!R]-&!@[#6&!R]-&!@[#6&!R]-&!@[#6&!R]-&!@[#6&!R]-&!@[#6&!R]-&!@[#6&!R]-&!@[#6&!R]-&!@[#6&!R]-&!@[#6&!R]-&!@[#6&!R])-&!@[#8&!R])-&!@[#8&!R])-&!@[#6&!R])-&!@[#6&!R]);!$([#8&!R]-[#6&!R](-&!@[#6&R]1-&@[#6&R]2-&@[#6&R](-&!@[#6&!R])-&@[#6&R](-&@[#8&R]-&@[#6&R]-&@2-&@[#6&R]2-&@[#6&R]-&@13-&@[#6&R]-&@[#6&R](-&@[#6&R](-&@[#6&R]-&@3)-&@[#6&R]-&@[#6&R]-&@2)=&!@[#6&!R])=&!@[#8&!R])=&!@[#8&!R]);!$([#8&!R]-[#6&!R](-&!@[#6&!R](=&!@[#6&!R]-&!@[#6&!R](=&!@[#8&!R])-&!@[#8&!R])-&!@[#6&!R]-&!@[#6&!R](=&!@[#8&!R])-&!@[#8&!R])=&!@[#8&!R]);!$([#8&!R]-[#6&!R](-&!@[#6&R]1-&@[#6&R]-&@[#6&R]-&@[#6&R](-&@[#8&R]-&@[#6&R]=&@1)-&!@[#8&!R])=&!@[#8&!R]);!$([#8&!R]-[#6&!R](=&!@[#8&!R])-&!@[#6&R]1:&@[#6&R]:&@[#6&R]:&@[#6&R]:&@[#6&R]:&@[#6&R]:&@1);!$([#8&!R]-[#6&!R](-&!@[#6&!R](-&!@[#7&!R])-&!@[#6&!R]-&!@[#6&!R])=&!@[#8&!R]);!$([#8&!R]-[#6&!R](-&!@[#6&!R])=&!@[#8&!R]);!$([#8&!R]-[#6&!R]=&!@[#8&!R]):3]>>[#16+0:2].[#6:1]-[#8:3]",
+      "reactants": "METHYL_DONOR_CoF;Any",
+      "rule_scaffold": "hetero_aromatic",
+      "substrate_scaffold": "generic",
+      "cofactor_match": true,
+      "cofactor_match_score": 1.0,
+      "reaction_center_match": true,
+      "reaction_center_match_score": 1.0,
+      "scaffold_match": false,
+      "scaffold_compat_score": 0.0,
+      "acceptor_detail": {
+        "acceptor_queries": [
+          "[#8;$([#8&!R]-[#6&!R]);!$([#8&!R]-[#6&!R](-&!@[#6&!R]-&!@[#6&!R]-&!@[#6&!R]-&!@[#6&!R](=&!@[#6&!R]-&!@[#6&!R]=&!@[#6&!R]-&!@[#6&!R](=&!@[#6&!R]-&!@[#6&!R]=&!@[#6&!R]-&!@[#6&!R](=&!@[#6&!R]-&!@[#6&!R]=&!@[#6&!R]-&!@[#6&!R]=&!@[#6&!R](-&!@[#6&!R]=&!@[#6&!R]-&!@[#6&!R]=&!@[#6&!R](-&!@[#6&!R])-&!@[#6&!R])-&!@[#6&!R])-&!@[#6&!R])-&!@[#6&!R])-&!@[#6&!R])(-&!@[#6&!R])-&!@[#6&!R]);!$([#8&!R]-[#6&!R](-&!@[#6&!R]-&!@[#6&!R]=&!@[#6&!R]-&!@[#6&!R](=&!@[#6&!R]-&!@[#6&!R]=&!@[#6&!R]-&!@[#6&!R](=&!@[#6&!R]-&!@[#6&!R]=&!@[#6&!R]-&!@[#6&!R](=&!@[#6&!R]-&!@[#6&!R]=&!@[#6&!R]-&!@[#6&!R]=&!@[#6&!R](-&!@[#6&!R]=&!@[#6&!R]-&!@[#6&!R]=&!@[#6&!R](-&!@[#6&!R])-&!@[#6&!R])-&!@[#6&!R])-&!@[#6&!R])-&!@[#6&!R])-&!@[#6&!R])(-&!@[#6&!R])-&!@[#6&!R]);!$([#8&!R]-[#6&!R](-&!@[#6&!R](-&!@[#6&!R]-&!@[#6&!R]-&!@[#6&!R]-&!@[#6&!R]-&!@[#6&!R](-&!@[#6&!R]-&!@[#6&!R](-&!@[#6&!R]-&!@[#6&!R]-&!@[#6&!R]-&!@[#6&!R]-&!@[#6&!R]-&!@[#6&!R]-&!@[#6&!R]-&!@[#6&!R]-&!@[#6&!R]-&!@[#6&!R]-&!@[#6&!R]-&!@[#6&!R]-&!@[#6&!R])-&!@[#8&!R])-&!@[#8&!R])-&!@[#6&!R])-&!@[#6&!R]);!$([#8&!R]-[#6&!R](-&!@[#6&R]1-&@[#6&R]2-&@[#6&R](-&!@[#6&!R])-&@[#6&R](-&@[#8&R]-&@[#6&R]-&@2-&@[#6&R]2-&@[#6&R]-&@13-&@[#6&R]-&@[#6&R](-&@[#6&R](-&@[#6&R]-&@3)-&@[#6&R]-&@[#6&R]-&@2)=&!@[#6&!R])=&!@[#8&!R])=&!@[#8&!R]);!$([#8&!R]-[#6&!R](-&!@[#6&!R](=&!@[#6&!R]-&!@[#6&!R](=&!@[#8&!R])-&!@[#8&!R])-&!@[#6&!R]-&!@[#6&!R](=&!@[#8&!R])-&!@[#8&!R])=&!@[#8&!R]);!$([#8&!R]-[#6&!R](-&!@[#6&R]1-&@[#6&R]-&@[#6&R]-&@[#6&R](-&@[#8&R]-&@[#6&R]=&@1)-&!@[#8&!R])=&!@[#8&!R]);!$([#8&!R]-[#6&!R](=&!@[#8&!R])-&!@[#6&R]1:&@[#6&R]:&@[#6&R]:&@[#6&R]:&@[#6&R]:&@[#6&R]:&@1);!$([#8&!R]-[#6&!R](-&!@[#6&!R](-&!@[#7&!R])-&!@[#6&!R]-&!@[#6&!R])=&!@[#8&!R]);!$([#8&!R]-[#6&!R](-&!@[#6&!R])=&!@[#8&!R]);!$([#8&!R]-[#6&!R]=&!@[#8&!R]):3]"
+        ],
+        "matched_queries": [
+          "[#8;$([#8&!R]-[#6&!R]);!$([#8&!R]-[#6&!R](-&!@[#6&!R]-&!@[#6&!R]-&!@[#6&!R]-&!@[#6&!R](=&!@[#6&!R]-&!@[#6&!R]=&!@[#6&!R]-&!@[#6&!R](=&!@[#6&!R]-&!@[#6&!R]=&!@[#6&!R]-&!@[#6&!R](=&!@[#6&!R]-&!@[#6&!R]=&!@[#6&!R]-&!@[#6&!R]=&!@[#6&!R](-&!@[#6&!R]=&!@[#6&!R]-&!@[#6&!R]=&!@[#6&!R](-&!@[#6&!R])-&!@[#6&!R])-&!@[#6&!R])-&!@[#6&!R])-&!@[#6&!R])-&!@[#6&!R])(-&!@[#6&!R])-&!@[#6&!R]);!$([#8&!R]-[#6&!R](-&!@[#6&!R]-&!@[#6&!R]=&!@[#6&!R]-&!@[#6&!R](=&!@[#6&!R]-&!@[#6&!R]=&!@[#6&!R]-&!@[#6&!R](=&!@[#6&!R]-&!@[#6&!R]=&!@[#6&!R]-&!@[#6&!R](=&!@[#6&!R]-&!@[#6&!R]=&!@[#6&!R]-&!@[#6&!R]=&!@[#6&!R](-&!@[#6&!R]=&!@[#6&!R]-&!@[#6&!R]=&!@[#6&!R](-&!@[#6&!R])-&!@[#6&!R])-&!@[#6&!R])-&!@[#6&!R])-&!@[#6&!R])-&!@[#6&!R])(-&!@[#6&!R])-&!@[#6&!R]);!$([#8&!R]-[#6&!R](-&!@[#6&!R](-&!@[#6&!R]-&!@[#6&!R]-&!@[#6&!R]-&!@[#6&!R]-&!@[#6&!R](-&!@[#6&!R]-&!@[#6&!R](-&!@[#6&!R]-&!@[#6&!R]-&!@[#6&!R]-&!@[#6&!R]-&!@[#6&!R]-&!@[#6&!R]-&!@[#6&!R]-&!@[#6&!R]-&!@[#6&!R]-&!@[#6&!R]-&!@[#6&!R]-&!@[#6&!R]-&!@[#6&!R])-&!@[#8&!R])-&!@[#8&!R])-&!@[#6&!R])-&!@[#6&!R]);!$([#8&!R]-[#6&!R](-&!@[#6&R]1-&@[#6&R]2-&@[#6&R](-&!@[#6&!R])-&@[#6&R](-&@[#8&R]-&@[#6&R]-&@2-&@[#6&R]2-&@[#6&R]-&@13-&@[#6&R]-&@[#6&R](-&@[#6&R](-&@[#6&R]-&@3)-&@[#6&R]-&@[#6&R]-&@2)=&!@[#6&!R])=&!@[#8&!R])=&!@[#8&!R]);!$([#8&!R]-[#6&!R](-&!@[#6&!R](=&!@[#6&!R]-&!@[#6&!R](=&!@[#8&!R])-&!@[#8&!R])-&!@[#6&!R]-&!@[#6&!R](=&!@[#8&!R])-&!@[#8&!R])=&!@[#8&!R]);!$([#8&!R]-[#6&!R](-&!@[#6&R]1-&@[#6&R]-&@[#6&R]-&@[#6&R](-&@[#8&R]-&@[#6&R]=&@1)-&!@[#8&!R])=&!@[#8&!R]);!$([#8&!R]-[#6&!R](=&!@[#8&!R])-&!@[#6&R]1:&@[#6&R]:&@[#6&R]:&@[#6&R]:&@[#6&R]:&@[#6&R]:&@1);!$([#8&!R]-[#6&!R](-&!@[#6&!R](-&!@[#7&!R])-&!@[#6&!R]-&!@[#6&!R])=&!@[#8&!R]);!$([#8&!R]-[#6&!R](-&!@[#6&!R])=&!@[#8&!R]);!$([#8&!R]-[#6&!R]=&!@[#8&!R]):3]"
+        ],
+        "match_type": "strict",
+        "acceptor_match_score": 10.0,
+        "loose_match_score": 0.0
+      },
+      "acceptor_match_score": 10.0,
+      "curated_enzyme_context_score": 0.0,
+      "curated_enzyme_context_parts": {
+        "edit_class_match": 0.0,
+        "scaffold_class_match": 0.0,
+        "pathway_context_match": 0.0,
+        "misannotation_penalty": 0.0
+      },
+      "rank_score": 10.0,
+      "retrieval_tiers": {
+        "retrieval_level": 2,
+        "L1_cofactor": true,
+        "L2_reaction_center": true,
+        "L3_scaffold_aware": false,
+        "substrate_scaffold": "generic",
+        "rule_scaffold": "hetero_aromatic",
+        "acceptor_match_type": "strict",
+        "matched_acceptor_queries": [
+          "[#8;$([#8&!R]-[#6&!R]);!$([#8&!R]-[#6&!R](-&!@[#6&!R]-&!@[#6&!R]-&!@[#6&!R]-&!@[#6&!R](=&!@[#6&!R]-&!@[#6&!R]=&!@[#6&!R]-&!@[#6&!R](=&!@[#6&!R]-&!@[#6&!R]=&!@[#6&!R]-&!@[#6&!R](=&!@[#6&!R]-&!@[#6&!R]=&!@[#6&!R]-&!@[#6&!R]=&!@[#6&!R](-&!@[#6&!R]=&!@[#6&!R]-&!@[#6&!R]=&!@[#6&!R](-&!@[#6&!R])-&!@[#6&!R])-&!@[#6&!R])-&!@[#6&!R])-&!@[#6&!R])-&!@[#6&!R])(-&!@[#6&!R])-&!@[#6&!R]);!$([#8&!R]-[#6&!R](-&!@[#6&!R]-&!@[#6&!R]=&!@[#6&!R]-&!@[#6&!R](=&!@[#6&!R]-&!@[#6&!R]=&!@[#6&!R]-&!@[#6&!R](=&!@[#6&!R]-&!@[#6&!R]=&!@[#6&!R]-&!@[#6&!R](=&!@[#6&!R]-&!@[#6&!R]=&!@[#6&!R]-&!@[#6&!R]=&!@[#6&!R](-&!@[#6&!R]=&!@[#6&!R]-&!@[#6&!R]=&!@[#6&!R](-&!@[#6&!R])-&!@[#6&!R])-&!@[#6&!R])-&!@[#6&!R])-&!@[#6&!R])-&!@[#6&!R])(-&!@[#6&!R])-&!@[#6&!R]);!$([#8&!R]-[#6&!R](-&!@[#6&!R](-&!@[#6&!R]-&!@[#6&!R]-&!@[#6&!R]-&!@[#6&!R]-&!@[#6&!R](-&!@[#6&!R]-&!@[#6&!R](-&!@[#6&!R]-&!@[#6&!R]-&!@[#6&!R]-&!@[#6&!R]-&!@[#6&!R]-&!@[#6&!R]-&!@[#6&!R]-&!@[#6&!R]-&!@[#6&!R]-&!@[#6&!R]-&!@[#6&!R]-&!@[#6&!R]-&!@[#6&!R])-&!@[#8&!R])-&!@[#8&!R])-&!@[#6&!R])-&!@[#6&!R]);!$([#8&!R]-[#6&!R](-&!@[#6&R]1-&@[#6&R]2-&@[#6&R](-&!@[#6&!R])-&@[#6&R](-&@[#8&R]-&@[#6&R]-&@2-&@[#6&R]2-&@[#6&R]-&@13-&@[#6&R]-&@[#6&R](-&@[#6&R](-&@[#6&R]-&@3)-&@[#6&R]-&@[#6&R]-&@2)=&!@[#6&!R])=&!@[#8&!R])=&!@[#8&!R]);!$([#8&!R]-[#6&!R](-&!@[#6&!R](=&!@[#6&!R]-&!@[#6&!R](=&!@[#8&!R])-&!@[#8&!R])-&!@[#6&!R]-&!@[#6&!R](=&!@[#8&!R])-&!@[#8&!R])=&!@[#8&!R]);!$([#8&!R]-[#6&!R](-&!@[#6&R]1-&@[#6&R]-&@[#6&R]-&@[#6&R](-&@[#8&R]-&@[#6&R]=&@1)-&!@[#8&!R])=&!@[#8&!R]);!$([#8&!R]-[#6&!R](=&!@[#8&!R])-&!@[#6&R]1:&@[#6&R]:&@[#6&R]:&@[#6&R]:&@[#6&R]:&@[#6&R]:&@1);!$([#8&!R]-[#6&!R](-&!@[#6&!R](-&!@[#7&!R])-&!@[#6&!R]-&!@[#6&!R])=&!@[#8&!R]);!$([#8&!R]-[#6&!R](-&!@[#6&!R])=&!@[#8&!R]);!$([#8&!R]-[#6&!R]=&!@[#8&!R]):3]"
+        ],
+        "top_enzyme_context_score": 0.0,
+        "notes": [
+          "Rule scaffold incompatible with substrate scaffold class."
+        ]
+      },
+      "retrieval_source": "scaffold_ranked",
+      "cofactor": "METHYL_DONOR_CoF",
+      "step": "o_methylation"
+    },
+    {
+      "rule": "rule0183_2",
+      "enzymes": [
+        "A4PEU6",
+        "A8CFB7"
+      ],
+      "edit_class": "halogenation",
+      "smarts": "[#17:1].[#6;$([#6&R]1-&@[#6&R](-&!@[#17&!R])-&@[#6&R](-&!@[#17&!R])-&@[#6&R]-&@[#6&R](-&@[#6&R]-&@1-&!@[#17&!R])-&!@[#17&!R]):2]-[#8:3]>>[#6:2]-[#17:1].[#8:3]",
+      "reactants": "HCl;Any",
+      "rule_scaffold": "generic",
+      "substrate_scaffold": "polyketide_macrolide",
+      "cofactor_match": true,
+      "cofactor_match_score": 1.0,
+      "reaction_center_match": true,
+      "reaction_center_match_score": 1.0,
+      "scaffold_match": false,
+      "scaffold_compat_score": 1.0,
+      "acceptor_detail": {
+        "acceptor_queries": [],
+        "matched_queries": [],
+        "match_type": "none",
+        "acceptor_match_score": 0.0,
+        "loose_match_score": 0.0
+      },
+      "acceptor_match_score": 0.0,
+      "curated_enzyme_context_score": 0.0,
+      "curated_enzyme_context_parts": {
+        "edit_class_match": 0.0,
+        "scaffold_class_match": 0.0,
+        "pathway_context_match": 0.0,
+        "misannotation_penalty": 0.0
+      },
+      "rank_score": 1.0,
+      "retrieval_tiers": {
+        "retrieval_level": 2,
+        "L1_cofactor": true,
+        "L2_reaction_center": true,
+        "L3_scaffold_aware": false,
+        "substrate_scaffold": "polyketide_macrolide",
+        "rule_scaffold": "generic",
+        "acceptor_match_type": "none",
+        "matched_acceptor_queries": [],
+        "top_enzyme_context_score": 0.0,
+        "notes": [
+          "No non-trivial acceptor SMARTS on rule; only atom-map stubs like [#8:3] were filtered."
+        ]
+      },
+      "retrieval_source": "scaffold_ranked",
+      "cofactor": "HBr",
+      "step": "halogenation"
+    }
+  ],
+  "enzyme_retrieval": {
+    "retrieval_ladder": {
+      "L1": "cofactor / donor class",
+      "L2": "reaction-center class (O/C/N, \u2026)",
+      "L3": "scaffold-aware rule + enzyme"
+    },
+    "overall_retrieval_level": 2,
+    "step_assessments": [
+      {
+        "step": "o_methylation",
+        "rule": "rule0011_50",
+        "enzymes": [
+          "A6XNE5"
+        ],
+        "retrieval_level": 2,
+        "L1_cofactor": true,
+        "L2_reaction_center": true,
+        "L3_scaffold_aware": false,
+        "substrate_scaffold": "generic",
+        "rule_scaffold": "hetero_aromatic",
+        "acceptor_match_type": "strict",
+        "matched_acceptor_queries": [
+          "[#8;$([#8&!R]-[#6&!R]);!$([#8&!R]-[#6&!R](-&!@[#6&!R]-&!@[#6&!R]-&!@[#6&!R]-&!@[#6&!R](=&!@[#6&!R]-&!@[#6&!R]=&!@[#6&!R]-&!@[#6&!R](=&!@[#6&!R]-&!@[#6&!R]=&!@[#6&!R]-&!@[#6&!R](=&!@[#6&!R]-&!@[#6&!R]=&!@[#6&!R]-&!@[#6&!R]=&!@[#6&!R](-&!@[#6&!R]=&!@[#6&!R]-&!@[#6&!R]=&!@[#6&!R](-&!@[#6&!R])-&!@[#6&!R])-&!@[#6&!R])-&!@[#6&!R])-&!@[#6&!R])-&!@[#6&!R])(-&!@[#6&!R])-&!@[#6&!R]);!$([#8&!R]-[#6&!R](-&!@[#6&!R]-&!@[#6&!R]=&!@[#6&!R]-&!@[#6&!R](=&!@[#6&!R]-&!@[#6&!R]=&!@[#6&!R]-&!@[#6&!R](=&!@[#6&!R]-&!@[#6&!R]=&!@[#6&!R]-&!@[#6&!R](=&!@[#6&!R]-&!@[#6&!R]=&!@[#6&!R]-&!@[#6&!R]=&!@[#6&!R](-&!@[#6&!R]=&!@[#6&!R]-&!@[#6&!R]=&!@[#6&!R](-&!@[#6&!R])-&!@[#6&!R])-&!@[#6&!R])-&!@[#6&!R])-&!@[#6&!R])-&!@[#6&!R])(-&!@[#6&!R])-&!@[#6&!R]);!$([#8&!R]-[#6&!R](-&!@[#6&!R](-&!@[#6&!R]-&!@[#6&!R]-&!@[#6&!R]-&!@[#6&!R]-&!@[#6&!R](-&!@[#6&!R]-&!@[#6&!R](-&!@[#6&!R]-&!@[#6&!R]-&!@[#6&!R]-&!@[#6&!R]-&!@[#6&!R]-&!@[#6&!R]-&!@[#6&!R]-&!@[#6&!R]-&!@[#6&!R]-&!@[#6&!R]-&!@[#6&!R]-&!@[#6&!R]-&!@[#6&!R])-&!@[#8&!R])-&!@[#8&!R])-&!@[#6&!R])-&!@[#6&!R]);!$([#8&!R]-[#6&!R](-&!@[#6&R]1-&@[#6&R]2-&@[#6&R](-&!@[#6&!R])-&@[#6&R](-&@[#8&R]-&@[#6&R]-&@2-&@[#6&R]2-&@[#6&R]-&@13-&@[#6&R]-&@[#6&R](-&@[#6&R](-&@[#6&R]-&@3)-&@[#6&R]-&@[#6&R]-&@2)=&!@[#6&!R])=&!@[#8&!R])=&!@[#8&!R]);!$([#8&!R]-[#6&!R](-&!@[#6&!R](=&!@[#6&!R]-&!@[#6&!R](=&!@[#8&!R])-&!@[#8&!R])-&!@[#6&!R]-&!@[#6&!R](=&!@[#8&!R])-&!@[#8&!R])=&!@[#8&!R]);!$([#8&!R]-[#6&!R](-&!@[#6&R]1-&@[#6&R]-&@[#6&R]-&@[#6&R](-&@[#8&R]-&@[#6&R]=&@1)-&!@[#8&!R])=&!@[#8&!R]);!$([#8&!R]-[#6&!R](=&!@[#8&!R])-&!@[#6&R]1:&@[#6&R]:&@[#6&R]:&@[#6&R]:&@[#6&R]:&@[#6&R]:&@1);!$([#8&!R]-[#6&!R](-&!@[#6&!R](-&!@[#7&!R])-&!@[#6&!R]-&!@[#6&!R])=&!@[#8&!R]);!$([#8&!R]-[#6&!R](-&!@[#6&!R])=&!@[#8&!R]);!$([#8&!R]-[#6&!R]=&!@[#8&!R]):3]"
+        ],
+        "top_enzyme_context_score": 0.0,
+        "notes": [
+          "Rule scaffold incompatible with substrate scaffold class."
+        ]
+      },
+      {
+        "step": "halogenation",
+        "rule": "rule0183_2",
+        "enzymes": [
+          "A4PEU6",
+          "A8CFB7"
+        ],
+        "retrieval_level": 2,
+        "L1_cofactor": true,
+        "L2_reaction_center": true,
+        "L3_scaffold_aware": false,
+        "substrate_scaffold": "polyketide_macrolide",
+        "rule_scaffold": "generic",
+        "acceptor_match_type": "none",
+        "matched_acceptor_queries": [],
+        "top_enzyme_context_score": 0.0,
+        "notes": [
+          "No non-trivial acceptor SMARTS on rule; only atom-map stubs like [#8:3] were filtered."
+        ]
+      }
+    ]
+  },
+  "sample_uniprot_ids": [
+    "A6XNE5",
+    "A4PEU6",
+    "A8CFB7"
+  ],
+  "intermediate_smiles": "COC(CCCCC=Cc1ccccc1)C(OC)C(=O)O"
+}

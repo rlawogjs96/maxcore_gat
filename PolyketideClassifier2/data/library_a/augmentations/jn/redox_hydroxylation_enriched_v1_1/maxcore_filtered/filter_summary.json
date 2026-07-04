@@ -1,0 +1,34 @@
+[
+  {
+    "id": "jn_redox_quota",
+    "input": "/data/lukecarlate/MaxCore_GAT/PolyketideClassifier/data/library_a/augmentations/jn/redox_hydroxylation_enriched_v1_1/streams/jn_whitelist_redox_quota.parquet",
+    "output": "/data/lukecarlate/MaxCore_GAT/PolyketideClassifier/data/library_a/augmentations/jn/redox_hydroxylation_enriched_v1_1/maxcore_filtered/jn_redox_quota.parquet",
+    "rows_in": 1200,
+    "rows_out": 1143,
+    "dropped": 57
+  },
+  {
+    "id": "glycosylation_heavy",
+    "input": "/data/lukecarlate/MaxCore_GAT/PolyketideClassifier/data/library_a/augmentations/jn/balanced_tailoring_v1/streams/glycosylation_heavy.parquet",
+    "output": "/data/lukecarlate/MaxCore_GAT/PolyketideClassifier/data/library_a/augmentations/jn/redox_hydroxylation_enriched_v1_1/maxcore_filtered/glycosylation_heavy.parquet",
+    "rows_in": 352,
+    "rows_out": 55,
+    "dropped": 297
+  },
+  {
+    "id": "sequential_heavy",
+    "input": "/data/lukecarlate/MaxCore_GAT/PolyketideClassifier/data/library_a/augmentations/jn/balanced_tailoring_v1/streams/sequential_heavy.parquet",
+    "output": "/data/lukecarlate/MaxCore_GAT/PolyketideClassifier/data/library_a/augmentations/jn/redox_hydroxylation_enriched_v1_1/maxcore_filtered/sequential_heavy.parquet",
+    "rows_in": 289,
+    "rows_out": 64,
+    "dropped": 225
+  },
+  {
+    "id": "stacked",
+    "input": "/data/lukecarlate/MaxCore_GAT/PolyketideClassifier/data/library_a/augmentations/jn/balanced_tailoring_v1/streams/stacked.parquet",
+    "output": "/data/lukecarlate/MaxCore_GAT/PolyketideClassifier/data/library_a/augmentations/jn/redox_hydroxylation_enriched_v1_1/maxcore_filtered/stacked.parquet",
+    "rows_in": 165,
+    "rows_out": 165,
+    "dropped": 0
+  }
+]

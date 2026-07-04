@@ -1,0 +1,19 @@
+Loaded 96978 cores from ../data/processed/pks_products_tier_b_4_12ext_no_stereo_mal_mmal_mxmal_emal_allylmal_hmal_SMILES.txt
+Total cores: 96978
+Limiting to 10000 cores this run
+Processed 2000/10000 cores | total rows: 4154
+Processed 4000/10000 cores | total rows: 9325
+Processed 6000/10000 cores | total rows: 15042
+Processed 8000/10000 cores | total rows: 20723
+Processed 10000/10000 cores | total rows: 26424
+
+============================================================
+HALOGENATION AUGMENTATION SUMMARY
+============================================================
+Cores processed:        10000
+Cores skipped:          362
+Augmentations this run: 26424
+Total rows in output:   26424
+Site classes:           {'allylic': 20147, 'alpha_carbonyl': 964, 'aromatic': 5313}
+Wrote ../data/processed/pks_halogenation_augmentations.parquet
+============================================================

@@ -1,0 +1,400 @@
+{
+  "name": "medium_MEDIUM_c_methylation+glycosylation_5472756",
+  "pks_smiles": "COC(C(O)C(C)C(O)C1CCCCC1)C(O)C(C)C1OC(=O)C1C",
+  "aug_smiles": "COC(C(O)C(C)C1OC(=O)C1C)C(OC1OC(C)CC(N(C)C)C1O)C(C)C(O)C1CCCC(C)C1",
+  "figure": "data/case_study/realizability_medium/medium_MEDIUM_c_methylation+glycosylation_5472756.png",
+  "caption": [
+    "Post-PKS tailoring: c methylation \u2192 glycosylation",
+    "Highlight: 3-panel cascade \u2014 green = PKS core; pink = step-1 tailoring (panel 2) then step-2 tailoring (panel 3)",
+    "",
+    "Sequence:",
+    "  (1) PKS core \u2014 25 heavy atoms; green = reactive site for tailoring",
+    "  (2) C-methylation \u2014 see panel 2",
+    "  (3) O-glycosidic sugar attachment \u2014 see panel 3",
+    "  (4) final product (+12 tailoring atoms vs core)",
+    "",
+    "Training generator: 02d_generate_stacked_augmentations.py",
+    "Enzyme family: multi-enzyme tailoring cascade",
+    "JN3604IMT rule origin (scaffold-ranked from tailoring rules TSV):",
+    "  \u2022 rule0043_12 [c_methylation], cofactor METHYL_DONOR_CoF, rule scaffold aliphatic \u2014 enzymes: E9NH33, F5HSX5, G0YUP0, G0YUP4, I1RJD6",
+    "      retrieval level L2/3",
+    "      note: Substrate matched rule acceptor, but curated enzyme context is not PKS-tailoring.",
+    "  \u2022 rule0009_39 [glycosylation], cofactor GLUCOSYL_DONOR_CoF, rule scaffold phenolic \u2014 enzymes: A0JPH3, A2YTP9, A5PK45, A5PMF6, A7L745",
+    "      retrieval level L2/3",
+    "      note: Rule scaffold incompatible with substrate scaffold class.",
+    "Overall enzyme retrieval: L2/3 (L1=cofactor, L2=reaction center, L3=scaffold-aware)",
+    "Note: Each step maps to a JN cofactor class; order encoded in tailoring_class",
+    "",
+    "Biological realizability audit (chemistry-first, not JN enzyme IDs):",
+    "  Verdict: MEDIUM",
+    "  Known tailoring chemistry and actinomycete enzyme families exist, but direct PKS cascade or scaffold precedent is partial or unobserved for this sequence.",
+    "  Cascade precedent: PARTIAL \u00b7 scaffold: macrolide (YES NP precedent)",
+    "  Related NPs: Macrolides carry both C-methyl and glycosyl decorations (e.g. lankamycin, mycinamicin) though biosynthetic order often differs from C-methyl then glycosylation",
+    "  Step 1 (c_methylation): chemistry RARE, enzyme support MODERATE, PKS precedent PARTIAL",
+    "      families: PKS-associated SAM C-methyltransferases, Filipin / tautomycin C-MTases",
+    "  Step 2 (glycosylation): chemistry KNOWN, enzyme support STRONG, PKS precedent YES",
+    "      families: DesVII / DesVIII, OleD"
+  ],
+  "realizability": {
+    "pks_smiles": "COC(C(O)C(C)C(O)C1CCCCC1)C(O)C(C)C1OC(=O)C1C",
+    "aug_smiles": "COC(C(O)C(C)C1OC(=O)C1C)C(OC1OC(C)CC(N(C)C)C1O)C(C)C(O)C1CCCC(C)C1",
+    "tailoring_class": "c_methylation+glycosylation",
+    "steps": [
+      {
+        "edit_class": "c_methylation",
+        "substrate_smiles": "COC(C(O)C(C)C(O)C1CCCCC1)C(O)C(C)C1OC(=O)C1C",
+        "structural_feasibility": {
+          "feasible": true,
+          "reason": "Substrate contains a plausible reaction handle for this edit class.",
+          "handles": [
+            "methylatable_CH2"
+          ]
+        },
+        "chemistry_score": "RARE",
+        "chemistry_rationale": "SAM-dependent C-methylation occurs on polyketide scaffolds (e.g. tautomycin, filipin, aklanonic acid) but is less common than O-methylation and often targets activated or pre-functionalized carbons.",
+        "enzyme_families": [
+          {
+            "name": "PKS-associated SAM C-methyltransferases (DnrC / aklanonic acid MTase class)",
+            "support": "MODERATE",
+            "actinomycete": true,
+            "pks_examples": [
+              "doxorubicin",
+              "aklavinone"
+            ]
+          },
+          {
+            "name": "Filipin / tautomycin C-MTases",
+            "support": "MODERATE",
+            "actinomycete": true,
+            "pks_examples": [
+              "filipin",
+              "tautomycin"
+            ]
+          },
+          {
+            "name": "General SAM methyltransferases (non-PKS-specialized)",
+            "support": "WEAK",
+            "actinomycete": true,
+            "pks_examples": []
+          }
+        ],
+        "enzyme_family_support": "MODERATE",
+        "pks_precedent": "PARTIAL",
+        "pks_precedent_examples": [
+          "MIBiG BGC0000218 dnrC (anthracycline C-methylation)",
+          "MIBiG BGC0000265 aklanonic acid C-methylation"
+        ],
+        "jn_weak_evidence": {}
+      },
+      {
+        "edit_class": "glycosylation",
+        "substrate_smiles": "COC(C(O)C(C)C(O)C1CCC(C)CC1)C(O)C(C)C1OC(=O)C1C",
+        "structural_feasibility": {
+          "feasible": true,
+          "reason": "Substrate contains a plausible reaction handle for this edit class.",
+          "handles": [
+            "glycosyl_acceptor_OH"
+          ]
+        },
+        "chemistry_score": "KNOWN",
+        "chemistry_rationale": "O- and C-glycosylation of polyketide aglycones is widespread in actinomycete macrolide, anthracycline, and glycosylated aromatic polyketide BGCs.",
+        "enzyme_families": [
+          {
+            "name": "DesVII / DesVIII (deoxysugar GT pair)",
+            "support": "STRONG",
+            "actinomycete": true,
+            "pks_examples": [
+              "erythromycin",
+              "oleandomycin",
+              "methymycin"
+            ]
+          },
+          {
+            "name": "OleD (oleandomycin GT)",
+            "support": "STRONG",
+            "actinomycete": true,
+            "pks_examples": [
+              "oleandomycin",
+              "spiramycin"
+            ]
+          },
+          {
+            "name": "EryCIII / EryCIV (erythromycin GT pair)",
+            "support": "STRONG",
+            "actinomycete": true,
+            "pks_examples": [
+              "erythromycin A/B"
+            ]
+          },
+          {
+            "name": "UrdGT (urdamycin GT family)",
+            "support": "STRONG",
+            "actinomycete": true,
+            "pks_examples": [
+              "urdamycin",
+              "landomycin"
+            ]
+          },
+          {
+            "name": "ElmGT (elmamycin GT)",
+            "support": "MODERATE",
+            "actinomycete": true,
+            "pks_examples": [
+              "elmamycin"
+            ]
+          }
+        ],
+        "enzyme_family_support": "STRONG",
+        "pks_precedent": "YES",
+        "pks_precedent_examples": [
+          "MIBiG BGC0000055 erythromycin glycosylation",
+          "MIBiG BGC0000102 mycinamicin glycosylation",
+          "MIBiG BGC0000218 doxorubicin sugar attachment"
+        ],
+        "jn_weak_evidence": {}
+      }
+    ],
+    "cascade": {
+      "sequence": "c_methylation+glycosylation",
+      "sequence_precedent": "PARTIAL",
+      "sequence_notes": "Both steps are individually well-precedented on PKS scaffolds; exact two-step order on de novo aliphatic cores is less directly documented.",
+      "precedent_products": [
+        "Macrolides carry both C-methyl and glycosyl decorations (e.g. lankamycin, mycinamicin) though biosynthetic order often differs from C-methyl then glycosylation"
+      ],
+      "actinomycete_enzyme_classes": true,
+      "pks_core_scaffold": "macrolide",
+      "final_scaffold_family": "macrolide",
+      "final_scaffold_description": "Macrolactone-containing polyketide.",
+      "scaffold_precedent": "YES"
+    },
+    "verdict": "MEDIUM",
+    "verdict_reason": "Known tailoring chemistry and actinomycete enzyme families exist, but direct PKS cascade or scaffold precedent is partial or unobserved for this sequence."
+  },
+  "core_atoms": 25,
+  "aug_atoms": 37,
+  "pks_labeled_atoms": 25,
+  "tailoring_atoms": 12,
+  "highlight_core_atoms": 2,
+  "highlight_aug_atoms": 14,
+  "product_pks_atoms": 25,
+  "product_tailoring_atoms": 11,
+  "intermediate_atoms": 26,
+  "step1_tailoring_atoms": 1,
+  "step2_tailoring_atoms": 11,
+  "stacked_panels": 3,
+  "source": "stacked",
+  "tailoring_class": "c_methylation+glycosylation",
+  "n_added_atoms": 12,
+  "triplet_id": 5472756,
+  "labeling": "Green = tailoring decoration + PKS attachment site (not full PKS backbone)",
+  "generator": "02d_generate_stacked_augmentations.py",
+  "mechanism": "Sequential post-PKS tailoring (composed single-step edits)",
+  "enzyme_family": "multi-enzyme tailoring cascade",
+  "jn_note": "Each step maps to a JN cofactor class; order encoded in tailoring_class",
+  "jn_cofactor_analog": [
+    "METHYL_DONOR_CoF",
+    "GLUCOSYL_DONOR_CoF",
+    "GLUCOSYL_ACCEPTOR_CoF"
+  ],
+  "jn_rule_samples": [
+    {
+      "rule": "rule0043_12",
+      "enzymes": [
+        "E9NH33",
+        "F5HSX5",
+        "G0YUP0",
+        "G0YUP4",
+        "I1RJD6",
+        "A3KI18",
+        "A4FG18",
+        "C4R7Z3"
+      ],
+      "edit_class": "c_methylation",
+      "smarts": "[#6;$([#6&!R]-[#6&!R]):1].[#6:2]-[#16+:3]>>[#16+0:3].[#6:1]-[#6:2]",
+      "reactants": "Any;METHYL_DONOR_CoF",
+      "rule_scaffold": "aliphatic",
+      "substrate_scaffold": "polyketide_macrolide",
+      "cofactor_match": true,
+      "cofactor_match_score": 1.0,
+      "reaction_center_match": true,
+      "reaction_center_match_score": 1.0,
+      "scaffold_match": true,
+      "scaffold_compat_score": 4.0,
+      "acceptor_detail": {
+        "acceptor_queries": [
+          "[#6;$([#6&!R]-[#6&!R]):1]"
+        ],
+        "matched_queries": [
+          "[#6;$([#6&!R]-[#6&!R]):1]"
+        ],
+        "match_type": "strict",
+        "acceptor_match_score": 10.0,
+        "loose_match_score": 0.0
+      },
+      "acceptor_match_score": 10.0,
+      "curated_enzyme_context_score": -6.0,
+      "curated_enzyme_context_parts": {
+        "edit_class_match": 3.0,
+        "scaffold_class_match": 0.0,
+        "pathway_context_match": 0.0,
+        "misannotation_penalty": -6.0
+      },
+      "rank_score": 14.0,
+      "retrieval_tiers": {
+        "retrieval_level": 2,
+        "L1_cofactor": true,
+        "L2_reaction_center": true,
+        "L3_scaffold_aware": false,
+        "substrate_scaffold": "polyketide_macrolide",
+        "rule_scaffold": "aliphatic",
+        "acceptor_match_type": "strict",
+        "matched_acceptor_queries": [
+          "[#6;$([#6&!R]-[#6&!R]):1]"
+        ],
+        "top_enzyme_context_score": 0.0,
+        "notes": [
+          "Substrate matched rule acceptor, but curated enzyme context is not PKS-tailoring."
+        ]
+      },
+      "retrieval_source": "scaffold_ranked",
+      "cofactor": "METHYL_DONOR_CoF",
+      "step": "c_methylation"
+    },
+    {
+      "rule": "rule0009_39",
+      "enzymes": [
+        "A0JPH3",
+        "A2YTP9",
+        "A5PK45",
+        "A5PMF6",
+        "A7L745",
+        "C4R4B3",
+        "F8WKW0",
+        "G4MS28"
+      ],
+      "edit_class": "glycosylation",
+      "smarts": "[#6:1]-[#8:2].[#8;$([#8&!R]-[#6&!R]-&!@[#6&!R]-&!@[#6&!R]);!$([#8&!R]-[#6&!R]-&!@[#6&!R](-&!@[#7&!R]-&!@[#6&!R]=&!@[#8&!R])-&!@[#6&!R](-&!@[#8&!R])-&!@[#6&!R]=&!@[#6&!R]-&!@[#6&!R]-&!@[#6&!R]-&!@[#6&!R]-&!@[#6&!R]-&!@[#6&!R]-&!@[#6&!R]-&!@[#6&!R]-&!@[#6&!R]-&!@[#6&!R]-&!@[#6&!R]-&!@[#6&!R]-&!@[#6&!R]-&!@[#6&!R]);!$([#8&!R]-[#6&!R]-&!@[#6&!R](-&!@[#6&!R]-&!@[#8&!R]-&!@[#6&!R](-&!@[#6&!R]-&!@[#6&!R]-&!@[#6&!R]-&!@[#6&!R])=&!@[#8&!R])-&!@[#8&!R]-&!@[#6&!R](=&!@[#8&!R])-&!@[#6&!R]-&!@[#6&!R]-&!@[#6&!R]-&!@[#6&!R]):3]>>[#6:1]-[#8:3].[#8:2]",
+      "reactants": "GLUCOSYL_DONOR_CoF;Any",
+      "rule_scaffold": "phenolic",
+      "cofactor": "GLUCOSYL_DONOR_CoF",
+      "substrate_scaffold": "polyketide_macrolide",
+      "cofactor_match": true,
+      "cofactor_match_score": 1.0,
+      "reaction_center_match": true,
+      "reaction_center_match_score": 1.0,
+      "scaffold_match": false,
+      "scaffold_compat_score": -3.0,
+      "acceptor_detail": {
+        "acceptor_queries": [
+          "[#8;$([#8&!R]-[#6&!R]-&!@[#6&!R]-&!@[#6&!R]);!$([#8&!R]-[#6&!R]-&!@[#6&!R](-&!@[#7&!R]-&!@[#6&!R]=&!@[#8&!R])-&!@[#6&!R](-&!@[#8&!R])-&!@[#6&!R]=&!@[#6&!R]-&!@[#6&!R]-&!@[#6&!R]-&!@[#6&!R]-&!@[#6&!R]-&!@[#6&!R]-&!@[#6&!R]-&!@[#6&!R]-&!@[#6&!R]-&!@[#6&!R]-&!@[#6&!R]-&!@[#6&!R]-&!@[#6&!R]-&!@[#6&!R]);!$([#8&!R]-[#6&!R]-&!@[#6&!R](-&!@[#6&!R]-&!@[#8&!R]-&!@[#6&!R](-&!@[#6&!R]-&!@[#6&!R]-&!@[#6&!R]-&!@[#6&!R])=&!@[#8&!R])-&!@[#8&!R]-&!@[#6&!R](=&!@[#8&!R])-&!@[#6&!R]-&!@[#6&!R]-&!@[#6&!R]-&!@[#6&!R]):3]"
+        ],
+        "matched_queries": [
+          "[#8;$([#8&!R]-[#6&!R]-&!@[#6&!R]-&!@[#6&!R]);!$([#8&!R]-[#6&!R]-&!@[#6&!R](-&!@[#7&!R]-&!@[#6&!R]=&!@[#8&!R])-&!@[#6&!R](-&!@[#8&!R])-&!@[#6&!R]=&!@[#6&!R]-&!@[#6&!R]-&!@[#6&!R]-&!@[#6&!R]-&!@[#6&!R]-&!@[#6&!R]-&!@[#6&!R]-&!@[#6&!R]-&!@[#6&!R]-&!@[#6&!R]-&!@[#6&!R]-&!@[#6&!R]-&!@[#6&!R]-&!@[#6&!R]);!$([#8&!R]-[#6&!R]-&!@[#6&!R](-&!@[#6&!R]-&!@[#8&!R]-&!@[#6&!R](-&!@[#6&!R]-&!@[#6&!R]-&!@[#6&!R]-&!@[#6&!R])=&!@[#8&!R])-&!@[#8&!R]-&!@[#6&!R](=&!@[#8&!R])-&!@[#6&!R]-&!@[#6&!R]-&!@[#6&!R]-&!@[#6&!R]):3]"
+        ],
+        "match_type": "strict",
+        "acceptor_match_score": 10.0,
+        "loose_match_score": 0.0
+      },
+      "acceptor_match_score": 10.0,
+      "curated_enzyme_context_score": 0.0,
+      "curated_enzyme_context_parts": {
+        "edit_class_match": 0.0,
+        "scaffold_class_match": 0.0,
+        "pathway_context_match": 0.0,
+        "misannotation_penalty": 0.0
+      },
+      "rank_score": 7.0,
+      "retrieval_tiers": {
+        "retrieval_level": 2,
+        "L1_cofactor": true,
+        "L2_reaction_center": true,
+        "L3_scaffold_aware": false,
+        "substrate_scaffold": "polyketide_macrolide",
+        "rule_scaffold": "phenolic",
+        "acceptor_match_type": "strict",
+        "matched_acceptor_queries": [
+          "[#8;$([#8&!R]-[#6&!R]-&!@[#6&!R]-&!@[#6&!R]);!$([#8&!R]-[#6&!R]-&!@[#6&!R](-&!@[#7&!R]-&!@[#6&!R]=&!@[#8&!R])-&!@[#6&!R](-&!@[#8&!R])-&!@[#6&!R]=&!@[#6&!R]-&!@[#6&!R]-&!@[#6&!R]-&!@[#6&!R]-&!@[#6&!R]-&!@[#6&!R]-&!@[#6&!R]-&!@[#6&!R]-&!@[#6&!R]-&!@[#6&!R]-&!@[#6&!R]-&!@[#6&!R]-&!@[#6&!R]-&!@[#6&!R]);!$([#8&!R]-[#6&!R]-&!@[#6&!R](-&!@[#6&!R]-&!@[#8&!R]-&!@[#6&!R](-&!@[#6&!R]-&!@[#6&!R]-&!@[#6&!R]-&!@[#6&!R])=&!@[#8&!R])-&!@[#8&!R]-&!@[#6&!R](=&!@[#8&!R])-&!@[#6&!R]-&!@[#6&!R]-&!@[#6&!R]-&!@[#6&!R]):3]"
+        ],
+        "top_enzyme_context_score": 0.0,
+        "notes": [
+          "Rule scaffold incompatible with substrate scaffold class."
+        ]
+      },
+      "retrieval_source": "scaffold_ranked",
+      "step": "glycosylation"
+    }
+  ],
+  "enzyme_retrieval": {
+    "retrieval_ladder": {
+      "L1": "cofactor / donor class",
+      "L2": "reaction-center class (O/C/N, \u2026)",
+      "L3": "scaffold-aware rule + enzyme"
+    },
+    "overall_retrieval_level": 2,
+    "step_assessments": [
+      {
+        "step": "c_methylation",
+        "rule": "rule0043_12",
+        "enzymes": [
+          "E9NH33",
+          "F5HSX5",
+          "G0YUP0",
+          "G0YUP4",
+          "I1RJD6"
+        ],
+        "retrieval_level": 2,
+        "L1_cofactor": true,
+        "L2_reaction_center": true,
+        "L3_scaffold_aware": false,
+        "substrate_scaffold": "polyketide_macrolide",
+        "rule_scaffold": "aliphatic",
+        "acceptor_match_type": "strict",
+        "matched_acceptor_queries": [
+          "[#6;$([#6&!R]-[#6&!R]):1]"
+        ],
+        "top_enzyme_context_score": 0.0,
+        "notes": [
+          "Substrate matched rule acceptor, but curated enzyme context is not PKS-tailoring."
+        ]
+      },
+      {
+        "step": "glycosylation",
+        "rule": "rule0009_39",
+        "enzymes": [
+          "A0JPH3",
+          "A2YTP9",
+          "A5PK45",
+          "A5PMF6",
+          "A7L745"
+        ],
+        "retrieval_level": 2,
+        "L1_cofactor": true,
+        "L2_reaction_center": true,
+        "L3_scaffold_aware": false,
+        "substrate_scaffold": "polyketide_macrolide",
+        "rule_scaffold": "phenolic",
+        "acceptor_match_type": "strict",
+        "matched_acceptor_queries": [
+          "[#8;$([#8&!R]-[#6&!R]-&!@[#6&!R]-&!@[#6&!R]);!$([#8&!R]-[#6&!R]-&!@[#6&!R](-&!@[#7&!R]-&!@[#6&!R]=&!@[#8&!R])-&!@[#6&!R](-&!@[#8&!R])-&!@[#6&!R]=&!@[#6&!R]-&!@[#6&!R]-&!@[#6&!R]-&!@[#6&!R]-&!@[#6&!R]-&!@[#6&!R]-&!@[#6&!R]-&!@[#6&!R]-&!@[#6&!R]-&!@[#6&!R]-&!@[#6&!R]-&!@[#6&!R]-&!@[#6&!R]-&!@[#6&!R]);!$([#8&!R]-[#6&!R]-&!@[#6&!R](-&!@[#6&!R]-&!@[#8&!R]-&!@[#6&!R](-&!@[#6&!R]-&!@[#6&!R]-&!@[#6&!R]-&!@[#6&!R])=&!@[#8&!R])-&!@[#8&!R]-&!@[#6&!R](=&!@[#8&!R])-&!@[#6&!R]-&!@[#6&!R]-&!@[#6&!R]-&!@[#6&!R]):3]"
+        ],
+        "top_enzyme_context_score": 0.0,
+        "notes": [
+          "Rule scaffold incompatible with substrate scaffold class."
+        ]
+      }
+    ]
+  },
+  "sample_uniprot_ids": [
+    "E9NH33",
+    "F5HSX5",
+    "G0YUP0",
+    "G0YUP4",
+    "I1RJD6",
+    "A3KI18",
+    "A4FG18",
+    "C4R7Z3",
+    "A0JPH3",
+    "A2YTP9"
+  ],
+  "intermediate_smiles": "COC(C(O)C(C)C(O)C1CCCC(C)C1)C(O)C(C)C1OC(=O)C1C"
+}

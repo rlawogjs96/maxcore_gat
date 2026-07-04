@@ -1,0 +1,42 @@
+{
+  "catalog_parquet": "/data/lukecarlate/MaxCore_GAT/PolyketideClassifier/data/library_a/augmentations/jn/redox_hydroxylation_enriched_v1_1/catalog.parquet",
+  "n_rows": 1176,
+  "n_unique_cores": 200,
+  "n_unique_triplets": 1176,
+  "by_source": [
+    {
+      "id": "jn_redox_quota",
+      "rows_in_filtered": 1143,
+      "rows_in_catalog": 1143,
+      "row_fraction": 1.0,
+      "oversample_factor": 1
+    },
+    {
+      "id": "glycosylation_heavy",
+      "rows_in_filtered": 55,
+      "rows_in_catalog": 14,
+      "row_fraction": 0.25,
+      "oversample_factor": 1
+    },
+    {
+      "id": "sequential_heavy",
+      "rows_in_filtered": 64,
+      "rows_in_catalog": 16,
+      "row_fraction": 0.25,
+      "oversample_factor": 1
+    },
+    {
+      "id": "stacked",
+      "rows_in_filtered": 165,
+      "rows_in_catalog": 3,
+      "row_fraction": 0.02,
+      "oversample_factor": 1
+    }
+  ],
+  "source_counts": {
+    "synthetic_JN_tailoring": 1143,
+    "sequential_heavy": 16,
+    "glycosylation_heavy": 14,
+    "stacked": 3
+  }
+}

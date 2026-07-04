@@ -1,0 +1,10 @@
+{
+  "label_convention": {
+    "1": "pks",
+    "0": "tailoring"
+  },
+  "method": "MCS map last module intermediate -> final (krswaps.pks_precursor_atoms)",
+  "n_bgcs": 81,
+  "n_ok": 81,
+  "input": "/data/lukecarlate/max_subset/raw_set.csv"
+}

@@ -1,0 +1,96 @@
+{
+  "name": "balanced_tailoring_v1",
+  "dataset_name": "balanced_tailoring_v1",
+  "goal": "Balanced MAXCore_GAT atom-label corpus across tailoring burden classes",
+  "purpose": "MAXCore_GAT atom-label corpus",
+  "source": "Library A pilot cores; balanced small/medium/large/multi-step tailoring streams",
+  "augmentation_type": "synthetic_JN_tailoring",
+  "is_experimental": false,
+  "rule_policy": "JN parent whitelist plus curated glycosylation and whitelist-compatible stacked/sequential augmentation",
+  "uses_case_study": false,
+  "uses_permissive_bulk": false,
+  "audit_policy": "not_audited for bulk; selective audit only for representatives",
+  "target_train_pks_atom_fraction": [
+    0.35,
+    0.45
+  ],
+  "max_train_pks_atom_fraction_limit": 0.5,
+  "min_train_pks_atom_fraction_limit": 0.3,
+  "seed": 42,
+  "split_ratios": [
+    0.8,
+    0.1,
+    0.1
+  ],
+  "sources": [
+    {
+      "id": "jn_whitelist",
+      "parquet": "data/library_a/augmentations/jn/balanced_tailoring_v1/streams/jn_whitelist.parquet",
+      "source_tag": "synthetic_JN_tailoring",
+      "row_fraction": 0.03,
+      "filter_implausible": false,
+      "require_nonempty_tailoring_atoms": true,
+      "note": "Small/medium JN whitelist stream; retained at low weight"
+    },
+    {
+      "id": "glycosylation",
+      "parquet": "data/library_a/augmentations/jn/balanced_tailoring_v1/streams/glycosylation.parquet",
+      "source_tag": "glycosylation",
+      "row_fraction": 0.05,
+      "filter_implausible": false,
+      "note": "Standard curated glycosylation stream"
+    },
+    {
+      "id": "stacked",
+      "parquet": "data/library_a/augmentations/jn/balanced_tailoring_v1/streams/stacked.parquet",
+      "source_tag": "stacked",
+      "row_fraction": 0.05,
+      "filter_implausible": false,
+      "note": "Moderate two-step stacked stream"
+    },
+    {
+      "id": "sequential",
+      "parquet": "data/library_a/augmentations/jn/balanced_tailoring_v1/streams/sequential.parquet",
+      "source_tag": "sequential",
+      "row_fraction": 0.05,
+      "filter_implausible": false,
+      "note": "Moderate multi-step sequential stream"
+    },
+    {
+      "id": "glycosylation_heavy",
+      "parquet": "data/library_a/augmentations/jn/balanced_tailoring_v1/streams/glycosylation_heavy.parquet",
+      "source_tag": "glycosylation_heavy",
+      "row_fraction": 1.0,
+      "filter_implausible": false,
+      "min_added_to_core_ratio": 1.0,
+      "note": "Large tailoring-burden glycosylation rows only"
+    },
+    {
+      "id": "sequential_heavy",
+      "parquet": "data/library_a/augmentations/jn/balanced_tailoring_v1/streams/sequential_heavy.parquet",
+      "source_tag": "sequential_heavy",
+      "row_fraction": 1.0,
+      "filter_implausible": false,
+      "min_added_to_core_ratio": 1.0,
+      "note": "Large/multi-step tailoring-burden sequential rows only"
+    }
+  ],
+  "exclude_paths": [
+    "data/previous_runs/",
+    "data/case_study/",
+    "data/processed/libraries/library_a/augmentations/jn/"
+  ],
+  "paths": {
+    "filtered_dir": "data/library_a/augmentations/jn/balanced_tailoring_v1/maxcore_filtered",
+    "catalog_parquet": "data/library_a/augmentations/jn/balanced_tailoring_v1/catalog.parquet",
+    "label_chunks_dir": "data/library_a/augmentations/jn/balanced_tailoring_v1/atom_label_chunks",
+    "label_monolith": "data/library_a/augmentations/jn/balanced_tailoring_v1/atom_labels.parquet",
+    "split_map": "data/library_a/augmentations/jn/balanced_tailoring_v1/split_map.parquet",
+    "out_dir": "data/library_a/augmentations/jn/balanced_tailoring_v1"
+  },
+  "notes": [
+    "Candidate manifest for balanced pilot; active training manifest should switch only if preflight passes.",
+    "Second pilot pass: downweighted small JN stream and retained heavy streams by added/core ratio >= 1.0.",
+    "Third pilot pass: retained small/medium streams only as low-ratio coverage; heavy glyco/sequential dominate balance gate."
+  ]
+}

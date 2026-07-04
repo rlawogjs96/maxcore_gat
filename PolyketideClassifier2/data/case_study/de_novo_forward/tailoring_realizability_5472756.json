@@ -1,0 +1,143 @@
+{
+  "pks_smiles": "COC(C(O)C(C)C(O)C1CCCCC1)C(O)C(C)C1OC(=O)C1C",
+  "aug_smiles": "COC(C(O)C(C)C1OC(=O)C1C)C(OC1OC(C)CC(N(C)C)C1O)C(C)C(O)C1CCCC(C)C1",
+  "tailoring_class": "c_methylation+glycosylation",
+  "steps": [
+    {
+      "edit_class": "c_methylation",
+      "substrate_smiles": "COC(C(O)C(C)C(O)C1CCCCC1)C(O)C(C)C1OC(=O)C1C",
+      "structural_feasibility": {
+        "feasible": true,
+        "reason": "Substrate contains a plausible reaction handle for this edit class.",
+        "handles": [
+          "methylatable_CH2"
+        ]
+      },
+      "chemistry_score": "RARE",
+      "chemistry_rationale": "SAM-dependent C-methylation occurs on polyketide scaffolds (e.g. tautomycin, filipin, aklanonic acid) but is less common than O-methylation and often targets activated or pre-functionalized carbons.",
+      "enzyme_families": [
+        {
+          "name": "PKS-associated SAM C-methyltransferases (DnrC / aklanonic acid MTase class)",
+          "support": "MODERATE",
+          "actinomycete": true,
+          "pks_examples": [
+            "doxorubicin",
+            "aklavinone"
+          ]
+        },
+        {
+          "name": "Filipin / tautomycin C-MTases",
+          "support": "MODERATE",
+          "actinomycete": true,
+          "pks_examples": [
+            "filipin",
+            "tautomycin"
+          ]
+        },
+        {
+          "name": "General SAM methyltransferases (non-PKS-specialized)",
+          "support": "WEAK",
+          "actinomycete": true,
+          "pks_examples": []
+        }
+      ],
+      "enzyme_family_support": "MODERATE",
+      "pks_precedent": "PARTIAL",
+      "pks_precedent_examples": [
+        "MIBiG BGC0000218 dnrC (anthracycline C-methylation)",
+        "MIBiG BGC0000265 aklanonic acid C-methylation"
+      ],
+      "jn_weak_evidence": {
+        "step": "c_methylation",
+        "rule": null,
+        "retrieval_source": ""
+      }
+    },
+    {
+      "edit_class": "glycosylation",
+      "substrate_smiles": "COC(C(O)C(C)C(O)C1CCC(C)CC1)C(O)C(C)C1OC(=O)C1C",
+      "structural_feasibility": {
+        "feasible": true,
+        "reason": "Substrate contains a plausible reaction handle for this edit class.",
+        "handles": [
+          "glycosyl_acceptor_OH"
+        ]
+      },
+      "chemistry_score": "KNOWN",
+      "chemistry_rationale": "O- and C-glycosylation of polyketide aglycones is widespread in actinomycete macrolide, anthracycline, and glycosylated aromatic polyketide BGCs.",
+      "enzyme_families": [
+        {
+          "name": "DesVII / DesVIII (deoxysugar GT pair)",
+          "support": "STRONG",
+          "actinomycete": true,
+          "pks_examples": [
+            "erythromycin",
+            "oleandomycin",
+            "methymycin"
+          ]
+        },
+        {
+          "name": "OleD (oleandomycin GT)",
+          "support": "STRONG",
+          "actinomycete": true,
+          "pks_examples": [
+            "oleandomycin",
+            "spiramycin"
+          ]
+        },
+        {
+          "name": "EryCIII / EryCIV (erythromycin GT pair)",
+          "support": "STRONG",
+          "actinomycete": true,
+          "pks_examples": [
+            "erythromycin A/B"
+          ]
+        },
+        {
+          "name": "UrdGT (urdamycin GT family)",
+          "support": "STRONG",
+          "actinomycete": true,
+          "pks_examples": [
+            "urdamycin",
+            "landomycin"
+          ]
+        },
+        {
+          "name": "ElmGT (elmamycin GT)",
+          "support": "MODERATE",
+          "actinomycete": true,
+          "pks_examples": [
+            "elmamycin"
+          ]
+        }
+      ],
+      "enzyme_family_support": "STRONG",
+      "pks_precedent": "YES",
+      "pks_precedent_examples": [
+        "MIBiG BGC0000055 erythromycin glycosylation",
+        "MIBiG BGC0000102 mycinamicin glycosylation",
+        "MIBiG BGC0000218 doxorubicin sugar attachment"
+      ],
+      "jn_weak_evidence": {
+        "step": "glycosylation",
+        "rule": null,
+        "retrieval_source": ""
+      }
+    }
+  ],
+  "cascade": {
+    "sequence": "c_methylation+glycosylation",
+    "sequence_precedent": "PARTIAL",
+    "sequence_notes": "Both steps are individually well-precedented on PKS scaffolds; exact two-step order on de novo aliphatic cores is less directly documented.",
+    "precedent_products": [
+      "Macrolides carry both C-methyl and glycosyl decorations (e.g. lankamycin, mycinamicin) though biosynthetic order often differs from C-methyl then glycosylation"
+    ],
+    "actinomycete_enzyme_classes": true,
+    "pks_core_scaffold": "macrolide",
+    "final_scaffold_family": "macrolide",
+    "final_scaffold_description": "Macrolactone-containing polyketide.",
+    "scaffold_precedent": "YES"
+  },
+  "verdict": "MEDIUM",
+  "verdict_reason": "Known tailoring chemistry and actinomycete enzyme families exist, but direct PKS cascade or scaffold precedent is partial or unobserved for this sequence."
+}

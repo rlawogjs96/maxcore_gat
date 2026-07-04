@@ -1,0 +1,3077 @@
+[
+  {
+    "pks_smiles": "CC=C(C(=O)C(C)CC(C(=O)C(C(=O)O)C(C)C)C(C)C)C(C)C",
+    "reason": "no_stacked_products",
+    "core_heavy": 24
+  },
+  {
+    "pks_smiles": "CC=C(C(=O)C(OC)C(=O)C(CCCCCC)C(=O)C(OC)C(=O)O)C(C)C",
+    "reason": "no_stacked_products",
+    "core_heavy": 28
+  },
+  {
+    "pks_smiles": "CC=C(C=C(CCCCCC)C(=O)C(CC(CC)C(=O)O)OC)CCCC",
+    "reason": "no_stacked_products",
+    "core_heavy": 27
+  },
+  {
+    "pks_smiles": "CC=C(CCCC(CC(C(=O)O)C(C)C)OC)C(C)C",
+    "reason": "no_stacked_products",
+    "core_heavy": 20
+  },
+  {
+    "pks_smiles": "CC=C(C)C(=O)C(C)C(=O)C(C)CC(CC)C(=O)C(C(=O)O)C(C)C",
+    "reason": "no_stacked_products",
+    "core_heavy": 25
+  },
+  {
+    "pks_smiles": "CC=C(CCCCCC)CC(CCCC)C(=O)C(C=C(C(=O)C(C(=O)O)C(C)C)C(C)C)C(C)C",
+    "reason": "no_stacked_products",
+    "core_heavy": 35
+  },
+  {
+    "pks_smiles": "CC=CC=C(C=CC(=O)C(C(=O)O)C(C)C)CCCCCC",
+    "reason": "no_stacked_products",
+    "core_heavy": 22
+  },
+  {
+    "pks_smiles": "CC(=O)C(C(=O)C(C=C(C(=O)C(C)C(=O)O)C(C)C)C(C)C)C(C)C",
+    "reason": "no_stacked_products",
+    "core_heavy": 25
+  },
+  {
+    "pks_smiles": "CC(=O)C(C)CC(CCCC(C)C(=O)O)C(C)C",
+    "reason": "no_stacked_products",
+    "core_heavy": 18
+  },
+  {
+    "pks_smiles": "CC(C)CC(=O)C(C(=O)C(CC(C=CC(=O)O)C(C)C)C(C)C)C(C)C",
+    "reason": "no_stacked_products",
+    "core_heavy": 26
+  },
+  {
+    "pks_smiles": "CCC(=CC(CC)CC)C(=O)C(C=C(OC)C(=O)O)C(C)C",
+    "reason": "no_stacked_products",
+    "core_heavy": 22
+  },
+  {
+    "pks_smiles": "CCC(=CC=CC(C)C(=O)C(OC)C(=O)C(C)CNC(=O)C(C)N)C(=O)C(OC)C(=O)O",
+    "reason": "no_stacked_products",
+    "core_heavy": 32
+  },
+  {
+    "pks_smiles": "CCC(=CC(C)CC(C(=O)C=CC(C(=O)C(=CC(C)C(C)=O)CC)C(C)C)C(C)C)C(=O)O",
+    "reason": "no_stacked_products",
+    "core_heavy": 33
+  },
+  {
+    "pks_smiles": "CCC(=CC(CCCCCC(C)CC(CC1CCCC1C(=O)O)OC)OC)C(=O)C(C)C(=O)O",
+    "reason": "no_stacked_products",
+    "core_heavy": 34
+  },
+  {
+    "pks_smiles": "CCC=C(C=C(C=C(CC(CCCCCC)C(=O)O)C(C)C)C(C)C)C(C)C",
+    "reason": "no_stacked_products",
+    "core_heavy": 28
+  },
+  {
+    "pks_smiles": "CCC=C(C)C=C(C(=O)C(C(=O)C(CCCCCC)C(=O)O)C(C)C)C(C)C",
+    "reason": "no_stacked_products",
+    "core_heavy": 28
+  },
+  {
+    "pks_smiles": "CCC=C(CC)C(=O)C(CCCCCC)CC(CC)CC(CC)C(=O)O",
+    "reason": "no_stacked_products",
+    "core_heavy": 26
+  },
+  {
+    "pks_smiles": "CCC=C(CCCC)C(=O)C(CC)CC(C(=O)C(CCCCCC)C(=O)O)C(C)C",
+    "reason": "no_stacked_products",
+    "core_heavy": 30
+  },
+  {
+    "pks_smiles": "CCC=C(OC)C(=O)C(CC(C=CC(=O)O)CCCC)OC",
+    "reason": "no_stacked_products",
+    "core_heavy": 22
+  },
+  {
+    "pks_smiles": "CCC=CC(=O)CCC(C=CC(=O)O)CC",
+    "reason": "no_stacked_products",
+    "core_heavy": 16
+  },
+  {
+    "pks_smiles": "CCC(C=C(C)CC(C(=O)C(CC)C(=O)O)C(C)C)=CC=CC1CCCCC1",
+    "reason": "no_stacked_products",
+    "core_heavy": 28
+  },
+  {
+    "pks_smiles": "CCC(=CC=CC(C)C(=O)C(CC(C)C)C(C)C)C=C(C(=O)O)C(C)C",
+    "reason": "no_stacked_products",
+    "core_heavy": 26
+  },
+  {
+    "pks_smiles": "CCC(=O)C(C(=O)C(OC)C(=O)C(C)CC(C(=O)O)C(C)C)C(C)C",
+    "reason": "no_stacked_products",
+    "core_heavy": 25
+  },
+  {
+    "pks_smiles": "CCC(=O)C(CC)CC(CC(C)C=C(C)C(=O)C(C)C(=O)C(C)C(=O)O)C(C)C",
+    "reason": "no_stacked_products",
+    "core_heavy": 29
+  },
+  {
+    "pks_smiles": "CCC(=O)C(CC(C)C(=O)C(CC)CC(OC)C(=O)O)OC",
+    "reason": "no_stacked_products",
+    "core_heavy": 22
+  },
+  {
+    "pks_smiles": "CCC(C)C(=O)C(OC)C(=O)C(C)C(=O)C(CC)C(=O)C(CC)C(=O)O",
+    "reason": "no_stacked_products",
+    "core_heavy": 26
+  },
+  {
+    "pks_smiles": "CCC(C)CCC(=O)C(OC)C(=O)CC(=O)C(OC)C(=O)O",
+    "reason": "no_stacked_products",
+    "core_heavy": 22
+  },
+  {
+    "pks_smiles": "CCC(C)CCCC(CC)C(=O)C(C=C(CC(OC)C(=O)O)C(C)C)C(C)C",
+    "reason": "no_stacked_products",
+    "core_heavy": 28
+  },
+  {
+    "pks_smiles": "CCC(CC)C(=O)C(CC)C(=O)C(C)CC(C(=O)O)C(C)C",
+    "reason": "no_stacked_products",
+    "core_heavy": 22
+  },
+  {
+    "pks_smiles": "CCCC=C(CC(CC)C(=O)C(C)C=C(CCCC)C(=O)O)C(C)C",
+    "reason": "no_stacked_products",
+    "core_heavy": 25
+  },
+  {
+    "pks_smiles": "CCCC=C(CCCC)C(=O)C(C(=O)C(C(=O)C(CCCC)C(=O)O)C(C)C)C(C)C",
+    "reason": "no_stacked_products",
+    "core_heavy": 31
+  },
+  {
+    "pks_smiles": "CCCC=C(CCCC)C(=O)C(CC)C(=O)C(C(=O)C(C(=O)O)C(C)C)C(C)C",
+    "reason": "no_stacked_products",
+    "core_heavy": 29
+  },
+  {
+    "pks_smiles": "CCCC=CCC(CCCC)C(=O)C(C)C(=O)C(CCCCCC)C(=O)O",
+    "reason": "no_stacked_products",
+    "core_heavy": 27
+  },
+  {
+    "pks_smiles": "CCCC(=O)C(C=C(C(=O)C(C=C(C(=O)O)C(C)C)CC)C(C)C)C(C)C",
+    "reason": "no_stacked_products",
+    "core_heavy": 27
+  },
+  {
+    "pks_smiles": "CCCC(=O)C(CC(OC)C(=O)C(CC)C(=O)C(OC)C(=O)O)OC",
+    "reason": "no_stacked_products",
+    "core_heavy": 25
+  },
+  {
+    "pks_smiles": "CCCCC(=CC(=CC(CCCC)C(=O)C(C)=CC(C)CNC(=O)C(C)N)C(C)C)C(=O)O",
+    "reason": "no_stacked_products",
+    "core_heavy": 33
+  },
+  {
+    "pks_smiles": "CCCCC(=CC=CC(CCC)OC)CC(C(=O)C(CCCC)C(=O)O)C(C)C",
+    "reason": "no_stacked_products",
+    "core_heavy": 29
+  },
+  {
+    "pks_smiles": "CCCCC(=CCCC(CC(=CC(CCC)OC)C(C)C)C(C)C)C(=O)O",
+    "reason": "no_stacked_products",
+    "core_heavy": 27
+  },
+  {
+    "pks_smiles": "CCCCC(=CC(C(=O)C(CC(CC)C(C)C)C(C)C)C(C)C)C(=O)O",
+    "reason": "no_stacked_products",
+    "core_heavy": 26
+  },
+  {
+    "pks_smiles": "CCCCC(=CC(C)CNC(=O)C(C)N)CC(CC(CC(OC)C(=O)O)OC)C(C)C",
+    "reason": "no_stacked_products",
+    "core_heavy": 31
+  },
+  {
+    "pks_smiles": "CCCCC(=CC(CC)C(N)=O)C(=O)C(CCCC)CC(C=C(CC(OC)C(=O)O)OC)C(C)C",
+    "reason": "no_stacked_products",
+    "core_heavy": 35
+  },
+  {
+    "pks_smiles": "CCCCC(=CC(CC(CC)C(=O)C(CC=CCOC)C(C)C)OC)C(=O)O",
+    "reason": "no_stacked_products",
+    "core_heavy": 28
+  },
+  {
+    "pks_smiles": "CCCCC(=CC1CCCC1C(=O)O)CC(C=C(C(C)C)C1OC(=O)C1CCCC)C(C)C",
+    "reason": "no_stacked_products",
+    "core_heavy": 33
+  },
+  {
+    "pks_smiles": "CCCCC(=CC(C(=O)C(C)C(=O)C(CC)C(N)=O)C(C)C)CC(CCCC)C(=O)O",
+    "reason": "no_stacked_products",
+    "core_heavy": 31
+  },
+  {
+    "pks_smiles": "CCCCC(=CC(C(=O)C(CC)C(=O)CC)C(C)C)C(=O)C(C(=O)O)C(C)C",
+    "reason": "no_stacked_products",
+    "core_heavy": 28
+  },
+  {
+    "pks_smiles": "CCCCC(=CC(C(=O)C(OC)C(=O)C(CC)C(N)=O)C(C)C)CC(CCCC)CC(C(=O)O)C(C)C",
+    "reason": "no_stacked_products",
+    "core_heavy": 37
+  },
+  {
+    "pks_smiles": "CCCCC(=CC(C)CC1CCCCC1)CC(CC)CC(C(=O)O)C(C)C",
+    "reason": "no_stacked_products",
+    "core_heavy": 27
+  },
+  {
+    "pks_smiles": "CCCCC(=CC(=CC1CCCC1C(=O)O)OC)C=C(C(=O)C(CC(C(=O)O)C(C)C)OC)C(C)C",
+    "reason": "no_stacked_products",
+    "core_heavy": 36
+  },
+  {
+    "pks_smiles": "CCCCC(CCCC)C(=O)C(OC)C(=O)C(CC)CC(C(=O)C(CCCC)C(=O)O)C(C)C",
+    "reason": "no_stacked_products",
+    "core_heavy": 34
+  },
+  {
+    "pks_smiles": "CCCCCC=CC(=O)C(C(=O)C(C)C(=O)O)C(C)C",
+    "reason": "no_stacked_products",
+    "core_heavy": 20
+  },
+  {
+    "pks_smiles": "CCCCCC(=O)C(CC(CCCC)CC(C(=O)O)C(C)C)C(C)C",
+    "reason": "no_stacked_products",
+    "core_heavy": 25
+  },
+  {
+    "pks_smiles": "CCCCCCC(=CCC(=O)C(CCCC)CC(CCCCCC)CC(CCCC)CCNC(N)=[NH2+])C(=O)O",
+    "reason": "no_stacked_products",
+    "core_heavy": 39
+  },
+  {
+    "pks_smiles": "CCCCCCC(=CCNC(N)=[NH2+])CCCC(CCCCCC)CC(OC)C(=O)O",
+    "reason": "no_stacked_products",
+    "core_heavy": 30
+  },
+  {
+    "pks_smiles": "CCCCCCC(=CC(C)C(=O)C(C)CC)CC(C=C(C(=O)O)C(C)C)CCCCCC",
+    "reason": "no_stacked_products",
+    "core_heavy": 32
+  },
+  {
+    "pks_smiles": "CCCCCCC(=CC(CC(=CC(CC)C(=O)COC)C(C)C)OC)C(=O)O",
+    "reason": "no_stacked_products",
+    "core_heavy": 28
+  },
+  {
+    "pks_smiles": "CCCCCCC(=CC(CCCCC)C(C)C)C(=O)C(CCCCCC)CC(C=C(OC)C(=O)O)CCCCCC",
+    "reason": "no_stacked_products",
+    "core_heavy": 41
+  },
+  {
+    "pks_smiles": "CCCCCCC(=CC(CCCCCC)C(=O)CCC)C(=O)C(C=C(C)C(=O)O)OC",
+    "reason": "no_stacked_products",
+    "core_heavy": 31
+  },
+  {
+    "pks_smiles": "CCCCCCC(=CC(C)CC=CC(C)CC)C(=O)C(CC(C)C(=O)C(CC(CCCCCC)C(=O)O)OC)OC",
+    "reason": "no_stacked_products",
+    "core_heavy": 41
+  },
+  {
+    "pks_smiles": "CCCCCCC(=CC(OC)C(=O)CC)C(=O)C(CCCCCC)C(=O)C(C(=O)O)C(C)C",
+    "reason": "no_stacked_products",
+    "core_heavy": 33
+  },
+  {
+    "pks_smiles": "CCCCCCC(=CC(OC)C(C)=O)C=C(C(=O)C(C(=O)O)C(C)C)C(C)C",
+    "reason": "no_stacked_products",
+    "core_heavy": 28
+  },
+  {
+    "pks_smiles": "CCCCCCC(C=C(C(=O)C(OC)C(=O)C(C)CC(CCCC)C(=O)O)C(C)C)CCC(C)C",
+    "reason": "no_stacked_products",
+    "core_heavy": 35
+  },
+  {
+    "pks_smiles": "CCCCCCC(C=C(C(=O)C(CC)C(=O)C(C(=O)O)C(C)C)C(C)C)C(=O)CNC(N)=[NH2+]",
+    "reason": "no_stacked_products",
+    "core_heavy": 33
+  },
+  {
+    "pks_smiles": "CCCCCCC(C=C(C=C(CCCC)CC(CCCCCC)CC(C(=O)O)C(C)C)OC)CCC(C)C",
+    "reason": "no_stacked_products",
+    "core_heavy": 38
+  },
+  {
+    "pks_smiles": "CCCCCCC(C=C(C)C(=O)C(C)C(=O)C(C)C(=O)O)C(=O)COC",
+    "reason": "no_stacked_products",
+    "core_heavy": 26
+  },
+  {
+    "pks_smiles": "CCCCCCC(C=C(CCCC)C(=O)C(CCCC)C(=O)C(CCCC)CC(CC(OC)C(=O)O)C(C)C)CCC",
+    "reason": "no_stacked_products",
+    "core_heavy": 42
+  },
+  {
+    "pks_smiles": "CCCCCCC(C=C(OC)C(=O)C(C)C=C(CC)C(=O)O)C(C)=O",
+    "reason": "no_stacked_products",
+    "core_heavy": 25
+  },
+  {
+    "pks_smiles": "CCCCCCC(C=CCC(OC)C(=O)C(CCCCCC)C(=O)O)CC(CC)CC=CCC(C)C",
+    "reason": "no_stacked_products",
+    "core_heavy": 36
+  },
+  {
+    "pks_smiles": "CCCCCCC(C(=O)C(C)=CC(CCCC)C(C)=O)C(=O)C(CCCC)C(=O)O",
+    "reason": "no_stacked_products",
+    "core_heavy": 30
+  },
+  {
+    "pks_smiles": "CCCCCCC(C(=O)C(C)CC)C(=O)C(CC)C(=O)C(CC)CC(OC)C(=O)C(CCCC)C(=O)C(C=CC(=O)O)OC",
+    "reason": "no_stacked_products",
+    "core_heavy": 44
+  },
+  {
+    "pks_smiles": "CCCCCCC(C(=O)CC)C(=O)C(C(=O)C(C(=O)C(C=C(CC(OC)C(=O)O)C(C)C)C(C)C)C(C)C)C(C)C",
+    "reason": "no_stacked_products",
+    "core_heavy": 41
+  },
+  {
+    "pks_smiles": "CCCCCCC(C(=O)C(CC)CC(OC)C(=O)C(C)C)C(=O)C(C(=O)O)C(C)C",
+    "reason": "no_stacked_products",
+    "core_heavy": 30
+  },
+  {
+    "pks_smiles": "CCCCCCC(C(=O)C(C=C(C)C(=O)O)CCCC)C(=O)C(CC)CC(C)C(=O)C(C)C",
+    "reason": "no_stacked_products",
+    "core_heavy": 33
+  },
+  {
+    "pks_smiles": "CCCCCCC(C(=O)C(C)C(=O)C1CCCC1C(=O)O)C(=O)C(CC(CC)C(=O)C(C)C(=O)O)C(C)C",
+    "reason": "no_stacked_products",
+    "core_heavy": 38
+  },
+  {
+    "pks_smiles": "CCCCCCC(C(C)=O)C(=O)C(CC(C)C(=O)C(C=CCC(C)C(=O)O)OC)C(C)C",
+    "reason": "no_stacked_products",
+    "core_heavy": 32
+  },
+  {
+    "pks_smiles": "CCCCCCC(CC(=CC(CCCC)C(=O)C(C(=O)C(C)CC(CC)C(=O)CCCC)C(C)C)C(C)C)C(=O)O",
+    "reason": "no_stacked_products",
+    "core_heavy": 41
+  },
+  {
+    "pks_smiles": "CCCCCCC(CC(C)=CC(C)=CC(CC)OC)CC(CCCCCC)CC(CCCCCC)C(=O)O",
+    "reason": "no_stacked_products",
+    "core_heavy": 38
+  },
+  {
+    "pks_smiles": "CCCCCCC(C=CCC(CCCCCC)C(=O)O)C(=O)C(CC)C(=O)CCCC(C)C",
+    "reason": "no_stacked_products",
+    "core_heavy": 33
+  },
+  {
+    "pks_smiles": "CCCCCCC(CC)C(=O)C(C)CC(OC)C(=O)C(C(=O)O)C(C)C",
+    "reason": "no_stacked_products",
+    "core_heavy": 26
+  },
+  {
+    "pks_smiles": "CCCCCCC(CCOC)CC(C=CC=CC(=O)O)OC",
+    "reason": "no_stacked_products",
+    "core_heavy": 22
+  },
+  {
+    "pks_smiles": "CCCCCCC(CC(C=CC(=O)C(C(=O)O)C(C)C)C(C)C)C(=O)C(CC)C(C)C",
+    "reason": "no_stacked_products",
+    "core_heavy": 31
+  },
+  {
+    "pks_smiles": "CCCCCCC(CC(C(=O)C(CCCC)C(=O)CC(C)C)C(C)C)C(=O)C(CC)C(=O)C(CC(C(=O)O)C(C)C)OC",
+    "reason": "no_stacked_products",
+    "core_heavy": 43
+  },
+  {
+    "pks_smiles": "CCCCCCC(CC(C(C)=O)C(C)C)C(=O)C(C=C(CC)C(=O)O)C(C)C",
+    "reason": "no_stacked_products",
+    "core_heavy": 28
+  },
+  {
+    "pks_smiles": "CCCCCCC(CC(C)CNC(=O)C(C)N)C(=O)C(CCCC)C(=O)C(C)C(=O)C(OC)C(=O)O",
+    "reason": "no_stacked_products",
+    "core_heavy": 36
+  },
+  {
+    "pks_smiles": "CCCCCCC(CC(C=C(CC)C(=O)O)C(C)C)CC(CCCC)C(C)C",
+    "reason": "no_stacked_products",
+    "core_heavy": 28
+  },
+  {
+    "pks_smiles": "CCCCCCC(CC(CCCC)CC(OC)C(=O)O)CC(CCCC)CC(C(C)=O)C(C)C",
+    "reason": "no_stacked_products",
+    "core_heavy": 34
+  },
+  {
+    "pks_smiles": "CCCCCCC(CC(CC(C(=O)C(OC)C(=O)C(CCCCCC)C(=O)O)C(C)C)C(C)C)C(=O)CC",
+    "reason": "no_stacked_products",
+    "core_heavy": 38
+  },
+  {
+    "pks_smiles": "CCCCCCC(CC(OC)C(=O)C(C(=O)C(C=CC(=O)C(OC)C(=O)C(C(=O)O)C(C)C)OC)C(C)C)C(=O)C1CCCC1C(=O)O",
+    "reason": "no_stacked_products",
+    "core_heavy": 48
+  },
+  {
+    "pks_smiles": "CCCCCCC(CC(C=CC(=O)O)CCCC)C(=O)C(CC)C(=O)C(C)C",
+    "reason": "no_stacked_products",
+    "core_heavy": 28
+  },
+  {
+    "pks_smiles": "CCCCCCC(CC(C(=O)C(C)C)C(C)C)C(=O)C(C=CC(=O)O)C(C)C",
+    "reason": "no_stacked_products",
+    "core_heavy": 28
+  },
+  {
+    "pks_smiles": "CCCCCCC(CC(C(=O)C(CCCC)C(=O)C(C)C(=O)O)C(C)C)C(=O)C(CC)C(C)C",
+    "reason": "no_stacked_products",
+    "core_heavy": 34
+  },
+  {
+    "pks_smiles": "CCCCCCC(CC(CCC(C)C)C(C)C)C(=O)C(C)C(=O)C(CCCC)C(=O)C(CCCC)CC(C=C(OC)C(=O)O)OC",
+    "reason": "no_stacked_products",
+    "core_heavy": 46
+  },
+  {
+    "pks_smiles": "CCCCCCC1C(=O)OC1C(CC(CCCC)C(=O)C(CC)C(=O)C1CCCC1C(=O)O)C(C)C",
+    "reason": "no_stacked_products",
+    "core_heavy": 36
+  },
+  {
+    "pks_smiles": "CCCCCCC(C=C(C(=O)CC(=O)C(OC)C(=O)C(C(=O)O)C(C)C)C(C)C)CC(C(=O)C(C)C)C(C)C",
+    "reason": "no_stacked_products",
+    "core_heavy": 39
+  },
+  {
+    "pks_smiles": "CCCCCCC(C=C(C(=O)C(C(=O)O)C(C)C)C(C)C)C(=O)C(C(=O)C(C)C)C(C)C",
+    "reason": "no_stacked_products",
+    "core_heavy": 32
+  },
+  {
+    "pks_smiles": "CCCCCCC(C=C(C(=O)C(OC)C(=O)O)C(C)C)C(=O)C(CC(CC)C(N)=O)C(C)C",
+    "reason": "no_stacked_products",
+    "core_heavy": 33
+  },
+  {
+    "pks_smiles": "CCCCCCC(C(=O)O)C(=O)C(=CCCC(CCC)C(C)C)CC",
+    "reason": "no_stacked_products",
+    "core_heavy": 25
+  },
+  {
+    "pks_smiles": "CCCCCCC(C=C(OC)C(=O)C(CCCCCC)C(=O)O)C(=O)C(CCCC)CC(C)C",
+    "reason": "no_stacked_products",
+    "core_heavy": 34
+  },
+  {
+    "pks_smiles": "CCCCCCC(C(=O)O)C(=O)C=CC(CCCC)CC(OC)C(=O)C(CCCCCC)C(=O)C(C)C(=O)CC",
+    "reason": "no_stacked_products",
+    "core_heavy": 40
+  },
+  {
+    "pks_smiles": "CCCCCCC(C(=O)O)C(=O)C(C(=O)C(=CC(CCCC)C(=O)C(CC)C(=O)C(C)CC(CC)C(N)=O)CCCC)C(C)C",
+    "reason": "no_stacked_products",
+    "core_heavy": 45
+  },
+  {
+    "pks_smiles": "CCCCCCC(C(=O)O)C(=O)C(CCCCCC)C(=O)C(OC)C(=O)C(C(=O)C(CCCCCC)C(=O)C(C)CNC(=O)C(C)N)C(C)C",
+    "reason": "no_stacked_products",
+    "core_heavy": 50
+  },
+  {
+    "pks_smiles": "CCCCCCC(C(=O)C(CC(CC)C(C)C)OC)C(=O)C(CCCC)C(=O)C(C(=O)O)C(C)C",
+    "reason": "no_stacked_products",
+    "core_heavy": 35
+  },
+  {
+    "pks_smiles": "CCCCCCC(C(=O)C1CCCC1C(=O)O)C(=O)C(C(=O)C(CC(CC)C(=O)C(C(C)C)C1OC(=O)C1C)C(C)C)C(C)C",
+    "reason": "no_stacked_products",
+    "core_heavy": 45
+  },
+  {
+    "pks_smiles": "CCCCCCC(C(=O)C(CC(CC(C)CC1CCCC1C(=O)O)C(C)C)C(C)C)C(=O)C(CCCC)C1OC(=O)C1C(C)C",
+    "reason": "no_stacked_products",
+    "core_heavy": 45
+  },
+  {
+    "pks_smiles": "CCCCCCC(C(C)=O)C(=O)C(CCCCCC)C(=O)C(C=C(CC)C(=O)C(CC)C(=O)O)CC",
+    "reason": "no_stacked_products",
+    "core_heavy": 36
+  },
+  {
+    "pks_smiles": "CCCCCCC(CC(=CC(CC(CC)CC(C)C)C(C)C)C(C)C)C(=O)O",
+    "reason": "no_stacked_products",
+    "core_heavy": 28
+  },
+  {
+    "pks_smiles": "CCCCCCC(CC(CCCC)CCCC)CC(CC)CC(C=CC(=O)O)CCCC",
+    "reason": "no_stacked_products",
+    "core_heavy": 32
+  },
+  {
+    "pks_smiles": "CCCCCCC(CCC=C(CC)C(=O)O)C(=O)C(C(=O)C(CCCC)C(=O)C(CC)C(N)=O)C(C)C",
+    "reason": "no_stacked_products",
+    "core_heavy": 37
+  },
+  {
+    "pks_smiles": "CCCCCCC(CCC=C(OC)C(=O)O)CC(C(C)=O)C(C)C",
+    "reason": "no_stacked_products",
+    "core_heavy": 24
+  },
+  {
+    "pks_smiles": "CCCCCCC(CCCC(CCCCCC)C(=O)C(OC)C(=O)O)CC1CCCCC1",
+    "reason": "no_stacked_products",
+    "core_heavy": 32
+  },
+  {
+    "pks_smiles": "CCCCCCC(CC(C(=O)O)C(C)C)C(=O)C(CC(CCCC)C(=O)CCC(OC)C(=O)C(CCCCCC)C(=O)C(C)CC)C(C)C",
+    "reason": "no_stacked_products",
+    "core_heavy": 49
+  },
+  {
+    "pks_smiles": "CCCCCCC(CC(C)CCNC(N)=[NH2+])C(=O)CCC(CCCCCC)C(=O)C(CC)CC(C)C(=O)O",
+    "reason": "no_stacked_products",
+    "core_heavy": 38
+  },
+  {
+    "pks_smiles": "CCCCCCC(CC(CC)C(=O)C(OC)C(=O)C(C(=O)C(CC)C(N)=O)C(C)C)C(=O)O",
+    "reason": "no_stacked_products",
+    "core_heavy": 33
+  },
+  {
+    "pks_smiles": "CCCCCCC(CC(CCCCCC)C(=O)O)CC(C(=O)C(C)CC(CCCC)C(=O)C(OC)C(=O)C(C)C)C(C)C",
+    "reason": "no_stacked_products",
+    "core_heavy": 43
+  },
+  {
+    "pks_smiles": "CCCCCCC(CC(CC(C)C(=O)C(C)C(=O)O)C(C)C)C(=O)C(C(C)=O)C(C)C",
+    "reason": "no_stacked_products",
+    "core_heavy": 31
+  },
+  {
+    "pks_smiles": "CCCCCCC(CC(OC)C(=O)C(CC)C(N)=O)CC(C(=O)C(OC)C(=O)O)C(C)C",
+    "reason": "no_stacked_products",
+    "core_heavy": 32
+  },
+  {
+    "pks_smiles": "CCCCCCC(CC(OC)C(=O)C(C)C(=O)C(CC(CC)CC(C)CNC(=O)C(C)N)C(C)C)C(=O)C(C)C(=O)O",
+    "reason": "no_stacked_products",
+    "core_heavy": 42
+  },
+  {
+    "pks_smiles": "CCCCCCC(CC(C=C(C(=O)C(CCCCCC)C(=O)C(CCCC)C(=O)O)C(C)C)CC)C(=O)C(C)CC(CC)C(=O)C(C)C",
+    "reason": "no_stacked_products",
+    "core_heavy": 48
+  },
+  {
+    "pks_smiles": "CCCCCCC(CC(C)C(=O)C=CC(CC(C)C(=O)C1CCCCC1)C(C)C)C(=O)C(C=C(C(=O)O)C(C)C)CCCC",
+    "reason": "no_stacked_products",
+    "core_heavy": 44
+  },
+  {
+    "pks_smiles": "CCCCCCC(CC(C)C(=O)C(OC)C(=O)C(CCCCCC)CC(C)C(=O)C(C)C(=O)O)C(=O)COC",
+    "reason": "no_stacked_products",
+    "core_heavy": 39
+  },
+  {
+    "pks_smiles": "CCCCCCC(CC(CCCC)C(C)=O)C(=O)C(CC)C(=O)C(C)CC(C(=O)C(CCCC)C(=O)O)C(C)C",
+    "reason": "no_stacked_products",
+    "core_heavy": 40
+  },
+  {
+    "pks_smiles": "CCCCCCC(CC(CCCC)CC(=CC(CCC)C(C)C)C(C)C)C(=O)C(CCCCCC)C(=O)O",
+    "reason": "no_stacked_products",
+    "core_heavy": 38
+  },
+  {
+    "pks_smiles": "CCCCCCC(CC(CCCC)CC(C(=O)C(C)CCOC)C(C)C)C(=O)O",
+    "reason": "no_stacked_products",
+    "core_heavy": 29
+  },
+  {
+    "pks_smiles": "CCCCCCC(CC(CC(CCCC)C(=O)C(C=CC(=O)C(C)C(=O)O)OC)C(C)C)CC1CCCC1C(=O)O",
+    "reason": "no_stacked_products",
+    "core_heavy": 41
+  },
+  {
+    "pks_smiles": "CCCCCCC(CC(OC)C(=O)C(CCCCCC)C(=O)C(CCCC)C(=O)CC)C(=O)C(CC)C(=O)C(OC)C(=O)O",
+    "reason": "no_stacked_products",
+    "core_heavy": 44
+  },
+  {
+    "pks_smiles": "CCCCCCC(CC(OC)C(=O)C(OC)C(=O)C(OC)C(=O)C(C(=O)O)C(C)C)C(=O)C(CC)C(=O)C(C)CC",
+    "reason": "no_stacked_products",
+    "core_heavy": 41
+  },
+  {
+    "pks_smiles": "CCCCC(C=C(CC(C)CC(C)C=C(C)C(=O)O)OC)CCNC(N)=[NH2+]",
+    "reason": "no_stacked_products",
+    "core_heavy": 27
+  },
+  {
+    "pks_smiles": "CCCCC(C=CCC(CC)C(=O)O)C(=O)C(CCCC)C(=O)COC",
+    "reason": "no_stacked_products",
+    "core_heavy": 26
+  },
+  {
+    "pks_smiles": "CCCCC(C(=O)C(C)C(=O)C(C)C(=O)CC)C(=O)C(C(=O)O)C(C)C",
+    "reason": "no_stacked_products",
+    "core_heavy": 26
+  },
+  {
+    "pks_smiles": "CCCCC(C(=O)C(CCCC)C(=O)C(C(=O)CC)C(C)C)C(=O)C(C(=O)O)C(C)C",
+    "reason": "no_stacked_products",
+    "core_heavy": 31
+  },
+  {
+    "pks_smiles": "CCCCC(CC(C)C)CC(CC(C(=O)C(CC)C(=O)O)C(C)C)C(C)C",
+    "reason": "no_stacked_products",
+    "core_heavy": 27
+  },
+  {
+    "pks_smiles": "CCCCC(CC)C(=O)C(C)CC(C(=O)O)C(C)C",
+    "reason": "no_stacked_products",
+    "core_heavy": 19
+  },
+  {
+    "pks_smiles": "CCCCC(CC)C(=O)C(CC)C(=O)C(C(=O)C(C)C(=O)O)C(C)C",
+    "reason": "no_stacked_products",
+    "core_heavy": 25
+  },
+  {
+    "pks_smiles": "CCCCC(CC)CC(C)C(=O)C(C(=O)C(C(=O)O)C(C)C)C(C)C",
+    "reason": "no_stacked_products",
+    "core_heavy": 25
+  },
+  {
+    "pks_smiles": "CCCCC(CC1CCCCC1)C(=O)CC(=O)C(C)C(=O)C(CCCC)C(=O)O",
+    "reason": "no_stacked_products",
+    "core_heavy": 29
+  },
+  {
+    "pks_smiles": "CCCCC(CC(C)C(=O)O)CC(C(=O)C(CC(CCCC)C(C)=O)C(C)C)C(C)C",
+    "reason": "no_stacked_products",
+    "core_heavy": 31
+  },
+  {
+    "pks_smiles": "CCCCC(CC(C)CC(C(=O)O)C(C)C)C(=O)C(OC)C(=O)C1CCCC1C(=O)O",
+    "reason": "no_stacked_products",
+    "core_heavy": 31
+  },
+  {
+    "pks_smiles": "CCCCC(CC(C)CC(C)C(=O)C=CCOC)C(=O)O",
+    "reason": "no_stacked_products",
+    "core_heavy": 21
+  },
+  {
+    "pks_smiles": "CCCCC(CC(CC)CCC)C(=O)C(OC)C(=O)C(C)CC(C(=O)O)C(C)C",
+    "reason": "no_stacked_products",
+    "core_heavy": 29
+  },
+  {
+    "pks_smiles": "CCCCC(CC(OC)C(=O)C(C)CC(CC(=CC(C)C)CC)C(C)C)C(=O)O",
+    "reason": "no_stacked_products",
+    "core_heavy": 29
+  },
+  {
+    "pks_smiles": "CCCCC(CC(OC)C(=O)C(CCCC)CC(C)CC1CCCCC1)C(=O)O",
+    "reason": "no_stacked_products",
+    "core_heavy": 29
+  },
+  {
+    "pks_smiles": "CCCCC(CC(C(=O)C(C)C)C(C)C)CC(C(=O)C(CCCC)C(=O)O)C(C)C",
+    "reason": "no_stacked_products",
+    "core_heavy": 30
+  },
+  {
+    "pks_smiles": "CCCCC(CC(C)C(=O)C(C)C(=O)O)C(=O)C(C(=O)C(C(=O)C(C)CNC(=O)C(C)N)C(C)C)C(C)C",
+    "reason": "no_stacked_products",
+    "core_heavy": 38
+  },
+  {
+    "pks_smiles": "CCCCC(CC(C)CC(CCCC)C(=O)C(C(=O)O)C(C)C)C(=O)C(C)C(C)=O",
+    "reason": "no_stacked_products",
+    "core_heavy": 30
+  },
+  {
+    "pks_smiles": "CCCCC(CC(CCCC)CC(C(=O)C(OC)C(=O)O)C(C)C)CC(CC)C(=O)C(C)CC",
+    "reason": "no_stacked_products",
+    "core_heavy": 34
+  },
+  {
+    "pks_smiles": "CCCCC(C=CC(=O)O)CC(C(=O)C(C(=O)C(C)CC)C(C)C)C(C)C",
+    "reason": "no_stacked_products",
+    "core_heavy": 27
+  },
+  {
+    "pks_smiles": "CCCCC(C(=O)CCC)C(=O)C(C=C(CC)CC(C(=O)O)C(C)C)C(C)C",
+    "reason": "no_stacked_products",
+    "core_heavy": 28
+  },
+  {
+    "pks_smiles": "CCCCC(C(=O)O)C(=O)C(=CC(C(=O)C(CC(C(=O)C1CCCC1C(=O)O)C(C)C)C(C)C)C(C)C)CC",
+    "reason": "no_stacked_products",
+    "core_heavy": 39
+  },
+  {
+    "pks_smiles": "CCCCC(C(=O)O)C(=O)C=CC(=CC(CC(C)CC)OC)C(C)C",
+    "reason": "no_stacked_products",
+    "core_heavy": 25
+  },
+  {
+    "pks_smiles": "CCCCC(C(=O)O)C(=O)C(C(=O)C(CCCCC(C)C)C(C)C)C(C)C",
+    "reason": "no_stacked_products",
+    "core_heavy": 27
+  },
+  {
+    "pks_smiles": "CCCCC(C(=O)O)C(=O)C(C)C(=O)C(C)CC(CC)CC",
+    "reason": "no_stacked_products",
+    "core_heavy": 22
+  },
+  {
+    "pks_smiles": "CCCCC(C(=O)O)C(=O)C(CC(CCCC(CC)CC(C)C(=O)C1CCCC1C(=O)O)C(C)C)C(C)C",
+    "reason": "no_stacked_products",
+    "core_heavy": 38
+  },
+  {
+    "pks_smiles": "CCCCC(C(=O)O)C(=O)C(CC(CC(CCC(C)C)C(C)C)C(C)C)C(C)C",
+    "reason": "no_stacked_products",
+    "core_heavy": 29
+  },
+  {
+    "pks_smiles": "CCCCC(C(=O)C(C)CC(C(=O)CC)C(C)C)C(=O)C(C(=O)O)C(C)C",
+    "reason": "no_stacked_products",
+    "core_heavy": 27
+  },
+  {
+    "pks_smiles": "CCCCC(C(=O)C(C)C(=O)C(C(=O)O)C(C)C)C(=O)C(CC)C(=O)CC(=O)CCC",
+    "reason": "no_stacked_products",
+    "core_heavy": 31
+  },
+  {
+    "pks_smiles": "CCCCC(C(C)=O)C(=O)C(C)C(=O)C(CC(OC)C(=O)O)C(C)C",
+    "reason": "no_stacked_products",
+    "core_heavy": 25
+  },
+  {
+    "pks_smiles": "CCCCC(CC)CC(CC(CCCC)C(=O)C(C(=O)O)C(C)C)C(C)C",
+    "reason": "no_stacked_products",
+    "core_heavy": 27
+  },
+  {
+    "pks_smiles": "CCCCC(CC)CC(C=C(C)C(=O)C(CCCC)C(=O)C(OC)C(=O)O)C(C)C",
+    "reason": "no_stacked_products",
+    "core_heavy": 30
+  },
+  {
+    "pks_smiles": "CCCCC(CCOC)CC(C)CC(C(=O)CC(=O)C(CC(OC)C(=O)O)C(C)C)C(C)C",
+    "reason": "no_stacked_products",
+    "core_heavy": 33
+  },
+  {
+    "pks_smiles": "CCCCC(CC(C=C(CC(CC)C(=O)O)OC)OC)C(=O)C1CCCC1C(=O)O",
+    "reason": "no_stacked_products",
+    "core_heavy": 30
+  },
+  {
+    "pks_smiles": "CCCCC(CC(C(=O)O)C(C)C)C(=O)C(C)C(=O)C(CC)C(C)C",
+    "reason": "no_stacked_products",
+    "core_heavy": 25
+  },
+  {
+    "pks_smiles": "CCCCC(CC(CCCC)C(=O)C(C=CC(=O)O)C(C)C)C(=O)CC",
+    "reason": "no_stacked_products",
+    "core_heavy": 26
+  },
+  {
+    "pks_smiles": "CCCCC(CC(CC(OC)C(=O)C(OC)C(=O)C(CC)C(N)=O)C(C)C)C(=O)O",
+    "reason": "no_stacked_products",
+    "core_heavy": 30
+  },
+  {
+    "pks_smiles": "CCCCC(CC(CC(OC)C(=O)O)C(C)C)C(=O)C(C)C(=O)CC(C)C",
+    "reason": "no_stacked_products",
+    "core_heavy": 27
+  },
+  {
+    "pks_smiles": "CCCCC(CC(OC)C(=O)C1CCCC1C(=O)O)C(=O)C(OC)C(=O)C(CC)C(=O)O",
+    "reason": "no_stacked_products",
+    "core_heavy": 32
+  },
+  {
+    "pks_smiles": "CCCC(C)CC(C=C(C)CC(C(=O)O)C(C)C)C(C)C",
+    "reason": "no_stacked_products",
+    "core_heavy": 21
+  },
+  {
+    "pks_smiles": "CCC(C(=O)C1CCCCC1)C(=O)C(C(=O)C(C)CC(C(=O)O)C(C)C)C(C)C",
+    "reason": "no_stacked_products",
+    "core_heavy": 29
+  },
+  {
+    "pks_smiles": "CCC(C(=O)C(C)CNC(=O)C(C)N)C(=O)C(C)C(=O)C(C)C(=O)C(OC)C(=O)O",
+    "reason": "no_stacked_products",
+    "core_heavy": 30
+  },
+  {
+    "pks_smiles": "CCC(C(=O)C(CC(CC(C)C(=O)O)C(C)C)C(C)C)C(C)C",
+    "reason": "no_stacked_products",
+    "core_heavy": 23
+  },
+  {
+    "pks_smiles": "CCC(C(N)=O)C(=O)C(C(=O)C(OC)C(=O)C(C(=O)C(C(=O)O)C(C)C)C(C)C)C(C)C",
+    "reason": "no_stacked_products",
+    "core_heavy": 32
+  },
+  {
+    "pks_smiles": "CCC(C=C(C)CC(C)C1OC(=O)C1C)C(=O)C(C)=CCCC(C(=O)C1CCCC1C(=O)O)C(C)C",
+    "reason": "no_stacked_products",
+    "core_heavy": 36
+  },
+  {
+    "pks_smiles": "CCC(C=CC(=O)C(CC(C(=O)C(OC)C(=O)O)C(C)C)C(C)C)CC(=CC(C)C(C)=O)OC",
+    "reason": "no_stacked_products",
+    "core_heavy": 34
+  },
+  {
+    "pks_smiles": "CCC(C(=O)O)C(=O)C(C)CC(C)CC(=CC(CC(C)CNC(=O)C(C)N)OC)OC",
+    "reason": "no_stacked_products",
+    "core_heavy": 31
+  },
+  {
+    "pks_smiles": "CCC(CC(C(C)C)C1OC(=O)C1CC)C(=O)CCC1CCCC1C(=O)O",
+    "reason": "no_stacked_products",
+    "core_heavy": 27
+  },
+  {
+    "pks_smiles": "CCC(CC(C)CNC(=O)C(C)N)C(=O)C(C)C(=O)C(CC)CC(OC)C(=O)O",
+    "reason": "no_stacked_products",
+    "core_heavy": 29
+  },
+  {
+    "pks_smiles": "CCC(CC(C=CCC(C=C(OC)C(=O)O)C(C)C)OC)C(N)=O",
+    "reason": "no_stacked_products",
+    "core_heavy": 24
+  },
+  {
+    "pks_smiles": "CCC(CC(C(=O)C(CC)C(=O)C(CC(C)CNC(=O)C(C)N)C(C)C)C(C)C)C(=O)O",
+    "reason": "no_stacked_products",
+    "core_heavy": 32
+  },
+  {
+    "pks_smiles": "CCC(CC(C)CC(OC)C(=O)O)C(=O)C(C(C)=O)C(C)C",
+    "reason": "no_stacked_products",
+    "core_heavy": 22
+  },
+  {
+    "pks_smiles": "CCC(CC(CC(C)C(=O)C(C)C(=O)C(=CC(C)C)C(C)C)OC)C(=O)C(C(=O)O)C(C)C",
+    "reason": "no_stacked_products",
+    "core_heavy": 33
+  },
+  {
+    "pks_smiles": "COC(=CC(C(=O)C(OC)C(C)=O)C(C)C)C(=O)C(C(=O)O)C(C)C",
+    "reason": "no_stacked_products",
+    "core_heavy": 25
+  },
+  {
+    "pks_smiles": "COC(C=C(C)C=C(OC)C(=O)O)=CC(C(C)=O)C(C)C",
+    "reason": "no_stacked_products",
+    "core_heavy": 21
+  },
+  {
+    "pks_smiles": "COCCC(OC)C(=O)C(C)C(=O)C(C(=O)C(C)C(=O)O)C(C)C",
+    "reason": "no_stacked_products",
+    "core_heavy": 24
+  },
+  {
+    "pks_smiles": "COC(C=C(C=C(C)C(=O)C(C=C(C)C(=O)O)OC)C(C)C)C(C)=O",
+    "reason": "no_stacked_products",
+    "core_heavy": 25
+  },
+  {
+    "pks_smiles": "COC(C(=O)O)C(=O)C(C(=O)C(CC(C)C(=O)C1CCCC1C(=O)O)C(C)C)C(C)C",
+    "reason": "no_stacked_products",
+    "core_heavy": 31
+  },
+  {
+    "pks_smiles": "COC(C=C(C=C(C(C)C)C1OC(=O)C1C)C(C)C)CC1CCCC1C(=O)O",
+    "reason": "no_stacked_products",
+    "core_heavy": 28
+  },
+  {
+    "pks_smiles": "COC(C(=O)C1CCCCC1)C(=O)C(C)C(=O)C(CC(C(=O)O)C(C)C)C(C)C",
+    "reason": "no_stacked_products",
+    "core_heavy": 29
+  },
+  {
+    "pks_smiles": "COC(C(=O)O)C(=O)C(C)C(=O)C(CC(C)C(=O)CC(C)C)C(C)C",
+    "reason": "no_stacked_products",
+    "core_heavy": 25
+  },
+  {
+    "pks_smiles": "COC(CC(C(=O)C(C(=O)C(C(=O)O)C(C)C)C(C)C)C(C)C)C(C)=O",
+    "reason": "no_stacked_products",
+    "core_heavy": 26
+  },
+  {
+    "pks_smiles": "CC=C(C)C(=O)C(C(=O)C(C=C(C)C(=O)O)CC)C(C)C",
+    "reason": "no_stacked_products",
+    "core_heavy": 21
+  },
+  {
+    "pks_smiles": "CC=C(C)C(=O)C(CC)C(=O)C(CC(CCCC)C(=O)O)C(C)C",
+    "reason": "no_stacked_products",
+    "core_heavy": 24
+  },
+  {
+    "pks_smiles": "CC=C(C)C(=O)C(CCCCCC)CC(OC)C(=O)C(C(=O)O)C(C)C",
+    "reason": "no_stacked_products",
+    "core_heavy": 26
+  },
+  {
+    "pks_smiles": "CC=C(CCCCCC)CC(C(=O)C(OC)C(=O)C(C)C(=O)C(CC(C=CC(=O)O)CCCCCC)C(C)C)C(C)C",
+    "reason": "no_stacked_products",
+    "core_heavy": 42
+  },
+  {
+    "pks_smiles": "CC=CC(=O)C(C(=O)C(C=C(CCCCCC)C(=O)O)C(C)C)C(C)C",
+    "reason": "no_stacked_products",
+    "core_heavy": 26
+  },
+  {
+    "pks_smiles": "CC=CC(=O)C(C(=O)C(CC(C=C(CC(OC)C(=O)O)OC)CC)OC)C(C)C",
+    "reason": "no_stacked_products",
+    "core_heavy": 29
+  },
+  {
+    "pks_smiles": "CC=CC=C(CCCC(C=C(C)C(=O)O)C(C)C)C(C)C",
+    "reason": "no_stacked_products",
+    "core_heavy": 21
+  },
+  {
+    "pks_smiles": "CC(C)C(=CCCC(C(=O)C(CC(C(=O)C1CCCCC1)C(C)C)C(C)C)C(C)C)C(=O)O",
+    "reason": "no_stacked_products",
+    "core_heavy": 33
+  },
+  {
+    "pks_smiles": "CC(C)CC(C)C=C(CC(CC(C(=O)O)C(C)C)C(C)C)C(C)C",
+    "reason": "no_stacked_products",
+    "core_heavy": 24
+  },
+  {
+    "pks_smiles": "CCC(=CC(CC)CC(C(=O)C(=CC(C)=CC(CC)C(=O)C(C)CC)C(C)C)C(C)C)C(=O)O",
+    "reason": "no_stacked_products",
+    "core_heavy": 34
+  },
+  {
+    "pks_smiles": "CCC(=CC(CC(C)C(=O)C(CC)C(=O)C(C)C(=O)C(C)CNC(=O)C(C)N)OC)C(=O)C(OC)C(=O)C(C(=O)O)C(C)C",
+    "reason": "no_stacked_products",
+    "core_heavy": 44
+  },
+  {
+    "pks_smiles": "CCC=C(CCCC)C(=O)C(C(=O)C(C(=O)C(C)C(=O)O)C(C)C)C(C)C",
+    "reason": "no_stacked_products",
+    "core_heavy": 27
+  },
+  {
+    "pks_smiles": "CCC=C(CCCC)CCC(=O)C(CCCC)C(=O)C(CC)C(=O)O",
+    "reason": "no_stacked_products",
+    "core_heavy": 25
+  },
+  {
+    "pks_smiles": "CCC=CC(=O)C(CC)CC(CCCCCC)C(=O)C(C(=O)O)C(C)C",
+    "reason": "no_stacked_products",
+    "core_heavy": 26
+  },
+  {
+    "pks_smiles": "CCC(=O)C(CC)CC(C=CC(=O)CCC(CC)C(=O)O)C(C)C",
+    "reason": "no_stacked_products",
+    "core_heavy": 24
+  },
+  {
+    "pks_smiles": "CCC(C)C=C(C)C=C(C=C(CC(C(=O)C(OC)C(=O)O)C(C)C)OC)C(C)C",
+    "reason": "no_stacked_products",
+    "core_heavy": 29
+  },
+  {
+    "pks_smiles": "CCC(C)C(=O)C(C(=O)C(CC(C(=O)C(C(=O)C(C)C(=O)O)C(C)C)C(C)C)C(C)C)C(C)C",
+    "reason": "no_stacked_products",
+    "core_heavy": 34
+  },
+  {
+    "pks_smiles": "CCC(C)CCC(=O)C(CC(OC)C(=O)C(CC(CC)CC(C)C(=O)O)C(C)C)C(C)C",
+    "reason": "no_stacked_products",
+    "core_heavy": 32
+  },
+  {
+    "pks_smiles": "CCC(C)CC(CC)C(=O)C(CC(CC)C(=O)C(C)C(=O)O)C(C)C",
+    "reason": "no_stacked_products",
+    "core_heavy": 25
+  },
+  {
+    "pks_smiles": "CCC(C)CC(CC)C(=O)C(CC)C(=O)C(CC)CC(C)C(=O)O",
+    "reason": "no_stacked_products",
+    "core_heavy": 24
+  },
+  {
+    "pks_smiles": "CCCC=C(C(=O)C(C(=O)C(C(=O)C(CC)C(=O)O)C(C)C)C(C)C)C(C)C",
+    "reason": "no_stacked_products",
+    "core_heavy": 28
+  },
+  {
+    "pks_smiles": "CCCC=C(CCC(=O)C(CC(CCCCCC)C(=O)O)C(C)C)C(C)C",
+    "reason": "no_stacked_products",
+    "core_heavy": 27
+  },
+  {
+    "pks_smiles": "CCCC=C(CC)CCCC(CC(CCCCCC)C(=O)O)OC",
+    "reason": "no_stacked_products",
+    "core_heavy": 24
+  },
+  {
+    "pks_smiles": "CCCC=C(CCCC)CC(CC(C(=O)C(C)C(=O)O)C(C)C)C(C)C",
+    "reason": "no_stacked_products",
+    "core_heavy": 26
+  },
+  {
+    "pks_smiles": "CCCC(=O)C(C=C(CC)C(=O)C(C(=O)C(CC)C(=O)O)C(C)C)CC",
+    "reason": "no_stacked_products",
+    "core_heavy": 26
+  },
+  {
+    "pks_smiles": "CCCC(=O)C(CCC(=O)C(OC)C(=O)C(C(=O)C(C)C(=O)O)C(C)C)C(C)C",
+    "reason": "no_stacked_products",
+    "core_heavy": 29
+  },
+  {
+    "pks_smiles": "CCCCC(=CC(=CC(CC)C(=O)C(C(C)=O)C(C)C)OC)C(=O)O",
+    "reason": "no_stacked_products",
+    "core_heavy": 25
+  },
+  {
+    "pks_smiles": "CCCCC(=CC(C)CC)CC(CCCC)C(=O)C(C=C(C)C(=O)O)C(C)C",
+    "reason": "no_stacked_products",
+    "core_heavy": 28
+  },
+  {
+    "pks_smiles": "CCCCC(=CC(C)C(C)=O)C(=O)C(C(=O)C(C(=O)O)C(C)C)C(C)C",
+    "reason": "no_stacked_products",
+    "core_heavy": 26
+  },
+  {
+    "pks_smiles": "CCCCC(=CC(CC)C(=O)COC)CC(OC)C(=O)C(OC)C(=O)O",
+    "reason": "no_stacked_products",
+    "core_heavy": 26
+  },
+  {
+    "pks_smiles": "CCCCC(=CC1CCCC1C(=O)O)CCCCCC(C)C(=O)O",
+    "reason": "no_stacked_products",
+    "core_heavy": 24
+  },
+  {
+    "pks_smiles": "CCCCC(=CC(C(=O)C1CCCCC1)C(C)C)C(=O)C(CCCC)C(=O)C(OC)C(=O)C(CCCC)C(=O)O",
+    "reason": "no_stacked_products",
+    "core_heavy": 40
+  },
+  {
+    "pks_smiles": "CCCCC(=CC(CC(C)=CC(CC)C(=O)C(C(=O)C=CCC(C)C)C(C)C)OC)C(=O)O",
+    "reason": "no_stacked_products",
+    "core_heavy": 33
+  },
+  {
+    "pks_smiles": "CCCCC(=CC(CCCC)CC(CC(CCC)C(C)C)OC)C(=O)O",
+    "reason": "no_stacked_products",
+    "core_heavy": 26
+  },
+  {
+    "pks_smiles": "CCCCC(=CC(CC(CC(CCCC)C(=O)COC)OC)OC)C(=O)O",
+    "reason": "no_stacked_products",
+    "core_heavy": 27
+  },
+  {
+    "pks_smiles": "CCCCCCC(=CC(=CC(CC)CC)C(C)C)CC(C(=O)O)C(C)C",
+    "reason": "no_stacked_products",
+    "core_heavy": 26
+  },
+  {
+    "pks_smiles": "CCCCCCC(=CC(C(=O)CC)C(C)C)CC(CCCC)C(=O)C(OC)C(=O)O",
+    "reason": "no_stacked_products",
+    "core_heavy": 30
+  },
+  {
+    "pks_smiles": "CCCCCCC(=CC(CC)CCCC)C(=O)C(C)C(=O)C(C(=O)O)C(C)C",
+    "reason": "no_stacked_products",
+    "core_heavy": 28
+  },
+  {
+    "pks_smiles": "CCCCCCC(=CC(CCCC)C(=O)C(CCCC)C(=O)C(CC)C(=O)C(CC1CCCCC1)C(C)C)CC(C(=O)C(C)C(=O)O)C(C)C",
+    "reason": "no_stacked_products",
+    "core_heavy": 50
+  },
+  {
+    "pks_smiles": "CCCCCCC(=CC(CCCC)CC(CC(C)C(=O)C(C)C)C(C)C)C(=O)O",
+    "reason": "no_stacked_products",
+    "core_heavy": 29
+  },
+  {
+    "pks_smiles": "CCCCCCC(=CC(C(=O)C1CCCCC1)C(C)C)C(=O)C(C)CCCC(C)C(=O)C(C)C(=O)O",
+    "reason": "no_stacked_products",
+    "core_heavy": 36
+  },
+  {
+    "pks_smiles": "CCCCCCC(=CC(CC(CCCC)CC(C)C(=O)C(C(=O)CC(C)C)C(C)C)OC)C(=O)O",
+    "reason": "no_stacked_products",
+    "core_heavy": 35
+  },
+  {
+    "pks_smiles": "CCCCCCC(=CC(OC)C(=O)C(C)CC)C(=O)C(CC(OC)C(=O)O)OC",
+    "reason": "no_stacked_products",
+    "core_heavy": 29
+  },
+  {
+    "pks_smiles": "CCCCCCC(C=CC=CC(=O)O)=CC(CC)C(=O)C=CC(C)CC",
+    "reason": "no_stacked_products",
+    "core_heavy": 26
+  },
+  {
+    "pks_smiles": "CCCCCCC(C=CCC(CC)CC(C(=O)C(C(=O)C(OC)C(=O)O)C(C)C)C(C)C)=CCOC",
+    "reason": "no_stacked_products",
+    "core_heavy": 36
+  },
+  {
+    "pks_smiles": "CCCCCCC(C=C(C(=O)O)C(C)C)CC(CC)C(=O)C(CCCCCC)C(=O)C(CC)C(C)=O",
+    "reason": "no_stacked_products",
+    "core_heavy": 36
+  },
+  {
+    "pks_smiles": "CCCCCCC(C=C(CC)C(=O)O)C(=O)C(CCCC)CC(CC(C)C)OC",
+    "reason": "no_stacked_products",
+    "core_heavy": 29
+  },
+  {
+    "pks_smiles": "CCCCCCC(C(=O)C=CC(C)C(=O)C=CC(C(C)=O)C(C)C)C(=O)C(OC)C(=O)O",
+    "reason": "no_stacked_products",
+    "core_heavy": 32
+  },
+  {
+    "pks_smiles": "CCCCCCC(C(=O)C(C)CC)C(=O)C(C(=O)C(C)CC(C)C(=O)O)C(C)C",
+    "reason": "no_stacked_products",
+    "core_heavy": 29
+  },
+  {
+    "pks_smiles": "CCCCCCC(C(=O)CCC)C(=O)C(CC(C)C(=O)C(C(=O)O)C(C)C)C(C)C",
+    "reason": "no_stacked_products",
+    "core_heavy": 30
+  },
+  {
+    "pks_smiles": "CCCCCCC(C(=O)O)C(=O)C(CC)C(=O)CCC(CC)OC",
+    "reason": "no_stacked_products",
+    "core_heavy": 24
+  },
+  {
+    "pks_smiles": "CCCCCCC(C(=O)O)C(=O)C(CC(=CCCC(CC)C(C)C)CC)C(C)C",
+    "reason": "no_stacked_products",
+    "core_heavy": 29
+  },
+  {
+    "pks_smiles": "CCCCCCC(C(=O)O)C(=O)C(CC)C(=O)C(=CC(=CC1CCCCC1)OC)OC",
+    "reason": "no_stacked_products",
+    "core_heavy": 31
+  },
+  {
+    "pks_smiles": "CCCCCCC(C(=O)O)C(=O)C(CC)C(=O)C(CC)C(=O)C(C)CCNC(N)=[NH2+]",
+    "reason": "no_stacked_products",
+    "core_heavy": 30
+  },
+  {
+    "pks_smiles": "CCCCCCC(C(=O)C(CCCC)CC(OC)C(=O)C(C(=O)O)C(C)C)C(=O)C(CC)C(N)=O",
+    "reason": "no_stacked_products",
+    "core_heavy": 35
+  },
+  {
+    "pks_smiles": "CCCCCCC(CC(=CC(C)C(=O)C(C)C(C)=O)C(C)C)C(=O)O",
+    "reason": "no_stacked_products",
+    "core_heavy": 25
+  },
+  {
+    "pks_smiles": "CCCCCCC(CCC(=O)C(C(=O)C(CCC)CCCCCC)C(C)C)C(=O)O",
+    "reason": "no_stacked_products",
+    "core_heavy": 30
+  },
+  {
+    "pks_smiles": "CCCCCCC(CCCC(C)C(=O)C(=CC(C)CC(CC)C(=O)CC(C)C)CC)C(=O)O",
+    "reason": "no_stacked_products",
+    "core_heavy": 33
+  },
+  {
+    "pks_smiles": "CCCCCCC(CC(C=C(OC)C(=O)O)CCCC)C(=O)C(C(=O)C(C)C)C(C)C",
+    "reason": "no_stacked_products",
+    "core_heavy": 31
+  },
+  {
+    "pks_smiles": "CCCCCCC(CC(C(=O)C(CC(CCCCCC)C(=O)O)C(C)C)C(C)C)C(C)=O",
+    "reason": "no_stacked_products",
+    "core_heavy": 32
+  },
+  {
+    "pks_smiles": "CCCCCCC(CC(C)C(=O)COC)C(=O)C(C)C=C(OC)C(=O)O",
+    "reason": "no_stacked_products",
+    "core_heavy": 26
+  },
+  {
+    "pks_smiles": "CCCCCCC(CC(CC)C(=O)C(CC)C(=O)CCC)C(=O)C(CC)C(=O)O",
+    "reason": "no_stacked_products",
+    "core_heavy": 29
+  },
+  {
+    "pks_smiles": "CCCCCCC(CC(CCCC)C(=O)CC(C)C)C(=O)C(CCCC)C(=O)CC(=O)O",
+    "reason": "no_stacked_products",
+    "core_heavy": 32
+  },
+  {
+    "pks_smiles": "CCCCCCC(CC(CCCC)C(=O)C(CC)C(=O)C(CC(C)C)C(C)C)C(=O)C(C)C(=O)O",
+    "reason": "no_stacked_products",
+    "core_heavy": 35
+  },
+  {
+    "pks_smiles": "CCCCCCC(CC(OC)C(=O)CCC(=CC(=CC(C)CC)CCCC)CCCC)C(=O)C(CCCC)CC(CCCC)C(=O)O",
+    "reason": "no_stacked_products",
+    "core_heavy": 47
+  },
+  {
+    "pks_smiles": "CCCCCCC(CC(C)CC)CC(C)C(=O)C(CCCC)C(=O)O",
+    "reason": "no_stacked_products",
+    "core_heavy": 25
+  },
+  {
+    "pks_smiles": "CCCCCCC(CC(CC)C(=O)C(C)CC(CCCC)C(=O)C(C)C)C(=O)C(C)C(=O)O",
+    "reason": "no_stacked_products",
+    "core_heavy": 33
+  },
+  {
+    "pks_smiles": "CCCCCCC(CC(CC)CCCC)CC(OC)C(=O)C(OC)C(=O)O",
+    "reason": "no_stacked_products",
+    "core_heavy": 27
+  },
+  {
+    "pks_smiles": "CCCCCCC(CC(CC)CC(C)CNC(=O)C(C)N)CC(CCCC)CC(CCCC)C(=O)O",
+    "reason": "no_stacked_products",
+    "core_heavy": 36
+  },
+  {
+    "pks_smiles": "CCCCCCC(CC(CC(C)C(=O)C(CC)C(=O)O)C(C)C)C(=O)C(C)C(=O)CNC(N)=[NH2+]",
+    "reason": "no_stacked_products",
+    "core_heavy": 34
+  },
+  {
+    "pks_smiles": "CCCCCCC(C=C(C(=O)C(C(=O)O)C(C)C)C(C)C)C(=O)C(CC)CCCC",
+    "reason": "no_stacked_products",
+    "core_heavy": 30
+  },
+  {
+    "pks_smiles": "CCCCCCC(C=C(C(=O)C(CCCC)C(=O)O)C(C)C)C(=O)C(CC)C(C)=O",
+    "reason": "no_stacked_products",
+    "core_heavy": 30
+  },
+  {
+    "pks_smiles": "CCCCCCC(C=C(C)C(=O)C(C=C(CC)C(=O)C(C(=O)C(OC)C(=O)O)C(C)C)C(C)C)CC(C)CNC(=O)C(C)N",
+    "reason": "no_stacked_products",
+    "core_heavy": 44
+  },
+  {
+    "pks_smiles": "CCCCCCC(C=C(CC)CC(OC)C(=O)O)C(=O)C(=CC(CC)C(=O)C(CC)C(N)=O)CCCC",
+    "reason": "no_stacked_products",
+    "core_heavy": 37
+  },
+  {
+    "pks_smiles": "CCCCCCC(C(=O)C(C)CC)C(=O)C(CC(CCCC)C(=O)C(CC(CC)C(=O)O)OC)OC",
+    "reason": "no_stacked_products",
+    "core_heavy": 36
+  },
+  {
+    "pks_smiles": "CCCCCCC(C(=O)CC(C)C)C(=O)C(CCCC)CC(OC)C(=O)C(CCCC)C(=O)O",
+    "reason": "no_stacked_products",
+    "core_heavy": 34
+  },
+  {
+    "pks_smiles": "CCCCCCC(C(=O)CCC(C)CC)C(=O)C(CCCCCC)C(=O)C(C)CC(OC)C(=O)O",
+    "reason": "no_stacked_products",
+    "core_heavy": 35
+  },
+  {
+    "pks_smiles": "CCCCCCC(C(=O)CCC(C(=O)O)C(C)C)C(=O)C(C)C(=O)CCC",
+    "reason": "no_stacked_products",
+    "core_heavy": 27
+  },
+  {
+    "pks_smiles": "CCCCCCC(C(=O)O)C(=O)C(CCCC)C(=O)C(C(=O)C(OC)C(=O)C(C(C)=O)C(C)C)C(C)C",
+    "reason": "no_stacked_products",
+    "core_heavy": 37
+  },
+  {
+    "pks_smiles": "CCCCCCC(C(=O)O)C(=O)C(CCCCCC)C(=O)C(CC(CC(CC)C(=O)COC)C(C)C)C(C)C",
+    "reason": "no_stacked_products",
+    "core_heavy": 39
+  },
+  {
+    "pks_smiles": "CCCCCCC(C(=O)O)C(=O)C(CCCC)CC(C(=O)C(CC(=CC(C(=O)C(C)C)C(C)C)C(C)C)C(C)C)C(C)C",
+    "reason": "no_stacked_products",
+    "core_heavy": 43
+  },
+  {
+    "pks_smiles": "CCCCCCC(C(=O)C(C)C(=O)CCC)C(=O)C(C(=O)C(CC)C(=O)O)C(C)C",
+    "reason": "no_stacked_products",
+    "core_heavy": 30
+  },
+  {
+    "pks_smiles": "CCCCCCC(C(C)=O)C(=O)C(C)C(=O)CC=C(C(=O)O)C(C)C",
+    "reason": "no_stacked_products",
+    "core_heavy": 25
+  },
+  {
+    "pks_smiles": "CCCCCCC(CC(=CC(C)C(=O)C(C(=O)C(CC)CCC)C(C)C)CCCC)C(=O)O",
+    "reason": "no_stacked_products",
+    "core_heavy": 33
+  },
+  {
+    "pks_smiles": "CCCCCCC(CC)C(=O)C(CCCC)C(=O)C(C=C(CCCC)C(=O)C(CCCCCC)C(=O)O)C(C)C",
+    "reason": "no_stacked_products",
+    "core_heavy": 40
+  },
+  {
+    "pks_smiles": "CCCCCCC(CC1CCCCC1)CC(CC(CC(C(=O)O)C(C)C)OC)C(C)C",
+    "reason": "no_stacked_products",
+    "core_heavy": 31
+  },
+  {
+    "pks_smiles": "CCCCCCC(CCC(C)C)C(=O)C(C(=O)C(CC)C(=O)C(CCCCCC)C(=O)O)C(C)C",
+    "reason": "no_stacked_products",
+    "core_heavy": 35
+  },
+  {
+    "pks_smiles": "CCCCCCC(C=C(OC)C(=O)O)C(=O)C(C)=CC(CC(CCCCCC)C(C)=O)OC",
+    "reason": "no_stacked_products",
+    "core_heavy": 33
+  },
+  {
+    "pks_smiles": "CCCCCCC(CC(C(=O)C(C(=O)O)C(C)C)C(C)C)C(=O)C(C(=O)COC)C(C)C",
+    "reason": "no_stacked_products",
+    "core_heavy": 32
+  },
+  {
+    "pks_smiles": "CCCCCCC(CC(C)C=CC(=O)O)C(=O)C(C(=O)C(CCNC(N)=[NH2+])OC)C(C)C",
+    "reason": "no_stacked_products",
+    "core_heavy": 32
+  },
+  {
+    "pks_smiles": "CCCCCCC(CC(C)C(=O)CC)CC(OC)C(=O)C(C)C(=O)O",
+    "reason": "no_stacked_products",
+    "core_heavy": 25
+  },
+  {
+    "pks_smiles": "CCCCCCC(CC(CCCC)C(=O)CC)CC(OC)C(=O)C(CCCC)C(=O)O",
+    "reason": "no_stacked_products",
+    "core_heavy": 31
+  },
+  {
+    "pks_smiles": "CCCCCCC(CC(CCCC)C(=O)C(C(=O)C(CC)CC(CC)C(=O)C(C)C(C)=O)C(C)C)C(=O)C(CCCCCC)C(=O)O",
+    "reason": "no_stacked_products",
+    "core_heavy": 47
+  },
+  {
+    "pks_smiles": "CCCCCCC(CC(CCCC)CC(OC)C(=O)C(OC)C(=O)C(CC(CC)CCC)OC)C(=O)O",
+    "reason": "no_stacked_products",
+    "core_heavy": 37
+  },
+  {
+    "pks_smiles": "CCCCCCC(CC(OC)C(=O)O)C(=O)C(C(=O)CCC(C)C)C(C)C",
+    "reason": "no_stacked_products",
+    "core_heavy": 27
+  },
+  {
+    "pks_smiles": "CCCCCCC(CC(OC)C(=O)C(CCCCCC)C(=O)C(OC)C(=O)O)CC(C(=O)C(CC)C(N)=O)C(C)C",
+    "reason": "no_stacked_products",
+    "core_heavy": 41
+  },
+  {
+    "pks_smiles": "CCCCCCC(CC(C=C(CCCC)C(=O)C(C(=O)O)C(C)C)OC)C(C)=O",
+    "reason": "no_stacked_products",
+    "core_heavy": 29
+  },
+  {
+    "pks_smiles": "CCCCCCC(CC(C)CC(CC(=CC(C)CCNC(N)=[NH2+])CC)C(C)C)C(=O)O",
+    "reason": "no_stacked_products",
+    "core_heavy": 31
+  },
+  {
+    "pks_smiles": "CCCCCCC(CC(CC)C(=O)C(OC)C(=O)C(OC)C(=O)C(C)C)C(=O)C(CC)CC(C)C(=O)O",
+    "reason": "no_stacked_products",
+    "core_heavy": 37
+  },
+  {
+    "pks_smiles": "CCCCCCC(CC)C(=O)C(CC(CC(CC)CC(CCCCCC)C(=O)C(CC)C(=O)O)C(C)C)OC",
+    "reason": "no_stacked_products",
+    "core_heavy": 39
+  },
+  {
+    "pks_smiles": "CCCCCCC(CC(OC)C(=O)O)C(=O)C(OC)C(=O)C(CCCC)C(=O)C(C)CC",
+    "reason": "no_stacked_products",
+    "core_heavy": 32
+  },
+  {
+    "pks_smiles": "CCCCCCC(CC(OC)C(=O)C(C)C(=O)C(CCCC)C(=O)C1CCCCC1)C(=O)C(CC)C(=O)O",
+    "reason": "no_stacked_products",
+    "core_heavy": 38
+  },
+  {
+    "pks_smiles": "CCCCC(C=C(C=CC=C(CC(C=C(OC)C(=O)C(C(=O)O)C(C)C)C(C)C)C(C)C)C(C)C)OC",
+    "reason": "no_stacked_products",
+    "core_heavy": 37
+  },
+  {
+    "pks_smiles": "CCCCC(C=CC(=O)C(CC(C(=O)O)C(C)C)C(C)C)CC(C)C",
+    "reason": "no_stacked_products",
+    "core_heavy": 25
+  },
+  {
+    "pks_smiles": "CCCCC(C(=O)C(=CC(C(=O)CC(C)C)C(C)C)C(C)C)C(=O)C(OC)C(=O)O",
+    "reason": "no_stacked_products",
+    "core_heavy": 30
+  },
+  {
+    "pks_smiles": "CCCCC(C(=O)O)C(=O)C(C)C(=O)C(C)C(=O)C(CC1CCCCC1)C(C)C",
+    "reason": "no_stacked_products",
+    "core_heavy": 29
+  },
+  {
+    "pks_smiles": "CCCCC(C(=O)O)C(=O)C(C)CC(C(=O)C(CC)C(C)=O)C(C)C",
+    "reason": "no_stacked_products",
+    "core_heavy": 25
+  },
+  {
+    "pks_smiles": "CCCCC(C(=O)O)C(=O)C(CCCC)C(=O)CCC(C(=O)C(CCCC)C(=O)C(C)CC)C(C)C",
+    "reason": "no_stacked_products",
+    "core_heavy": 36
+  },
+  {
+    "pks_smiles": "CCCCC(C(=O)O)C(=O)C(CCCC(OC)C(=O)CCC)OC",
+    "reason": "no_stacked_products",
+    "core_heavy": 24
+  },
+  {
+    "pks_smiles": "CCCCC(C(=O)O)C(=O)C(CC(CC(=CC(C)CC)CC)C(C)C)C(C)C",
+    "reason": "no_stacked_products",
+    "core_heavy": 28
+  },
+  {
+    "pks_smiles": "CCCCC(C(=O)O)C(=O)C(OC)C(=O)C(CC)CC(CCOC)OC",
+    "reason": "no_stacked_products",
+    "core_heavy": 26
+  },
+  {
+    "pks_smiles": "CCCCC(C(=O)C(CC)C(=O)C(C(=O)C1CCCC1C(=O)O)C(C)C)C(=O)C(C(=O)O)C(C)C",
+    "reason": "no_stacked_products",
+    "core_heavy": 35
+  },
+  {
+    "pks_smiles": "CCCCC(C(=O)C(C=C(CC)C(=O)O)CC)C(=O)C(C(C)=O)C(C)C",
+    "reason": "no_stacked_products",
+    "core_heavy": 26
+  },
+  {
+    "pks_smiles": "CCCCC(CC(=CC(C(=O)CCC)C(C)C)C(C)C)C(=O)C(C)C(=O)CC(=O)O",
+    "reason": "no_stacked_products",
+    "core_heavy": 30
+  },
+  {
+    "pks_smiles": "CCCCC(CC=CC=CC(CC(C)C)C(C)C)C(=O)O",
+    "reason": "no_stacked_products",
+    "core_heavy": 21
+  },
+  {
+    "pks_smiles": "CCCCC(CC)CC(OC)C(=O)C(CC(OC)C(=O)O)C(C)C",
+    "reason": "no_stacked_products",
+    "core_heavy": 24
+  },
+  {
+    "pks_smiles": "CCCCC(CCC(=O)C(=CC(C)C(=O)C=CC(C)CNC(=O)C(C)N)C(C)C)C(=O)O",
+    "reason": "no_stacked_products",
+    "core_heavy": 32
+  },
+  {
+    "pks_smiles": "CCCCC(CCCCC=CC(=O)O)C(C)=O",
+    "reason": "no_stacked_products",
+    "core_heavy": 17
+  },
+  {
+    "pks_smiles": "CCCCC(CC(C(=O)O)C(C)C)C(=O)C(C(=O)C(CCCC)C(=O)C1CCCCC1)C(C)C",
+    "reason": "no_stacked_products",
+    "core_heavy": 34
+  },
+  {
+    "pks_smiles": "CCCCC(CC(CC=CC(C)C(=O)C(C(=O)C(CC(CCC(C)C)C(C)C)C(C)C)C(C)C)OC)C(=O)O",
+    "reason": "no_stacked_products",
+    "core_heavy": 39
+  },
+  {
+    "pks_smiles": "CCCCC(CC(CC)C(N)=O)CC(CC)C(=O)C(C=C(C(=O)O)C(C)C)OC",
+    "reason": "no_stacked_products",
+    "core_heavy": 29
+  },
+  {
+    "pks_smiles": "CCCCC(CC(CC)C(=O)C(CCCC)CC(CC)C(=O)O)C(=O)C=CCOC",
+    "reason": "no_stacked_products",
+    "core_heavy": 30
+  },
+  {
+    "pks_smiles": "CCCCC(CC(CC)C(C)=O)C(=O)C(C)CC(C(=O)O)C(C)C",
+    "reason": "no_stacked_products",
+    "core_heavy": 24
+  },
+  {
+    "pks_smiles": "CCCCC(CC(CC(C)CC(C(=O)O)C(C)C)C(C)C)C(=O)C(C)CNC(=O)C(C)N",
+    "reason": "no_stacked_products",
+    "core_heavy": 32
+  },
+  {
+    "pks_smiles": "CCCCC(C=C(C(=O)C(CC)C(=O)C(C(=O)C(C(=O)O)C(C)C)C(C)C)C(C)C)C(=O)CNC(N)=[NH2+]",
+    "reason": "no_stacked_products",
+    "core_heavy": 37
+  },
+  {
+    "pks_smiles": "CCCCC(C=C(C)CC(CC(C)C(=O)C(CCCC)C(=O)O)OC)CC",
+    "reason": "no_stacked_products",
+    "core_heavy": 27
+  },
+  {
+    "pks_smiles": "CCCCC(C=C(CC)C(=O)C(CC(C)C(=O)C(C(=O)O)C(C)C)C(C)C)C(=O)C(C)CC",
+    "reason": "no_stacked_products",
+    "core_heavy": 33
+  },
+  {
+    "pks_smiles": "CCCCC(C=C(CC)CC(OC)C(=O)C(CC)CC(CC(C)C(=O)O)C(C)C)C(=O)C(C)C",
+    "reason": "no_stacked_products",
+    "core_heavy": 34
+  },
+  {
+    "pks_smiles": "CCCCC(C(=O)O)C(=O)C(CCCC(C(=O)C1CCCC1C(=O)O)C(C)C)C(C)C",
+    "reason": "no_stacked_products",
+    "core_heavy": 31
+  },
+  {
+    "pks_smiles": "CCCCC(C(=O)O)C(=O)C(OC)C(=O)C(C)C(=O)C(CC(C)CC(CC)C(=O)COC)OC",
+    "reason": "no_stacked_products",
+    "core_heavy": 34
+  },
+  {
+    "pks_smiles": "CCCCC(C(=O)O)C(=O)C(CCCC)C(=O)C(CC)C(=O)C(C)=CCC(C)C",
+    "reason": "no_stacked_products",
+    "core_heavy": 29
+  },
+  {
+    "pks_smiles": "CCCCC(CC(=CC(=CCNC(N)=[NH2+])C(C)C)C(C)C)C(=O)C(OC)C(=O)O",
+    "reason": "no_stacked_products",
+    "core_heavy": 29
+  },
+  {
+    "pks_smiles": "CCCCC(CC(=CCC(C)C)CC)C(=O)C(CC)CC(CC(C)C(=O)O)OC",
+    "reason": "no_stacked_products",
+    "core_heavy": 29
+  },
+  {
+    "pks_smiles": "CCCCC(CC(C=C(OC)C(=O)O)C(C)C)C(=O)C(CCCC)C(C)=O",
+    "reason": "no_stacked_products",
+    "core_heavy": 27
+  },
+  {
+    "pks_smiles": "CCCCC(CC(C(=O)O)C(C)C)C(=O)C(CC(C)CC(CC)CC(OC)C(=O)COC)C(C)C",
+    "reason": "no_stacked_products",
+    "core_heavy": 35
+  },
+  {
+    "pks_smiles": "CCCCC(CC(C)C(C)=O)CC(C(=O)C(C(=O)O)C(C)C)C(C)C",
+    "reason": "no_stacked_products",
+    "core_heavy": 25
+  },
+  {
+    "pks_smiles": "CCCCC(CC(C=C(C(=O)O)C(C)C)OC)CC(CCCC)C(=O)C(=CC1CCCC1C(=O)O)OC",
+    "reason": "no_stacked_products",
+    "core_heavy": 37
+  },
+  {
+    "pks_smiles": "CCCCC(CC(CC(OC)C(=O)C(CC)C(=O)O)C(C)C)C(C)C",
+    "reason": "no_stacked_products",
+    "core_heavy": 25
+  },
+  {
+    "pks_smiles": "CCCCC(CC(OC)C(=O)C(CCCC)C(=O)C(CC)CCC)C(=O)O",
+    "reason": "no_stacked_products",
+    "core_heavy": 27
+  },
+  {
+    "pks_smiles": "CCCCC(CC(OC)C(=O)O)CC(C(=O)CCC(CC(OC)C(=O)CNC(N)=[NH2+])C(C)C)C(C)C",
+    "reason": "no_stacked_products",
+    "core_heavy": 36
+  },
+  {
+    "pks_smiles": "CCCCC(CC(CC)CC(OC)C(=O)C(=CC(C)C)C(C)C)C(=O)O",
+    "reason": "no_stacked_products",
+    "core_heavy": 26
+  },
+  {
+    "pks_smiles": "CCCC(C(=O)C(CC(CC(CC)C(=O)C(C)C(=O)C(C(=O)O)C(C)C)C(C)C)OC)C(C)C",
+    "reason": "no_stacked_products",
+    "core_heavy": 34
+  },
+  {
+    "pks_smiles": "CCCC(C(=O)C(CC(CC(CC)C(=O)O)OC)C(C)C)C(C)C",
+    "reason": "no_stacked_products",
+    "core_heavy": 24
+  },
+  {
+    "pks_smiles": "CCCC(CCCC(C=C(C)C(=O)O)C(C)C)C(C)C",
+    "reason": "no_stacked_products",
+    "core_heavy": 20
+  },
+  {
+    "pks_smiles": "CCC(C=C(OC)C(=O)C(OC)C(=O)O)C(=O)C(OC)C(=O)C1CCCC1C(=O)O",
+    "reason": "no_stacked_products",
+    "core_heavy": 30
+  },
+  {
+    "pks_smiles": "CCC(C(=O)C(=CC1CCCC1C(=O)O)OC)C(=O)C(C(=O)C(OC)C1OC(=O)C1C)C(C)C",
+    "reason": "no_stacked_products",
+    "core_heavy": 34
+  },
+  {
+    "pks_smiles": "CCC(C=CC(=O)C(CC)C(=O)C(C=CC(=O)O)C(C)C)C(N)=O",
+    "reason": "no_stacked_products",
+    "core_heavy": 24
+  },
+  {
+    "pks_smiles": "CCC(C(=O)O)C(=O)C(C)=CC(C)C(=O)C(C)CCNC(N)=[NH2+]",
+    "reason": "no_stacked_products",
+    "core_heavy": 23
+  },
+  {
+    "pks_smiles": "CCC(C(C)=O)C(=O)C(C)CCC=C(C(=O)O)C(C)C",
+    "reason": "no_stacked_products",
+    "core_heavy": 20
+  },
+  {
+    "pks_smiles": "CCC(CC(C=C(OC)C(=O)O)C(C)C)C(=O)C(C(=O)C=CCC(C)C)C(C)C",
+    "reason": "no_stacked_products",
+    "core_heavy": 29
+  },
+  {
+    "pks_smiles": "CCC(C=CC(=O)O)C(=O)C(CC)CC(C)C(=O)C=CCC(C)C",
+    "reason": "no_stacked_products",
+    "core_heavy": 24
+  },
+  {
+    "pks_smiles": "CCC1C(=O)OC(=CC(OC)C(=O)C(C(=O)C2CCCC2C(=O)O)C(C)C)C1=O",
+    "reason": "no_stacked_products",
+    "core_heavy": 29
+  },
+  {
+    "pks_smiles": "CCC(C=C(C(=O)C(C(=O)O)C(C)C)C(C)C)C(=O)C(CCOC)C(C)C",
+    "reason": "no_stacked_products",
+    "core_heavy": 27
+  },
+  {
+    "pks_smiles": "CCC(C(=O)O)C(=O)C(OC)C(=O)C(C(=O)C(=CC(C(=O)C1CCCCC1)C(C)C)C(C)C)C(C)C",
+    "reason": "no_stacked_products",
+    "core_heavy": 36
+  },
+  {
+    "pks_smiles": "CCC(C(=O)O)C(=O)C(CC)C(=O)C(C)CC(C)C(=O)CC(C)C",
+    "reason": "no_stacked_products",
+    "core_heavy": 24
+  },
+  {
+    "pks_smiles": "CCC(C(=O)C(C)C(=O)O)C(=O)C(OC)C(=O)C(C(=O)C(C)C)C(C)C",
+    "reason": "no_stacked_products",
+    "core_heavy": 26
+  },
+  {
+    "pks_smiles": "CCC(CCCC1CCCC1C(=O)O)CC(C=C(OC)C(=O)C(OC)C(=O)C(CC1OC1=O)C(C)C)C(C)C",
+    "reason": "no_stacked_products",
+    "core_heavy": 39
+  },
+  {
+    "pks_smiles": "COC(=CCC(=O)C(C)CC=CC(C)CNC(=O)C(C)N)C(=O)C(C(=O)O)C(C)C",
+    "reason": "no_stacked_products",
+    "core_heavy": 30
+  },
+  {
+    "pks_smiles": "COCC(=O)C(OC)C(=O)C(C=CC=C(OC)C(=O)O)C(C)C",
+    "reason": "no_stacked_products",
+    "core_heavy": 23
+  },
+  {
+    "pks_smiles": "COC(C(=O)C=CC1CCCCC1)C(=O)C(CC(C(=O)O)C(C)C)C(C)C",
+    "reason": "no_stacked_products",
+    "core_heavy": 27
+  },
+  {
+    "pks_smiles": "COC(C=C(C)C(=O)C(C(=O)O)C(C)C)CC(C)CC1CCCC1C(=O)O",
+    "reason": "no_stacked_products",
+    "core_heavy": 27
+  },
+  {
+    "pks_smiles": "COC(C(=O)O)C(=O)C(=CC(C)CC=CC1CCCC1C(=O)O)C(C)C",
+    "reason": "no_stacked_products",
+    "core_heavy": 26
+  },
+  {
+    "pks_smiles": "COC(CC(C)CC1CCCCC1)C(=O)C(OC)C(=O)C(C)C(=O)C(OC)C(=O)O",
+    "reason": "no_stacked_products",
+    "core_heavy": 30
+  },
+  {
+    "pks_smiles": "COC(C(C)=O)C(=O)C(OC)C(=O)C(CC(C(=O)O)C(C)C)C(C)C",
+    "reason": "no_stacked_products",
+    "core_heavy": 25
+  },
+  {
+    "pks_smiles": "COC(C(=O)C(C)C(=O)C(C)CNC(=O)C(C)N)C(=O)C(C=CC(=O)O)C(C)C",
+    "reason": "no_stacked_products",
+    "core_heavy": 29
+  },
+  {
+    "pks_smiles": "COC(CC(OC)C(=O)C(C(=O)C(C)C)C(C)C)CC(CC(C(=O)O)C(C)C)C(C)C",
+    "reason": "no_stacked_products",
+    "core_heavy": 31
+  },
+  {
+    "pks_smiles": "CC=C(C=C(CC(OC)C(=O)C(CCCC)C(=O)O)C(C)C)CC",
+    "reason": "no_stacked_products",
+    "core_heavy": 24
+  },
+  {
+    "pks_smiles": "CC=C(C=C(CC(OC)C(=O)C(C(=O)O)C(C)C)C(C)C)CC",
+    "reason": "no_stacked_products",
+    "core_heavy": 23
+  },
+  {
+    "pks_smiles": "CC=C(C=C(OC)C(=O)C(CC)CC(C=CC(=O)C(CCCCCC)C(=O)O)C(C)C)CC",
+    "reason": "no_stacked_products",
+    "core_heavy": 33
+  },
+  {
+    "pks_smiles": "CC=C(CCCC)CC(CC)CC(CC(C)CC(C(=O)O)C(C)C)OC",
+    "reason": "no_stacked_products",
+    "core_heavy": 26
+  },
+  {
+    "pks_smiles": "CC=C(CCCCCC)CC(C=C(C)C(=O)C(CCCC)C(=O)O)CC",
+    "reason": "no_stacked_products",
+    "core_heavy": 26
+  },
+  {
+    "pks_smiles": "CC=C(OC)C(=O)C(CC)C(=O)C(C=C(CC)CC(OC)C(=O)O)CCCC",
+    "reason": "no_stacked_products",
+    "core_heavy": 28
+  },
+  {
+    "pks_smiles": "CC(=O)C(C(=O)C(C)C(=O)C(C)C=C(C(=O)O)C(C)C)C(C)C",
+    "reason": "no_stacked_products",
+    "core_heavy": 23
+  },
+  {
+    "pks_smiles": "CC(C)C(=CC1CCCC1C(=O)O)CC(CC(C(=O)C(C(=O)O)C(C)C)C(C)C)C(C)C",
+    "reason": "no_stacked_products",
+    "core_heavy": 32
+  },
+  {
+    "pks_smiles": "CC(C)CC(=O)C(CC(CC(C=C(C(=O)O)C(C)C)C(C)C)C(C)C)C(C)C",
+    "reason": "no_stacked_products",
+    "core_heavy": 28
+  },
+  {
+    "pks_smiles": "CC(CC(C(=O)O)C(C)C)C(=O)C(C)C(=O)C(C(=O)C1CCCCC1)C(C)C",
+    "reason": "no_stacked_products",
+    "core_heavy": 28
+  },
+  {
+    "pks_smiles": "CCC(=CC(=CC(C)C)OC)CC(C)C(=O)C(C(=O)O)C(C)C",
+    "reason": "no_stacked_products",
+    "core_heavy": 23
+  },
+  {
+    "pks_smiles": "CCC(=CC(C)=CC(C)CC(C)CC(C)C)C(=O)O",
+    "reason": "no_stacked_products",
+    "core_heavy": 19
+  },
+  {
+    "pks_smiles": "CCC(=CC=CC(C)CC(C)CNC(=O)C(C)N)C(=O)C(C(=O)C(OC)C(=O)O)C(C)C",
+    "reason": "no_stacked_products",
+    "core_heavy": 32
+  },
+  {
+    "pks_smiles": "CCC(=CC(C(=O)C1CCCC1C(=O)O)C(C)C)CCC=C(OC)C(=O)O",
+    "reason": "no_stacked_products",
+    "core_heavy": 27
+  },
+  {
+    "pks_smiles": "CCC(=CC(C)C(=O)C(CC1CCCC1C(=O)O)C(C)C)C(=O)C(C)C(=O)O",
+    "reason": "no_stacked_products",
+    "core_heavy": 28
+  },
+  {
+    "pks_smiles": "CCC(=CC(CC)C(=O)CCC(CC)CC(C)C)C(=O)O",
+    "reason": "no_stacked_products",
+    "core_heavy": 21
+  },
+  {
+    "pks_smiles": "CCC(=CC(C)C(=O)C(C)C)C(=O)C(C)CC(C(=O)O)C(C)C",
+    "reason": "no_stacked_products",
+    "core_heavy": 23
+  },
+  {
+    "pks_smiles": "CCC=C(C=C(C=C(C=C(C=CC(=O)O)CC)CC)C(C)C)C(C)C",
+    "reason": "no_stacked_products",
+    "core_heavy": 25
+  },
+  {
+    "pks_smiles": "CCC=CC(=O)C(C(=O)C(C(=O)C(C(=O)O)C(C)C)C(C)C)C(C)C",
+    "reason": "no_stacked_products",
+    "core_heavy": 25
+  },
+  {
+    "pks_smiles": "CCC=CCC(C=CCC(CCCCCC)C(=O)O)C(C)C",
+    "reason": "no_stacked_products",
+    "core_heavy": 22
+  },
+  {
+    "pks_smiles": "CCC(=O)C(C=CC(=O)C(CC)CCC(=O)C(C)C=CC(=O)C(OC)C(=O)O)C(C)C",
+    "reason": "no_stacked_products",
+    "core_heavy": 31
+  },
+  {
+    "pks_smiles": "CCC(=O)C(C(=O)C(C(=O)C(C=CC(=O)O)C(C)C)C(C)C)C(C)C",
+    "reason": "no_stacked_products",
+    "core_heavy": 25
+  },
+  {
+    "pks_smiles": "CCC(=O)C(CCC(=O)C(CC)C(=O)C(OC)C(=O)O)C(C)C",
+    "reason": "no_stacked_products",
+    "core_heavy": 23
+  },
+  {
+    "pks_smiles": "CCC(=O)C(CC(C=C(C=C(C)CC(C)C(=O)O)CC)C(C)C)C(C)C",
+    "reason": "no_stacked_products",
+    "core_heavy": 26
+  },
+  {
+    "pks_smiles": "CCC(C)C(=O)C(CC(C)C(=O)C(C)C=C(C)C(=O)C(OC)C(=O)O)OC",
+    "reason": "no_stacked_products",
+    "core_heavy": 27
+  },
+  {
+    "pks_smiles": "CCCC=C(CC)C(=O)C(CCCC)C(=O)C(C(=O)C(CC(CC)C(=O)C(CC)C(=O)O)OC)C(C)C",
+    "reason": "no_stacked_products",
+    "core_heavy": 37
+  },
+  {
+    "pks_smiles": "CCCC=C(CCCC)CC(C=C(CCCCCC)C(=O)C(C(=O)O)C(C)C)CC",
+    "reason": "no_stacked_products",
+    "core_heavy": 30
+  },
+  {
+    "pks_smiles": "CCCC(=O)C(C(=O)C(C)CCCC(C=CC(=O)O)C(C)C)C(C)C",
+    "reason": "no_stacked_products",
+    "core_heavy": 25
+  },
+  {
+    "pks_smiles": "CCCC(=O)C(CC(C)C=C(C(=O)C(CC)C(=O)C(C)CC(OC)C(=O)O)C(C)C)C(C)C",
+    "reason": "no_stacked_products",
+    "core_heavy": 33
+  },
+  {
+    "pks_smiles": "CCCC(=O)C(CC(OC)C(=O)C(C(=O)C(C(=O)O)C(C)C)C(C)C)C(C)C",
+    "reason": "no_stacked_products",
+    "core_heavy": 28
+  },
+  {
+    "pks_smiles": "CCCCC(=CC=CC(C)CC)CC(OC)C(=O)O",
+    "reason": "no_stacked_products",
+    "core_heavy": 19
+  },
+  {
+    "pks_smiles": "CCCCC(=CCC(C)C)C(=O)C(C)CCC(=O)C(C(=O)C(OC)C(=O)C(C)CC(C(=O)O)C(C)C)C(C)C",
+    "reason": "no_stacked_products",
+    "core_heavy": 39
+  },
+  {
+    "pks_smiles": "CCCCC(=CCOC)C(=O)C(CC(C=C(CC)C(=O)O)C(C)C)C(C)C",
+    "reason": "no_stacked_products",
+    "core_heavy": 27
+  },
+  {
+    "pks_smiles": "CCCCC(=CC(C)C(=O)C(OC)C(=O)C(C(=O)CC)C(C)C)C(=O)O",
+    "reason": "no_stacked_products",
+    "core_heavy": 26
+  },
+  {
+    "pks_smiles": "CCCCC(=CC(CC(CCCC)C(=O)C(OC)C(=O)C(C(=O)C(OC)C(=O)C1CCCCC1)C(C)C)OC)CC(CCCC)C(=O)O",
+    "reason": "no_stacked_products",
+    "core_heavy": 48
+  },
+  {
+    "pks_smiles": "CCCCC(=CC(CC(CCCC)C(=O)C(C)C(=O)C1CCCCC1)C(C)C)CC(CCCC)C(=O)O",
+    "reason": "no_stacked_products",
+    "core_heavy": 37
+  },
+  {
+    "pks_smiles": "CCCCC(=CC(C(=O)C(=CC(CC)C(=O)C1CCCCC1)CCCC)C(C)C)CC(C(=O)O)C(C)C",
+    "reason": "no_stacked_products",
+    "core_heavy": 37
+  },
+  {
+    "pks_smiles": "CCCCC(=CC(CC(CC)C(=O)C(OC)C(=O)C(CC)C(=O)C(CCCC)CC(=CC1CCCC1C(=O)O)C(C)C)OC)C(=O)O",
+    "reason": "no_stacked_products",
+    "core_heavy": 47
+  },
+  {
+    "pks_smiles": "CCCCC(C=CC(=O)O)=CC(C)C(=O)C(C(=O)C(C)C(=O)C(C)C)C(C)C",
+    "reason": "no_stacked_products",
+    "core_heavy": 28
+  },
+  {
+    "pks_smiles": "CCCCC(C=CC(=O)O)=CC(=CC(CCCC)CC(CCCC)C(C)=O)CC",
+    "reason": "no_stacked_products",
+    "core_heavy": 29
+  },
+  {
+    "pks_smiles": "CCCCC(=CC(C)CC(C(=O)C(C)CNC(=O)C(C)N)C(C)C)C=C(CCCC)C(=O)O",
+    "reason": "no_stacked_products",
+    "core_heavy": 33
+  },
+  {
+    "pks_smiles": "CCCCCCC(=CCC(C)C)CC(OC)C(=O)C(CC)C(=O)C(C(=O)O)C(C)C",
+    "reason": "no_stacked_products",
+    "core_heavy": 30
+  },
+  {
+    "pks_smiles": "CCCCCCC(=CC(C)C(=O)C(=CC(OC)C(=O)C(=CC(CCCCCC)CCNC(N)=[NH2+])C(C)C)CCCCCC)C(=O)O",
+    "reason": "no_stacked_products",
+    "core_heavy": 46
+  },
+  {
+    "pks_smiles": "CCCCCCC(=CC(C)C(=O)CC)CC(C=C(CC)CC(C=C(CCCCCC)C(=O)O)CC)CCCC",
+    "reason": "no_stacked_products",
+    "core_heavy": 39
+  },
+  {
+    "pks_smiles": "CCCCCCC(=CC(C)CNC(=O)C(C)N)C(=O)C(OC)C(=O)C(CC)CC(C(=O)O)C(C)C",
+    "reason": "no_stacked_products",
+    "core_heavy": 35
+  },
+  {
+    "pks_smiles": "CCCCCCC(=CC(CC)C(C)C)C(=O)C(C)C=CC(=O)O",
+    "reason": "no_stacked_products",
+    "core_heavy": 23
+  },
+  {
+    "pks_smiles": "CCCCCCC(=CC(CCCC)CC(C(=O)C(CCC)C(C)C)C(C)C)C(=O)O",
+    "reason": "no_stacked_products",
+    "core_heavy": 30
+  },
+  {
+    "pks_smiles": "CCCCCCC(=CC(OC)C(=O)C(CCCCCC)CC(CC)CC(CC)CCC)CC(OC)C(=O)O",
+    "reason": "no_stacked_products",
+    "core_heavy": 38
+  },
+  {
+    "pks_smiles": "CCCCCCC(=CC(C(=O)CC(C)C)C(C)C)CCC(=O)C(OC)C(=O)C(C=C(CCCC)C(=O)C(C(=O)O)C(C)C)CCCCCC",
+    "reason": "no_stacked_products",
+    "core_heavy": 49
+  },
+  {
+    "pks_smiles": "CCCCCCC(=CC(C(=O)C(CC)CCCCCC)C(C)C)CC(OC)C(=O)O",
+    "reason": "no_stacked_products",
+    "core_heavy": 30
+  },
+  {
+    "pks_smiles": "CCCCCCC(=CC(C)C(=O)CNC(N)=[NH2+])CC(C(=O)C(C)C(=O)O)C(C)C",
+    "reason": "no_stacked_products",
+    "core_heavy": 29
+  },
+  {
+    "pks_smiles": "CCCCCCC(=CC(CCCCCC)CCNC(N)=[NH2+])CC(CC(CC)C(=O)O)C(C)C",
+    "reason": "no_stacked_products",
+    "core_heavy": 33
+  },
+  {
+    "pks_smiles": "CCCCCCC(=CC(CCCCCC)CC(C(=O)C(CC1CCCC1C(=O)O)OC)C(C)C)C(=O)C(CC)C(=O)C(CCCCCC)CC(CC)C(=O)O",
+    "reason": "no_stacked_products",
+    "core_heavy": 55
+  },
+  {
+    "pks_smiles": "CCCCCCC(=CC(CC(CC)CC1CCCCC1)C(C)C)C(=O)C(CCCCCC)CC(C)C=CCC(C(=O)O)C(C)C",
+    "reason": "no_stacked_products",
+    "core_heavy": 45
+  },
+  {
+    "pks_smiles": "CCCCCCC(C=CC1OC(=O)C1C(C)C)=CC(CC1CCCC1C(=O)O)C(C)C",
+    "reason": "no_stacked_products",
+    "core_heavy": 31
+  },
+  {
+    "pks_smiles": "CCCCCCC(=CC(CCCCCC)CC(C(=O)CCC)C(C)C)C=C(CCCC)C(=O)CCC(CCCC)C(=O)C(CCCCCC)C(=O)O",
+    "reason": "no_stacked_products",
+    "core_heavy": 52
+  },
+  {
+    "pks_smiles": "CCCCCCC(C=C(C)C(=O)C(CCCCCC)C(=O)C(CCCCCC)C(=O)O)CC",
+    "reason": "no_stacked_products",
+    "core_heavy": 33
+  },
+  {
+    "pks_smiles": "CCCCCCC(C=C(CC)CC(CC)C(=O)O)C(=O)C(CCCC)OC",
+    "reason": "no_stacked_products",
+    "core_heavy": 27
+  },
+  {
+    "pks_smiles": "CCCCCCC(C=C(CCCC)C(=O)C(OC)C(=O)C(CCCC)C(=O)C(CC)C(=O)O)C(=O)CNC(N)=[NH2+]",
+    "reason": "no_stacked_products",
+    "core_heavy": 40
+  },
+  {
+    "pks_smiles": "CCCCCCC(C=C(OC)C(=O)C(C(=O)C(C)C=CC=CC(=O)O)C(C)C)C(=O)CCC",
+    "reason": "no_stacked_products",
+    "core_heavy": 33
+  },
+  {
+    "pks_smiles": "CCCCCCC(C=CCC(CCCCCC)CC(CC)C(=O)C(CC(CC)C(=O)O)C(C)C)CC(CCC)C(C)C",
+    "reason": "no_stacked_products",
+    "core_heavy": 42
+  },
+  {
+    "pks_smiles": "CCCCCCC(C(=O)COC)C(=O)C(CC(CC(OC)C(=O)O)C(C)C)C(C)C",
+    "reason": "no_stacked_products",
+    "core_heavy": 30
+  },
+  {
+    "pks_smiles": "CCCCCCC(C(=O)O)C(=O)C(C(=O)CCC(C(=O)C(C)C)C(C)C)C(C)C",
+    "reason": "no_stacked_products",
+    "core_heavy": 29
+  },
+  {
+    "pks_smiles": "CCCCCCC(C(=O)O)C(=O)C(OC)C(=O)C(CC(CCC)CCCC)OC",
+    "reason": "no_stacked_products",
+    "core_heavy": 29
+  },
+  {
+    "pks_smiles": "CCCCCCC(C(=O)C(CCCC)C(=O)CCC)C(=O)C(OC)C(=O)C(C(=O)O)C(C)C",
+    "reason": "no_stacked_products",
+    "core_heavy": 33
+  },
+  {
+    "pks_smiles": "CCCCCCC(C(=O)C(CCCC)C(=O)C(CC(CC)C(=O)O)C(C)C)C(=O)C(C(C)=O)C(C)C",
+    "reason": "no_stacked_products",
+    "core_heavy": 36
+  },
+  {
+    "pks_smiles": "CCCCCCC(C(C)=O)C(=O)C(C)C(=O)C(C)C(=O)C(C(=O)C(C)C(=O)O)C(C)C",
+    "reason": "no_stacked_products",
+    "core_heavy": 31
+  },
+  {
+    "pks_smiles": "CCCCCCC(CC(=CCOC)C(C)C)CC(OC)C(=O)C(C)C(=O)O",
+    "reason": "no_stacked_products",
+    "core_heavy": 27
+  },
+  {
+    "pks_smiles": "CCCCCCC(C=C(CC(C=CCC(CCCCCC)C(=O)C(CC)C(=O)O)OC)C(C)C)C(=O)C(CCCCCC)C(=O)COC",
+    "reason": "no_stacked_products",
+    "core_heavy": 48
+  },
+  {
+    "pks_smiles": "CCCCCCC(CC(CC)CC)CC(CCCC)C(=O)C(C=C(CC(C(=O)O)C(C)C)OC)CCCC",
+    "reason": "no_stacked_products",
+    "core_heavy": 38
+  },
+  {
+    "pks_smiles": "CCCCCCC(CC)CC(C=C(C)C(=O)C(C(=O)O)C(C)C)OC",
+    "reason": "no_stacked_products",
+    "core_heavy": 25
+  },
+  {
+    "pks_smiles": "CCCCCCC(CCCC(CC(C)C(=O)C(=CCOC)CC)C(C)C)C(=O)C(OC)C(=O)O",
+    "reason": "no_stacked_products",
+    "core_heavy": 34
+  },
+  {
+    "pks_smiles": "CCCCCCC(CC(C=C(OC)C(=O)O)C(C)C)C(=O)C(CC(CC(C)CC)C(C)C)OC",
+    "reason": "no_stacked_products",
+    "core_heavy": 34
+  },
+  {
+    "pks_smiles": "CCCCCCC(CC(C(=O)C(CCCC)C(=O)C(CC)C(=O)CCC(C(=O)O)C(C)C)C(C)C)C(=O)C(C)C(C)=O",
+    "reason": "no_stacked_products",
+    "core_heavy": 42
+  },
+  {
+    "pks_smiles": "CCCCCCC(CC(C)CC(=CC(C)C)C(C)C)C(=O)C(C(=O)O)C(C)C",
+    "reason": "no_stacked_products",
+    "core_heavy": 28
+  },
+  {
+    "pks_smiles": "CCCCCCC(CC(C)CNC(=O)C(C)N)CC(CC)C(=O)C(CCCCCC)CC(CC)C(=O)O",
+    "reason": "no_stacked_products",
+    "core_heavy": 37
+  },
+  {
+    "pks_smiles": "CCCCCCC(CC(CC)C(=O)C(CC)C(=O)CNC(N)=[NH2+])CC(OC)C(=O)O",
+    "reason": "no_stacked_products",
+    "core_heavy": 30
+  },
+  {
+    "pks_smiles": "CCCCCCC(CC(CCCC)C(=O)O)CC(C(=O)C(CC)C(=O)C(C(=O)COC)C(C)C)C(C)C",
+    "reason": "no_stacked_products",
+    "core_heavy": 37
+  },
+  {
+    "pks_smiles": "CCCCCCC(CC(CCCC)C(C)C)CC(C(=O)C(C=CC(=O)O)C(C)C)C(C)C",
+    "reason": "no_stacked_products",
+    "core_heavy": 32
+  },
+  {
+    "pks_smiles": "CCCCCCC(CC(CCCC)CC(C(=O)C(CCNC(N)=[NH2+])C(C)C)C(C)C)C(=O)O",
+    "reason": "no_stacked_products",
+    "core_heavy": 33
+  },
+  {
+    "pks_smiles": "CCCCCCC(CC1CCCC1C(=O)O)C(=O)C(CCCC)C(=O)C(CC(C(=O)C(CC)C(=O)O)C(C)C)OC",
+    "reason": "no_stacked_products",
+    "core_heavy": 41
+  },
+  {
+    "pks_smiles": "CCCCCCC(CC(C=C(C(=O)O)C(C)C)CC)C(=O)C(CC)CC(CC)C(N)=O",
+    "reason": "no_stacked_products",
+    "core_heavy": 31
+  },
+  {
+    "pks_smiles": "CCCCCCC(CC(C(=O)C(OC)C(=O)C(CC(C(=O)CCC1CCCCC1)C(C)C)C(C)C)C(C)C)C(=O)O",
+    "reason": "no_stacked_products",
+    "core_heavy": 41
+  },
+  {
+    "pks_smiles": "CCCCCCC(CC(CC(C)C)OC)C(=O)C(OC)C(=O)C(CCCC)C(=O)O",
+    "reason": "no_stacked_products",
+    "core_heavy": 30
+  },
+  {
+    "pks_smiles": "CCCCCCC(CC(CCCCCC)C(=O)O)CC(CC(CC(=CC(C(=O)C(CC)CC)C(C)C)CCCC)C(C)C)C(C)C",
+    "reason": "no_stacked_products",
+    "core_heavy": 46
+  },
+  {
+    "pks_smiles": "CCCCCCC(CC(CC(C(=O)O)C(C)C)OC)C(=O)CCC(C)CC",
+    "reason": "no_stacked_products",
+    "core_heavy": 27
+  },
+  {
+    "pks_smiles": "CCCCCCC(CC(OC)C(=O)C(C(=O)C(C)C(=O)O)C(C)C)C(=O)C(C)C",
+    "reason": "no_stacked_products",
+    "core_heavy": 29
+  },
+  {
+    "pks_smiles": "CCCCCCC(C=C(C(=O)O)C(C)C)C(=O)CCC(CCCC)C(=O)C(OC)C(=O)C(C(C)=O)C(C)C",
+    "reason": "no_stacked_products",
+    "core_heavy": 38
+  },
+  {
+    "pks_smiles": "CCCCCCC(C=C(C(=O)O)C(C)C)C(=O)C(CC)C(=O)C(CC(CC(C)CCC(C)C)C(C)C)OC",
+    "reason": "no_stacked_products",
+    "core_heavy": 38
+  },
+  {
+    "pks_smiles": "CCCCCCC(C=C(C(=O)C(CC)C(=O)O)C(C)C)C(=O)C(CCCC)C(=O)CCC",
+    "reason": "no_stacked_products",
+    "core_heavy": 32
+  },
+  {
+    "pks_smiles": "CCCCCCC(C=C(CC(OC)C(=O)C(C(=O)O)C(C)C)C(C)C)C(=O)C(CC)C(=O)C(C)CC",
+    "reason": "no_stacked_products",
+    "core_heavy": 36
+  },
+  {
+    "pks_smiles": "CCCCCCC(C=C(CC)C(=O)C(CCCCCC)CC(CCCCCC)C(=O)O)CC(C)CNC(=O)C(C)N",
+    "reason": "no_stacked_products",
+    "core_heavy": 41
+  },
+  {
+    "pks_smiles": "CCCCCCC(C=CC(=O)O)CC(CC(CCCC)CCOC)OC",
+    "reason": "no_stacked_products",
+    "core_heavy": 26
+  },
+  {
+    "pks_smiles": "CCCCCCC(C(=O)CC=C(OC)C(=O)C(CCCC)C(=O)O)C(=O)C(CCC)OC",
+    "reason": "no_stacked_products",
+    "core_heavy": 32
+  },
+  {
+    "pks_smiles": "CCCCCCC(C(=O)O)C(=O)C(=CC(C(=O)C(=CCOC)CCCC)C(C)C)C(C)C",
+    "reason": "no_stacked_products",
+    "core_heavy": 32
+  },
+  {
+    "pks_smiles": "CCCCCCC(C(=O)O)C(=O)C(C(=O)C(=CC(CC)C(=O)C(=CC1CCCCC1)C(C)C)C(C)C)C(C)C",
+    "reason": "no_stacked_products",
+    "core_heavy": 39
+  },
+  {
+    "pks_smiles": "CCCCCCC(C(=O)O)C(=O)C(C)C(=O)C(C(=O)C=CC(C)CC)C(C)C",
+    "reason": "no_stacked_products",
+    "core_heavy": 28
+  },
+  {
+    "pks_smiles": "CCCCCCC(C(=O)O)C(=O)C(C)CCCC(C)C(=O)CCCC",
+    "reason": "no_stacked_products",
+    "core_heavy": 25
+  },
+  {
+    "pks_smiles": "CCCCCCC(C(=O)O)C(=O)C(CC)C(=O)C(CCCC)C(=O)C(CC(OC)C(=O)CCCCC)C(C)C",
+    "reason": "no_stacked_products",
+    "core_heavy": 39
+  },
+  {
+    "pks_smiles": "CCCCCCC(C(=O)O)C(=O)C(CC)C(=O)C(CCCCCC)C(=O)C(OC)C(=O)CNC(N)=[NH2+]",
+    "reason": "no_stacked_products",
+    "core_heavy": 36
+  },
+  {
+    "pks_smiles": "CCCCCCC(C(=O)O)C(=O)C(CCCC)CC(CC(C(=O)COC)C(C)C)C(C)C",
+    "reason": "no_stacked_products",
+    "core_heavy": 32
+  },
+  {
+    "pks_smiles": "CCCCCCC(C(=O)O)C(=O)C(CCCC(C(=O)CC(C)C)C(C)C)C(C)C",
+    "reason": "no_stacked_products",
+    "core_heavy": 29
+  },
+  {
+    "pks_smiles": "CCCCCCC(C=C(CCCC)CC(C(=O)C(C)C(=O)C(CCCCCC)C(=O)O)C(C)C)C(=O)C(C(=O)C(C)CC)C(C)C",
+    "reason": "no_stacked_products",
+    "core_heavy": 46
+  },
+  {
+    "pks_smiles": "CCCCCCC(C(=O)O)C(=O)C(CCCC(C(C)=O)C(C)C)OC",
+    "reason": "no_stacked_products",
+    "core_heavy": 25
+  },
+  {
+    "pks_smiles": "CCCCCCC(C(=O)C(CC)CC(C)CC(CC)CCOC)C(=O)C(C)C(=O)O",
+    "reason": "no_stacked_products",
+    "core_heavy": 30
+  },
+  {
+    "pks_smiles": "CCCCCCC(C(=O)C(C=C(C(=O)O)C(C)C)CCCC)C(=O)C(CC(CCCC)C(=O)CC)C(C)C",
+    "reason": "no_stacked_products",
+    "core_heavy": 38
+  },
+  {
+    "pks_smiles": "CCCCCCC(C(=O)C(CCCC)C(=O)O)C(=O)C(C(=O)C(C(=O)C(C)CNC(=O)C(C)N)C(C)C)C(C)C",
+    "reason": "no_stacked_products",
+    "core_heavy": 40
+  },
+  {
+    "pks_smiles": "CCCCCCC(C(C)=O)C(=O)C(CC)C(=O)C(C)CC(OC)C(=O)O",
+    "reason": "no_stacked_products",
+    "core_heavy": 26
+  },
+  {
+    "pks_smiles": "CCCCCCC(CC(=CC(=CC(CC)CC(C)CNC(=O)C(C)N)C(C)C)OC)C(=O)O",
+    "reason": "no_stacked_products",
+    "core_heavy": 33
+  },
+  {
+    "pks_smiles": "CCCCCCC(CC(=CC(CC)CC(C)C(=O)CC)C(C)C)C(=O)C(CCCC)C(=O)C(CCCC)C(=O)O",
+    "reason": "no_stacked_products",
+    "core_heavy": 40
+  },
+  {
+    "pks_smiles": "CCCCCCC(CC(C)CC)C(=O)C(OC)C(=O)C(C=C(OC)C(=O)O)C(C)C",
+    "reason": "no_stacked_products",
+    "core_heavy": 30
+  },
+  {
+    "pks_smiles": "CCCCCCC(CCC(=O)C(CC(C(=O)C(CCC)OC)C(C)C)OC)C(=O)O",
+    "reason": "no_stacked_products",
+    "core_heavy": 30
+  },
+  {
+    "pks_smiles": "CCCCCCC(CCCC)C(=O)C(CC)CC(C(=O)C(C(=O)O)C(C)C)C(C)C",
+    "reason": "no_stacked_products",
+    "core_heavy": 30
+  },
+  {
+    "pks_smiles": "CCCCCCC(CC(C)C(=O)C(C)C)C(=O)C(CC(C(=O)O)C(C)C)C(C)C",
+    "reason": "no_stacked_products",
+    "core_heavy": 29
+  },
+  {
+    "pks_smiles": "CCCCCCC(CC(CC)C(N)=O)C(=O)C(OC)C(=O)C(CCCCCC)CC(C(=O)O)C(C)C",
+    "reason": "no_stacked_products",
+    "core_heavy": 36
+  },
+  {
+    "pks_smiles": "CCCCCCC(CC(CCCC)C(=O)O)CC(CC)C(=O)C(=CC(C(=O)C(CC)C(=O)C(CCOC)C(C)C)C(C)C)C(C)C",
+    "reason": "no_stacked_products",
+    "core_heavy": 46
+  },
+  {
+    "pks_smiles": "CCCCCCC(CC(CC(CC)C(=O)C(CCCC)C(=O)C(C)CC)C(C)C)C(=O)O",
+    "reason": "no_stacked_products",
+    "core_heavy": 32
+  },
+  {
+    "pks_smiles": "CCCCCCC(CC(C(=O)C(=CC(CC(CCCC)CCOC)C(C)C)CC)C(C)C)C(=O)O",
+    "reason": "no_stacked_products",
+    "core_heavy": 35
+  },
+  {
+    "pks_smiles": "CCCCCCC(CC(C(=O)C(CCCC)C(=O)C(C)CC)C(C)C)C(=O)O",
+    "reason": "no_stacked_products",
+    "core_heavy": 28
+  },
+  {
+    "pks_smiles": "CCCCCCC(CC(C)C(=O)C(CCCCCC)C(=O)O)C(=O)C(CCCC)C(=O)C(=CC(C)C)OC",
+    "reason": "no_stacked_products",
+    "core_heavy": 38
+  },
+  {
+    "pks_smiles": "CCCCCCC(CC(CC)C(=O)C(=CC(C)C)CCCC)C(=O)C(OC)C(=O)O",
+    "reason": "no_stacked_products",
+    "core_heavy": 30
+  },
+  {
+    "pks_smiles": "CCCCCCC(CC(CC)C(=O)O)C(=O)C(C)=CC(CC(C)CNC(=O)C(C)N)OC",
+    "reason": "no_stacked_products",
+    "core_heavy": 32
+  },
+  {
+    "pks_smiles": "CCCCCCC(CC(CC)CCCC(C(=O)C1CCCCC1)C(C)C)C(=O)O",
+    "reason": "no_stacked_products",
+    "core_heavy": 29
+  },
+  {
+    "pks_smiles": "CCCCCCC(CC(CCCC)C(=O)O)CC(CC(CC(C)C)C(C)C)C(C)C",
+    "reason": "no_stacked_products",
+    "core_heavy": 30
+  },
+  {
+    "pks_smiles": "CCCCC(C=C(C(=O)C(C=CC(=O)C(C)C(=O)O)C(C)C)C(C)C)CC",
+    "reason": "no_stacked_products",
+    "core_heavy": 27
+  },
+  {
+    "pks_smiles": "CCCCC(C=C(C(=O)C(OC)C(=O)O)C(C)C)CC(CCC)C(C)C",
+    "reason": "no_stacked_products",
+    "core_heavy": 26
+  },
+  {
+    "pks_smiles": "CCCCC(C=C(CC)CC(OC)C(=O)O)C(=O)C(CC)CC",
+    "reason": "no_stacked_products",
+    "core_heavy": 23
+  },
+  {
+    "pks_smiles": "CCCCC(C(=O)C(=CCC(C)C)C(C)C)C(=O)C(C(=O)C(C)C(=O)O)C(C)C",
+    "reason": "no_stacked_products",
+    "core_heavy": 29
+  },
+  {
+    "pks_smiles": "CCCCC(C(=O)C(OC)C(=O)C(C)CC(C(=O)O)C(C)C)C(=O)C(C(=O)C(=CC(C)CC)CC)C(C)C",
+    "reason": "no_stacked_products",
+    "core_heavy": 38
+  },
+  {
+    "pks_smiles": "CCCCC(C(C)=O)C(=O)C(CC)CC(C)CC(OC)C(=O)O",
+    "reason": "no_stacked_products",
+    "core_heavy": 23
+  },
+  {
+    "pks_smiles": "CCCCC(CC(=CC(CC(C(=O)C(OC)C(=O)CC)C(C)C)C(C)C)OC)C(=O)O",
+    "reason": "no_stacked_products",
+    "core_heavy": 31
+  },
+  {
+    "pks_smiles": "CCCCC(CC(C)C)CC(C)C(=O)C(C)C(=O)C(CC)C(=O)C(CC)C(=O)O",
+    "reason": "no_stacked_products",
+    "core_heavy": 29
+  },
+  {
+    "pks_smiles": "CCCCC(CCC=C(OC)C(=O)C(C)C(=O)O)OC",
+    "reason": "no_stacked_products",
+    "core_heavy": 20
+  },
+  {
+    "pks_smiles": "CCCCC(CCC(C)C)CC(C(=O)C(CC)C(=O)C(C(=O)C(C)C(=O)C(C)C(=O)O)C(C)C)C(C)C",
+    "reason": "no_stacked_products",
+    "core_heavy": 37
+  },
+  {
+    "pks_smiles": "CCCCC(CC(C(=O)C(C(=O)C(CCCC)CC(C)C)C(C)C)C(C)C)C(=O)O",
+    "reason": "no_stacked_products",
+    "core_heavy": 30
+  },
+  {
+    "pks_smiles": "CCCCC(CC(C)CC(CC(C)CC)C(C)C)CC(OC)C(=O)C(OC)C(=O)O",
+    "reason": "no_stacked_products",
+    "core_heavy": 30
+  },
+  {
+    "pks_smiles": "CCCCC(CC(CC)C(=O)O)C(=O)C(C(=O)C(CC)C(=O)COC)C(C)C",
+    "reason": "no_stacked_products",
+    "core_heavy": 28
+  },
+  {
+    "pks_smiles": "CCCCC(CC(CCCC)C(=O)O)CC(C(=O)C(C(=O)C(C)CC)C(C)C)C(C)C",
+    "reason": "no_stacked_products",
+    "core_heavy": 31
+  },
+  {
+    "pks_smiles": "CCCCC(C=C(CC)C(=O)C(C(=O)O)C(C)C)C(=O)CCC(CCOC)C(C)C",
+    "reason": "no_stacked_products",
+    "core_heavy": 30
+  },
+  {
+    "pks_smiles": "CCCCC(C=C(CC)CC(C(=O)O)C(C)C)C(=O)C(C(=O)CC(C)C)C(C)C",
+    "reason": "no_stacked_products",
+    "core_heavy": 29
+  },
+  {
+    "pks_smiles": "CCCCC(C(=O)O)C(=O)C(C)=CC(CC(CC)CC)C(C)C",
+    "reason": "no_stacked_products",
+    "core_heavy": 23
+  },
+  {
+    "pks_smiles": "CCCCC(C(=O)O)C(=O)C(C)C(=O)C(CC(CC)CC(C)CC)C(C)C",
+    "reason": "no_stacked_products",
+    "core_heavy": 27
+  },
+  {
+    "pks_smiles": "CCCCC(C(=O)O)C(=O)C(C(=O)C(C)CC(C(=O)C(OC)C(=O)C(C)CC)C(C)C)C(C)C",
+    "reason": "no_stacked_products",
+    "core_heavy": 34
+  },
+  {
+    "pks_smiles": "CCCCC(C(=O)C(C)CC(CC)C(=O)CCC1CCCCC1)C(=O)C(C(=O)O)C(C)C",
+    "reason": "no_stacked_products",
+    "core_heavy": 32
+  },
+  {
+    "pks_smiles": "CCCCC(C(=O)C(C)C(=O)C(CCCC)C(=O)C(OC)C(=O)O)C(=O)C(CC)C(N)=O",
+    "reason": "no_stacked_products",
+    "core_heavy": 32
+  },
+  {
+    "pks_smiles": "CCCCC(C(=O)C(CCC(=O)C(C)CNC(=O)C(C)N)C(C)C)C(=O)C(C(=O)O)C(C)C",
+    "reason": "no_stacked_products",
+    "core_heavy": 33
+  },
+  {
+    "pks_smiles": "CCCCC(C(=O)C(C(=O)C(C(=O)C(OC)C(=O)C(CC)C(=O)O)C(C)C)C(C)C)C(C)C",
+    "reason": "no_stacked_products",
+    "core_heavy": 33
+  },
+  {
+    "pks_smiles": "CCCCC(C(=O)C(C)C=CCCC=C(C(=O)O)C(C)C)C(C)C",
+    "reason": "no_stacked_products",
+    "core_heavy": 24
+  },
+  {
+    "pks_smiles": "CCCCC(C(=O)C(CC)CC(CC)C(=O)COC)C(=O)C(C)C(=O)O",
+    "reason": "no_stacked_products",
+    "core_heavy": 26
+  },
+  {
+    "pks_smiles": "CCCCC(CCC(=O)C(OC)C(=O)C(C)C(=O)C(CC)C(N)=O)C(=O)C(CCCC)C(=O)O",
+    "reason": "no_stacked_products",
+    "core_heavy": 34
+  },
+  {
+    "pks_smiles": "CCCCC(CC(C(=O)C(CCCC)C(=O)O)C(C)C)C(=O)C(CC)C(C)=O",
+    "reason": "no_stacked_products",
+    "core_heavy": 28
+  },
+  {
+    "pks_smiles": "CCCCC(CC(C)C(=O)C(C(=O)C1CCCCC1)C(C)C)C(=O)C(C(=O)O)C(C)C",
+    "reason": "no_stacked_products",
+    "core_heavy": 31
+  },
+  {
+    "pks_smiles": "CCCCC(CC(OC)C(=O)CC(=O)C(OC)C(=O)CCC)C(=O)O",
+    "reason": "no_stacked_products",
+    "core_heavy": 25
+  },
+  {
+    "pks_smiles": "CCCCC(CC(OC)C(=O)C(C)C(=O)C(C(=O)C(OC)C(=O)O)C(C)C)C(=O)COC",
+    "reason": "no_stacked_products",
+    "core_heavy": 32
+  },
+  {
+    "pks_smiles": "CCCCC(CC(CC(C(=O)C(OC)C(=O)O)C(C)C)C(C)C)C(=O)C(C)C",
+    "reason": "no_stacked_products",
+    "core_heavy": 28
+  },
+  {
+    "pks_smiles": "CCCC(C)C(=O)C(C(=O)C(CC)CC(C(=O)O)C(C)C)C(C)C",
+    "reason": "no_stacked_products",
+    "core_heavy": 24
+  },
+  {
+    "pks_smiles": "CCCC(CCC(=O)C(C=C(C(=O)O)C(C)C)CC)C(C)C",
+    "reason": "no_stacked_products",
+    "core_heavy": 22
+  },
+  {
+    "pks_smiles": "CCCC(C)C(=O)C(CC)C(=O)C(C)C(=O)C(CC)C(=O)O",
+    "reason": "no_stacked_products",
+    "core_heavy": 22
+  },
+  {
+    "pks_smiles": "CCCC(CC)CC(C(=O)C(C=CC(=O)O)C(C)C)C(C)C",
+    "reason": "no_stacked_products",
+    "core_heavy": 22
+  },
+  {
+    "pks_smiles": "CCCC(OC)C(=O)C(CC)C(=O)C(OC)C(=O)C(C(=O)O)C(C)C",
+    "reason": "no_stacked_products",
+    "core_heavy": 25
+  },
+  {
+    "pks_smiles": "CCC(C=CC(=O)O)CCC(=O)C(OC)C(=O)C(C)C",
+    "reason": "no_stacked_products",
+    "core_heavy": 20
+  },
+  {
+    "pks_smiles": "CCC(C(=O)C(=CC=CC(C(=O)C(C(=O)C(C)C)C(C)C)C(C)C)C(C)C)C(=O)C(OC)C(=O)O",
+    "reason": "no_stacked_products",
+    "core_heavy": 35
+  },
+  {
+    "pks_smiles": "CCC(C(=O)O)C(=O)C(C)CC(C(=O)C(=CCOC)OC)C(C)C",
+    "reason": "no_stacked_products",
+    "core_heavy": 24
+  },
+  {
+    "pks_smiles": "CCC(C(N)=O)C(=O)C(CC(C)CC(C(=O)C(OC)C(=O)O)C(C)C)OC",
+    "reason": "no_stacked_products",
+    "core_heavy": 27
+  },
+  {
+    "pks_smiles": "CCC(C(N)=O)C(=O)C(C)CCC=C(C(=O)C(C)C(=O)O)C(C)C",
+    "reason": "no_stacked_products",
+    "core_heavy": 24
+  },
+  {
+    "pks_smiles": "CCC(CC(CCCC(OC)C(=O)O)C(C)C)C(C)=O",
+    "reason": "no_stacked_products",
+    "core_heavy": 20
+  },
+  {
+    "pks_smiles": "CCC(C=CC=C(OC)C(=O)O)CC=CC(C)C",
+    "reason": "no_stacked_products",
+    "core_heavy": 18
+  },
+  {
+    "pks_smiles": "CCC(C(=O)C(C)CC=CC(C(=O)COC)C(C)C)C(=O)C(OC)C(=O)O",
+    "reason": "no_stacked_products",
+    "core_heavy": 27
+  },
+  {
+    "pks_smiles": "CCC(C(=O)C(C(=O)C(C)CC(OC)C(=O)O)C(C)C)C(C)C",
+    "reason": "no_stacked_products",
+    "core_heavy": 23
+  },
+  {
+    "pks_smiles": "CCC(CC1CCCC1C(=O)O)C(=O)C(C)CC(C=C(OC)C(=O)O)C(C)C",
+    "reason": "no_stacked_products",
+    "core_heavy": 28
+  },
+  {
+    "pks_smiles": "CCC(CC(C(=O)C(OC)C(=O)O)C(C)C)C(=O)C(C)CC(C)CNC(=O)C(C)N",
+    "reason": "no_stacked_products",
+    "core_heavy": 30
+  },
+  {
+    "pks_smiles": "COC(=CC(C(=O)C(C)C(=O)C(C)C)C(C)C)CC(C=C(C(=O)O)C(C)C)OC",
+    "reason": "no_stacked_products",
+    "core_heavy": 29
+  },
+  {
+    "pks_smiles": "COC(CC(C)C(=O)CNC(N)=[NH2+])C(=O)C(C=C(C(=O)O)C(C)C)C(C)C",
+    "reason": "no_stacked_products",
+    "core_heavy": 27
+  },
+  {
+    "pks_smiles": "COC(C=C(C)C=C(CCC=CC(=O)O)C(C)C)C(=O)C1CCCC1C(=O)O",
+    "reason": "no_stacked_products",
+    "core_heavy": 28
+  },
+  {
+    "pks_smiles": "COC(C(=O)C(C(=O)C(C)C(=O)O)C(C)C)C(=O)C(C(=O)C(C)C(=O)C(=CCCCC(C)C)C(C)C)C(C)C",
+    "reason": "no_stacked_products",
+    "core_heavy": 39
+  },
+  {
+    "pks_smiles": "CC=C(C(=O)C(CC(CCCC)C(=O)C(CC)C(=O)O)C(C)C)C(C)C",
+    "reason": "no_stacked_products",
+    "core_heavy": 26
+  },
+  {
+    "pks_smiles": "CC=C(C(=O)C(C(=O)C(CC)CC(C(=O)O)C(C)C)C(C)C)C(C)C",
+    "reason": "no_stacked_products",
+    "core_heavy": 25
+  },
+  {
+    "pks_smiles": "CC=C(C=C(C)C(=O)C(CC(CCCC)CC(C)C(=O)O)C(C)C)OC",
+    "reason": "no_stacked_products",
+    "core_heavy": 26
+  },
+  {
+    "pks_smiles": "CC=C(C)CC(OC)C(=O)C(C(=O)C(C)C(=O)O)C(C)C",
+    "reason": "no_stacked_products",
+    "core_heavy": 21
+  },
+  {
+    "pks_smiles": "CC=C(CCCC)CC(CC)C(=O)C(C)C=CC(=O)O",
+    "reason": "no_stacked_products",
+    "core_heavy": 20
+  },
+  {
+    "pks_smiles": "CC=CC(=O)C(C)CC(C=C(C(=O)O)C(C)C)CCCCCC",
+    "reason": "no_stacked_products",
+    "core_heavy": 23
+  },
+  {
+    "pks_smiles": "CC(C)CC(=O)C(CC(C)C(=O)C(C)C(=O)C(C(=O)O)C(C)C)C(C)C",
+    "reason": "no_stacked_products",
+    "core_heavy": 26
+  },
+  {
+    "pks_smiles": "CC(C=CC(=O)C(CC(C(=O)O)C(C)C)C(C)C)C(=O)C1CCCC1C(=O)O",
+    "reason": "no_stacked_products",
+    "core_heavy": 28
+  },
+  {
+    "pks_smiles": "CCC(=CC(C(=O)C1CCCCC1)C(C)C)C(=O)C(CC)CC(C)CC(OC)C(=O)O",
+    "reason": "no_stacked_products",
+    "core_heavy": 31
+  },
+  {
+    "pks_smiles": "CCC(=CC(C(=O)C(CC)C(=O)C(CC)CC(C)C)C(C)C)C(=O)C(CC)C(=O)C(C(=O)O)C(C)C",
+    "reason": "no_stacked_products",
+    "core_heavy": 36
+  },
+  {
+    "pks_smiles": "CCC(=CC(C(C)=O)C(C)C)CCCC(C)C(=O)O",
+    "reason": "no_stacked_products",
+    "core_heavy": 19
+  },
+  {
+    "pks_smiles": "CCC=C(C=CC(=O)C(OC)C(=O)C(CCCCCC)C(=O)C(CCCC)C(=O)O)OC",
+    "reason": "no_stacked_products",
+    "core_heavy": 32
+  },
+  {
+    "pks_smiles": "CCC=C(C=CCCC(=O)C(C=C(C(=O)C(C(=O)O)C(C)C)C(C)C)C(C)C)OC",
+    "reason": "no_stacked_products",
+    "core_heavy": 30
+  },
+  {
+    "pks_smiles": "CCC=C(C)C(=O)C(OC)C(=O)C(CC)CCC=C(C)C(=O)O",
+    "reason": "no_stacked_products",
+    "core_heavy": 23
+  },
+  {
+    "pks_smiles": "CCC=C(CC)C(=O)C(C=C(CC)CC(CC(OC)C(=O)O)C(C)C)C(C)C",
+    "reason": "no_stacked_products",
+    "core_heavy": 28
+  },
+  {
+    "pks_smiles": "CCC=C(CC)C(=O)C(C(=O)C(C)C(=O)C(CC(C=C(CC)C(=O)C(C(=O)O)C(C)C)OC)C(C)C)C(C)C",
+    "reason": "no_stacked_products",
+    "core_heavy": 39
+  },
+  {
+    "pks_smiles": "CCC=C(OC)C(=O)C(C(=O)C(CC(CCCC)CC(C(=O)O)C(C)C)C(C)C)C(C)C",
+    "reason": "no_stacked_products",
+    "core_heavy": 32
+  },
+  {
+    "pks_smiles": "CCC=CC(=O)C(CC(C=C(C(=O)O)C(C)C)C(C)C)C(C)C",
+    "reason": "no_stacked_products",
+    "core_heavy": 23
+  },
+  {
+    "pks_smiles": "CCC=CC(=O)C(C=C(CC(CCCC)C(=O)O)C(C)C)CC",
+    "reason": "no_stacked_products",
+    "core_heavy": 23
+  },
+  {
+    "pks_smiles": "CCC=CC=C(C=C(C)CC(C)CC(C)C(=O)O)OC",
+    "reason": "no_stacked_products",
+    "core_heavy": 20
+  },
+  {
+    "pks_smiles": "CCC(C=C(C)C(=O)C(CC(OC)C(=O)O)OC)CC",
+    "reason": "no_stacked_products",
+    "core_heavy": 20
+  },
+  {
+    "pks_smiles": "CCC(=O)C(CC(C=C(C(=O)C(OC)C(=O)O)C(C)C)C(C)C)C(C)C",
+    "reason": "no_stacked_products",
+    "core_heavy": 26
+  },
+  {
+    "pks_smiles": "CCC(=O)C(CC)CC(C=C(CC(CC)C(=O)O)C(C)C)C(C)C",
+    "reason": "no_stacked_products",
+    "core_heavy": 24
+  },
+  {
+    "pks_smiles": "CCC(CC(CC(C)C(=O)C(C)CC)OC)CC(OC)C(=O)C(CC(CC)C(=O)O)C(C)C",
+    "reason": "no_stacked_products",
+    "core_heavy": 33
+  },
+  {
+    "pks_smiles": "CCCC=CC(=O)C(OC)C(=O)C(CC(C(=O)O)C(C)C)OC",
+    "reason": "no_stacked_products",
+    "core_heavy": 23
+  },
+  {
+    "pks_smiles": "CCCC(=O)C(C=C(CC(C(=O)C(CC)C(=O)O)C(C)C)OC)C(C)C",
+    "reason": "no_stacked_products",
+    "core_heavy": 26
+  },
+  {
+    "pks_smiles": "CCCC(=O)C(CC)C(=O)C(C(=O)C(C=C(CC)C(=O)O)CC)C(C)C",
+    "reason": "no_stacked_products",
+    "core_heavy": 26
+  },
+  {
+    "pks_smiles": "CCCC(=O)C(CC(C(=O)C(C)C(=O)C(CC)C(=O)O)C(C)C)C(C)C",
+    "reason": "no_stacked_products",
+    "core_heavy": 26
+  },
+  {
+    "pks_smiles": "CCCC(=O)C(OC)C(=O)C(OC)C(=O)C(C=C(OC)C(=O)O)CC",
+    "reason": "no_stacked_products",
+    "core_heavy": 25
+  },
+  {
+    "pks_smiles": "CCCCC(=CC=CC(CC)CC(CC)C(=O)COC)C(=O)O",
+    "reason": "no_stacked_products",
+    "core_heavy": 23
+  },
+  {
+    "pks_smiles": "CCCCC(=CCC(=O)C(C(=O)C(C)CC(C(=O)C1CCCC1C(=O)O)C(C)C)C(C)C)C(=O)O",
+    "reason": "no_stacked_products",
+    "core_heavy": 35
+  },
+  {
+    "pks_smiles": "CCCCC(=CCCC(C)CC(CC)C(=O)C(CCC(C)C)C(C)C)C(=O)O",
+    "reason": "no_stacked_products",
+    "core_heavy": 28
+  },
+  {
+    "pks_smiles": "CCCCC(=CC(OC)C(=O)C(C)C(=O)C(CC)CC(CC(C(=O)C(C(=O)C(CC)C(N)=O)C(C)C)C(C)C)C(C)C)C(=O)O",
+    "reason": "no_stacked_products",
+    "core_heavy": 45
+  },
+  {
+    "pks_smiles": "CCCCC(=CC(OC)C(=O)C(CC)C(N)=O)C(=O)C(C(=O)C(CCCC)C(=O)O)C(C)C",
+    "reason": "no_stacked_products",
+    "core_heavy": 33
+  },
+  {
+    "pks_smiles": "CCCCC(=CC(C)CC(CCCC)C(=O)C(C(=O)C(CC)CC(C)CC)C(C)C)C(=O)O",
+    "reason": "no_stacked_products",
+    "core_heavy": 33
+  },
+  {
+    "pks_smiles": "CCCCC(=CC(CC(CC)C(=O)CC)C(C)C)CC(CCCC)C(=O)O",
+    "reason": "no_stacked_products",
+    "core_heavy": 27
+  },
+  {
+    "pks_smiles": "CCCCC(=O)C(CC(C)C(=O)C(CC)C(=O)O)C(C)C",
+    "reason": "no_stacked_products",
+    "core_heavy": 21
+  },
+  {
+    "pks_smiles": "CCCCC(=O)C(C)C(=O)C(CC)CC(C)C(=O)O",
+    "reason": "no_stacked_products",
+    "core_heavy": 19
+  },
+  {
+    "pks_smiles": "CCCCC(CCCC)C(=O)C(C=C(C=CC(=O)C(C(=O)O)C(C)C)OC)C(C)C",
+    "reason": "no_stacked_products",
+    "core_heavy": 30
+  },
+  {
+    "pks_smiles": "CCCCCCC(=CC(C)CC)CC(CC)CC(CCCCCC)CC(C)C(=O)O",
+    "reason": "no_stacked_products",
+    "core_heavy": 30
+  },
+  {
+    "pks_smiles": "CCCCCCC(=CC=CC(CCCC)C(=O)CCCC)C(=O)O",
+    "reason": "no_stacked_products",
+    "core_heavy": 24
+  },
+  {
+    "pks_smiles": "CCCCCCC(=CCC(C)C)C(=O)C(CCCC)C(=O)C(CCCCCC)CC(C(=O)O)C(C)C",
+    "reason": "no_stacked_products",
+    "core_heavy": 36
+  },
+  {
+    "pks_smiles": "CCCCCCC(=CCCC(C)=CC=CC(CCC(C)C)OC)C(=O)O",
+    "reason": "no_stacked_products",
+    "core_heavy": 26
+  },
+  {
+    "pks_smiles": "CCCCCCC(=CCCCOC)C(=O)C(C(=O)C(CCCCCC)C(=O)O)C(C)C",
+    "reason": "no_stacked_products",
+    "core_heavy": 31
+  },
+  {
+    "pks_smiles": "CCCCCCC(=CC(C(=O)COC)C(C)C)C(=O)C(C(=O)C(CCCC)C(=O)O)C(C)C",
+    "reason": "no_stacked_products",
+    "core_heavy": 33
+  },
+  {
+    "pks_smiles": "CCCCCCC(=CC(C)C(=O)C(C(=O)CNC(N)=[NH2+])C(C)C)C(=O)C(C)C(=O)O",
+    "reason": "no_stacked_products",
+    "core_heavy": 30
+  },
+  {
+    "pks_smiles": "CCCCCCC(=CC(CC)C(=O)C(CC)CC(C)CC)CC(CC)C(=O)O",
+    "reason": "no_stacked_products",
+    "core_heavy": 28
+  },
+  {
+    "pks_smiles": "CCCCCCC(=CC(CCC(=O)C(CCCC)C(=O)C(CCCCCC)CC(CC(C)C)C(C)C)OC)C(=O)O",
+    "reason": "no_stacked_products",
+    "core_heavy": 41
+  },
+  {
+    "pks_smiles": "CCCCCCC(=CC(CCCCCC)C(=O)C(CCCCCC)CC(C)C)CC(CCCCCC)CC(C(=O)O)C(C)C",
+    "reason": "no_stacked_products",
+    "core_heavy": 44
+  },
+  {
+    "pks_smiles": "CCCCCCC(=CC(CC(CCCCCC)C(=O)CC(C)C)OC)CC(C)C=C(C)C(=O)C(C=C(CC)C(=O)O)CCCC",
+    "reason": "no_stacked_products",
+    "core_heavy": 45
+  },
+  {
+    "pks_smiles": "CCCCCCC(=CC(CC)CC(C)CCOC)CC(CCCCCC)C(=O)O",
+    "reason": "no_stacked_products",
+    "core_heavy": 29
+  },
+  {
+    "pks_smiles": "CCCCCCC(C=CCC(C(=O)O)C(C)C)=CC(C(C)=O)C(C)C",
+    "reason": "no_stacked_products",
+    "core_heavy": 25
+  },
+  {
+    "pks_smiles": "CCCCCCC(=CC(=CC(CCCC)C(=O)C(C)C(=O)C(C)CC)C(C)C)C=C(CCCC)C(=O)O",
+    "reason": "no_stacked_products",
+    "core_heavy": 37
+  },
+  {
+    "pks_smiles": "CCCCCCC(C=C(C(=O)O)C(C)C)CC(=CC(C)C(C)=O)C(C)C",
+    "reason": "no_stacked_products",
+    "core_heavy": 26
+  },
+  {
+    "pks_smiles": "CCCCCCC(C=C(C)C(=O)O)C(=O)C(CC(CC1CCCCC1)OC)C(C)C",
+    "reason": "no_stacked_products",
+    "core_heavy": 30
+  },
+  {
+    "pks_smiles": "CCCCCCC(C=C(CCCC)C(=O)C(CCCCCC)C(=O)O)CC(CC(CCCC)CC(C)C)C(C)C",
+    "reason": "no_stacked_products",
+    "core_heavy": 40
+  },
+  {
+    "pks_smiles": "CCCCCCC(C=C(OC)C(=O)C(CCCC)C(=O)O)CC(C(C)=O)C(C)C",
+    "reason": "no_stacked_products",
+    "core_heavy": 29
+  },
+  {
+    "pks_smiles": "CCCCCCC(C=CC(=O)C(C(=O)C(OC)C(=O)O)C(C)C)CC(C)C",
+    "reason": "no_stacked_products",
+    "core_heavy": 27
+  },
+  {
+    "pks_smiles": "CCCCCCC(C(=O)C(=CC(C)CC)C(C)C)C(=O)C(C)C(=O)C(OC)C(=O)C(C=CC(=O)O)C(C)C",
+    "reason": "no_stacked_products",
+    "core_heavy": 38
+  },
+  {
+    "pks_smiles": "CCCCCCC(C(=O)C(=CC(C)C(=O)C(C)C)CCCC)C(=O)C(C)C(=O)O",
+    "reason": "no_stacked_products",
+    "core_heavy": 29
+  },
+  {
+    "pks_smiles": "CCCCCCC(C(=O)C(=CC(C)CNC(=O)C(C)N)CCCC)C(=O)C(C(=O)C(CCCC)C(=O)O)C(C)C",
+    "reason": "no_stacked_products",
+    "core_heavy": 40
+  },
+  {
+    "pks_smiles": "CCCCCCC(C(=O)C=CC1CCCCC1)C(=O)C(C=CC(=O)O)C(C)C",
+    "reason": "no_stacked_products",
+    "core_heavy": 28
+  },
+  {
+    "pks_smiles": "CCCCCCC(C(=O)O)C(=O)C(CCCC(CC)CCNC(N)=[NH2+])C(C)C",
+    "reason": "no_stacked_products",
+    "core_heavy": 28
+  },
+  {
+    "pks_smiles": "CCCCCCC(C=CC(=O)C(C(=O)C(C(=O)O)C(C)C)C(C)C)C(=O)C(CCCCCC)C(=O)C(OC)C(=O)CC",
+    "reason": "no_stacked_products",
+    "core_heavy": 42
+  },
+  {
+    "pks_smiles": "CCCCCCC(C(=O)C(CC(C)C(=O)O)OC)C(=O)C(C)C(=O)C(CC)C(N)=O",
+    "reason": "no_stacked_products",
+    "core_heavy": 30
+  },
+  {
+    "pks_smiles": "CCCCCCC(C(=O)C(CC)CCCC)C(=O)C(C)C(=O)C(C(=O)O)C(C)C",
+    "reason": "no_stacked_products",
+    "core_heavy": 29
+  },
+  {
+    "pks_smiles": "CCCCCCC(C(=O)C(CC)CC(C)CNC(=O)C(C)N)C(=O)C(C(=O)C(CC)CC(C=CC(=O)O)C(C)C)C(C)C",
+    "reason": "no_stacked_products",
+    "core_heavy": 43
+  },
+  {
+    "pks_smiles": "CCCCCCC(C(=O)C(CCCC)C(=O)CCC)C(=O)C(CCCC)C(=O)C(C(=O)C(CCCC)C(=O)O)C(C)C",
+    "reason": "no_stacked_products",
+    "core_heavy": 42
+  },
+  {
+    "pks_smiles": "CCCCCCC(CC(=CC(CCCC)C(=O)C(CCCCCC)C(=O)C(CC)C(N)=O)C(C)C)C(=O)O",
+    "reason": "no_stacked_products",
+    "core_heavy": 38
+  },
+  {
+    "pks_smiles": "CCCCCCC(CC(=CC(CCCC)C(=O)C(C(=O)C(CCC)CCCCCC)C(C)C)C(C)C)CC(C(=O)O)C(C)C",
+    "reason": "no_stacked_products",
+    "core_heavy": 44
+  },
+  {
+    "pks_smiles": "CCCCCCC(CC(=CC(OC)C(=O)C(CCCC)C(=O)C(CCCC)CC(CC)CCCC)CCCC)C(=O)O",
+    "reason": "no_stacked_products",
+    "core_heavy": 42
+  },
+  {
+    "pks_smiles": "CCCCCCC(CC=CC(OC)C(=O)C(=CCNC(N)=[NH2+])CCCC)CC(CC)C(=O)O",
+    "reason": "no_stacked_products",
+    "core_heavy": 33
+  },
+  {
+    "pks_smiles": "CCCCCCC(CC)CC(C=CC(=O)C(C(=O)O)C(C)C)C(C)C",
+    "reason": "no_stacked_products",
+    "core_heavy": 25
+  },
+  {
+    "pks_smiles": "CCCCCCC(CCC)C(=O)C(CCCC)C(=O)C(CC)C(=O)C(CCCCCC)C(=O)O",
+    "reason": "no_stacked_products",
+    "core_heavy": 34
+  },
+  {
+    "pks_smiles": "CCCCCCC(CCC)C(=O)C(CCCC)CC(CCCCCC)C(=O)C(CC)C(=O)C(C(=O)O)C(C)C",
+    "reason": "no_stacked_products",
+    "core_heavy": 39
+  },
+  {
+    "pks_smiles": "CCCCCCC(CCCC(C(=O)C(CCCC)C(=O)CC(C)C)C(C)C)C(=O)O",
+    "reason": "no_stacked_products",
+    "core_heavy": 30
+  },
+  {
+    "pks_smiles": "CCCCCCC(CCCC(CCCC)CC(C(=O)C(CCCC)C(=O)C(CC(CC)C(N)=O)C(C)C)C(C)C)C(=O)C(CC)C(=O)O",
+    "reason": "no_stacked_products",
+    "core_heavy": 48
+  },
+  {
+    "pks_smiles": "CCCCCCC(CC(C(=O)C(CCCCCC)CC1CCCCC1)C(C)C)C(=O)C(CCCC)C(=O)O",
+    "reason": "no_stacked_products",
+    "core_heavy": 38
+  },
+  {
+    "pks_smiles": "CCCCCCC(CC(CCCCCC)C(=O)C(CCCCCC)C(=O)O)C(=O)C(C)C(=O)C(OC)C(=O)CNC(N)=[NH2+]",
+    "reason": "no_stacked_products",
+    "core_heavy": 43
+  },
+  {
+    "pks_smiles": "CCCCCCC(CC(CC(C)C(C)=O)C(C)C)C(=O)C(CCCC)C(=O)O",
+    "reason": "no_stacked_products",
+    "core_heavy": 28
+  },
+  {
+    "pks_smiles": "CCCCCCC(CC(OC)C1OC(=O)C1C)C(=O)C(CC1CCCC1C(=O)O)OC",
+    "reason": "no_stacked_products",
+    "core_heavy": 31
+  },
+  {
+    "pks_smiles": "CCCCCCC(CC(C)C(=O)CCC)C(=O)C(CC)C(=O)O",
+    "reason": "no_stacked_products",
+    "core_heavy": 23
+  },
+  {
+    "pks_smiles": "CCCCCCC(CC(C)CC(CC)C(=O)C(C(=O)O)C(C)C)CC(C(=O)COC)C(C)C",
+    "reason": "no_stacked_products",
+    "core_heavy": 33
+  },
+  {
+    "pks_smiles": "CCCCCCC(CC(CC(=CCC(C)C)CCCC)OC)C(=O)C(CC)C(=O)O",
+    "reason": "no_stacked_products",
+    "core_heavy": 30
+  },
+  {
+    "pks_smiles": "CCCCCCC(C=CC(=O)O)C(=O)C(CCCCCC)CC(CC1CCCCC1)C(C)C",
+    "reason": "no_stacked_products",
+    "core_heavy": 33
+  },
+  {
+    "pks_smiles": "CCCCCCC(CC(CCCC)C(=O)C(C)C(=O)C(CC)CC(C)C)C(=O)C(C(=O)O)C(C)C",
+    "reason": "no_stacked_products",
+    "core_heavy": 35
+  },
+  {
+    "pks_smiles": "CCCCCCC(CC(CCCCCC)C(C)=O)CC(C(=O)C(C)C(=O)O)C(C)C",
+    "reason": "no_stacked_products",
+    "core_heavy": 30
+  }
+]

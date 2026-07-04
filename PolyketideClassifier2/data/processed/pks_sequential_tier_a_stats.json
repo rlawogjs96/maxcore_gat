@@ -1,0 +1,44 @@
+{
+  "inputs": [
+    "../data/processed/pks_products_3_ext_no_stereo_mal_mmal_allylmal_hmal_emal_mxmal_SMILES.txt"
+  ],
+  "output": "../data/processed/pks_sequential_tier_a_augmentations.parquet",
+  "smiles_out": "../data/processed/pks_sequential_tier_a_candidates_SMILES.txt",
+  "min_steps": 1,
+  "max_steps": 4,
+  "max_walks_per_core": 3,
+  "edit_weights": {
+    "oxidation": 3,
+    "c_methylation": 2,
+    "o_methylation": 2,
+    "glycosylation": 4,
+    "halogenation": 1,
+    "acylation": 1
+  },
+  "seed": 0,
+  "triplet_id_start": 7000000,
+  "this_run": {
+    "cores_processed": 961986,
+    "cores_skipped": 4144,
+    "products_generated": 2860410,
+    "step_counts": {
+      "oxidation": 362839,
+      "glycosylation": 1509263,
+      "c_methylation": 2724625,
+      "acylation": 697641,
+      "o_methylation": 1284320,
+      "halogenation": 582277
+    },
+    "sequence_length_counts": {
+      "4": 716213,
+      "3": 719479,
+      "1": 711760,
+      "2": 712958
+    }
+  },
+  "cumulative_total_rows": 2860410,
+  "atoms_added": {
+    "mean": 7.598786187994029,
+    "median": 9.0
+  }
+}

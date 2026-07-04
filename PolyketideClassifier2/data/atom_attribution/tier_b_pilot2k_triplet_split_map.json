@@ -1,0 +1,15 @@
+{
+  "triplets_path": "../../code/pks_augmentation_pairs_tier_b_pilot2k.parquet",
+  "n_triplets": 2000,
+  "n_components": 2000,
+  "split_counts": {
+    "train": 1600,
+    "test": 200,
+    "val": 200
+  },
+  "ratios": [
+    0.8,
+    0.1,
+    0.1
+  ]
+}

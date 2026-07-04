@@ -1,0 +1,165 @@
+{
+  "name": "integrated_tailoring_train_v1",
+  "dataset_name": "integrated_tailoring_train_v1",
+  "goal": "Integrated MAXCore_GAT atom-label training corpus balancing large, small, and redox tailoring without treating any pilot as final biology distribution",
+  "purpose": "MAXCore_GAT integrated smoke/training corpus, not final model until class metrics pass",
+  "source": "Mixture of balanced_tailoring_v1, small_tailoring_enriched_balanced_v1, and redox_hydroxylation_enriched_v1_1 outputs",
+  "augmentation_type": "synthetic_JN_tailoring",
+  "is_experimental": false,
+  "rule_policy": "Training-balanced synthetic corpus with redox-aware selection; not a natural post-PKS tailoring distribution",
+  "uses_case_study": false,
+  "uses_permissive_bulk": false,
+  "audit_policy": "not_audited for bulk; class-level spot checks required before final model claim",
+  "target_train_pks_atom_fraction": [
+    0.45,
+    0.7
+  ],
+  "max_train_pks_atom_fraction_limit": 0.75,
+  "min_train_pks_atom_fraction_limit": 0.3,
+  "seed": 46,
+  "split_ratios": [
+    0.75,
+    0.15,
+    0.1
+  ],
+  "class_stratified_split": true,
+  "sources": [
+    {
+      "id": "balanced_base",
+      "parquet": "data/library_a/augmentations/jn/balanced_tailoring_v1/catalog.parquet",
+      "source_tag": "balanced_base",
+      "row_fraction": 1.0,
+      "filter_implausible": false,
+      "note": "Preflight-passing balanced base with large and multi-step tailoring"
+    },
+    {
+      "id": "small_hetero_methylation",
+      "parquet": "data/library_a/augmentations/jn/small_tailoring_enriched_balanced_v1/catalog.parquet",
+      "source_tag": "small_tailoring",
+      "row_fraction": 1.0,
+      "max_rows": 60,
+      "filter_implausible": false,
+      "require_nonempty_tailoring_atoms": true,
+      "keep_tailoring_classes": [
+        "hetero_methylation"
+      ],
+      "note": "Capped hetero methylation coverage"
+    },
+    {
+      "id": "small_c_methylation",
+      "parquet": "data/library_a/augmentations/jn/small_tailoring_enriched_balanced_v1/catalog.parquet",
+      "source_tag": "small_tailoring",
+      "row_fraction": 1.0,
+      "max_rows": 60,
+      "filter_implausible": false,
+      "require_nonempty_tailoring_atoms": true,
+      "keep_tailoring_classes": [
+        "c_methylation"
+      ],
+      "note": "Capped C-methylation coverage"
+    },
+    {
+      "id": "small_hydroxylation",
+      "parquet": "data/library_a/augmentations/jn/small_tailoring_enriched_balanced_v1/catalog.parquet",
+      "source_tag": "small_tailoring",
+      "row_fraction": 1.0,
+      "max_rows": 80,
+      "filter_implausible": false,
+      "require_nonempty_tailoring_atoms": true,
+      "keep_tailoring_classes": [
+        "hydroxylation_proxy"
+      ],
+      "note": "Capped hydroxylation proxy coverage"
+    },
+    {
+      "id": "redox_carbonyl_reduction",
+      "parquet": "data/library_a/augmentations/jn/redox_hydroxylation_enriched_v1_1/streams/jn_whitelist_redox_quota.parquet",
+      "source_tag": "redox_quota",
+      "row_fraction": 1.0,
+      "max_rows": 60,
+      "filter_implausible": false,
+      "require_nonempty_tailoring_atoms": true,
+      "keep_tailoring_classes": [
+        "carbonyl_reduction"
+      ],
+      "note": "Capped carbonyl reduction rows preserved by redox quota"
+    },
+    {
+      "id": "redox_alcohol_oxidation",
+      "parquet": "data/library_a/augmentations/jn/redox_hydroxylation_enriched_v1_1/streams/jn_whitelist_redox_quota.parquet",
+      "source_tag": "redox_quota",
+      "row_fraction": 1.0,
+      "max_rows": 60,
+      "filter_implausible": false,
+      "require_nonempty_tailoring_atoms": true,
+      "keep_tailoring_classes": [
+        "alcohol_oxidation"
+      ],
+      "note": "Capped alcohol oxidation rows preserved by redox quota"
+    },
+    {
+      "id": "glycosylation_standard",
+      "parquet": "data/library_a/augmentations/jn/balanced_tailoring_v1/streams/glycosylation.parquet",
+      "source_tag": "glycosylation",
+      "row_fraction": 1.0,
+      "max_rows": 80,
+      "filter_implausible": false,
+      "note": "Standard glycosylation coverage capped"
+    },
+    {
+      "id": "stacked_standard",
+      "parquet": "data/library_a/augmentations/jn/balanced_tailoring_v1/streams/stacked.parquet",
+      "source_tag": "stacked",
+      "row_fraction": 1.0,
+      "max_rows": 60,
+      "filter_implausible": false,
+      "note": "Stacked glycosylation/methylation coverage capped"
+    },
+    {
+      "id": "sequential_standard",
+      "parquet": "data/library_a/augmentations/jn/balanced_tailoring_v1/streams/sequential.parquet",
+      "source_tag": "sequential",
+      "row_fraction": 1.0,
+      "max_rows": 60,
+      "filter_implausible": false,
+      "note": "Sequential multi-step coverage capped"
+    }
+  ],
+  "exclude_paths": [
+    "data/previous_runs/",
+    "data/case_study/",
+    "data/processed/libraries/library_a/augmentations/jn/"
+  ],
+  "paths": {
+    "filtered_dir": "data/library_a/augmentations/jn/integrated_tailoring_train_v1/maxcore_filtered",
+    "catalog_parquet": "data/library_a/augmentations/jn/integrated_tailoring_train_v1/catalog.parquet",
+    "label_chunks_dir": "data/library_a/augmentations/jn/integrated_tailoring_train_v1/atom_label_chunks",
+    "label_monolith": "data/library_a/augmentations/jn/integrated_tailoring_train_v1/atom_labels.parquet",
+    "split_map": "data/library_a/augmentations/jn/integrated_tailoring_train_v1/split_map.parquet",
+    "out_dir": "data/library_a/augmentations/jn/integrated_tailoring_train_v1"
+  },
+  "train_args_maxcore": {
+    "profile": "maxcore",
+    "pos_weight": 0.2,
+    "early_stop_metric": "val_loss",
+    "mibig_early_stop": false,
+    "epochs": 3,
+    "batch_size": 32,
+    "lr": 0.0003
+  },
+  "notes": [
+    "Integrated corpus built from prior pilots; do not create more pilots before reviewing class metrics.",
+    "Class-stratified split must remain component-aware and no-smiles-leakage verified.",
+    "Freeze only if small, redox, and large class metrics are nonzero without major PKS recall collapse.",
+    "Class stratification is limited to key small/redox/representative large classes to preserve split balance while remaining component-aware."
+  ],
+  "stratify_tailoring_classes": [
+    "hetero_methylation",
+    "c_methylation",
+    "hydroxylation_proxy",
+    "carbonyl_reduction",
+    "alcohol_oxidation",
+    "o_methylation+glycosylation",
+    "c_methylation+glycosylation"
+  ]
+}

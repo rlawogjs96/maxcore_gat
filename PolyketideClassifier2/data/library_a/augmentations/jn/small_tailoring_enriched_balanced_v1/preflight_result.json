@@ -1,0 +1,12 @@
+{
+  "train_pks_atom_fraction_mean": 0.7160248895301651,
+  "min_limit": 0.3,
+  "max_limit": 0.65,
+  "target": [
+    0.45,
+    0.6
+  ],
+  "passed": false,
+  "ready_to_train": false,
+  "action": "Lower stacked/sequential row_fraction or add Library B/C multi-step jobs before training"
+}

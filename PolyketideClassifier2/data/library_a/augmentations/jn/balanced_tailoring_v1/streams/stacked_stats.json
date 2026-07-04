@@ -1,0 +1,70 @@
+{
+  "inputs": [
+    "../data/processed/libraries/library_a/pks_library_a_bulk_no_stereo_SMILES.txt"
+  ],
+  "output": "../data/library_a/augmentations/jn/balanced_tailoring_v1/streams/stacked.parquet",
+  "max_augs": 4,
+  "stack_recipes": [
+    [
+      "oxidation",
+      "glycosylation"
+    ],
+    [
+      "oxidation",
+      "halogenation"
+    ],
+    [
+      "c_methylation",
+      "glycosylation"
+    ],
+    [
+      "c_methylation",
+      "halogenation"
+    ],
+    [
+      "o_methylation",
+      "glycosylation"
+    ],
+    [
+      "o_methylation",
+      "halogenation"
+    ]
+  ],
+  "step1_rxns": [
+    [
+      "oxidation",
+      "[CH2:1]-[C,c]=[O,N,S]>>[CH:1]([OH])-[C,c]=[O,N,S]"
+    ],
+    [
+      "c_methylation",
+      "[CH2:1]>>[CH:1]C"
+    ],
+    [
+      "o_methylation",
+      "[OH:1]>>[O:1]C"
+    ]
+  ],
+  "seed": 0,
+  "triplet_id_start": 31200000,
+  "this_run": {
+    "cores_processed": 50,
+    "cores_skipped": 5,
+    "augmentations_generated": 165,
+    "stack_counts": {
+      "o_methylation+glycosylation": 75,
+      "c_methylation+glycosylation": 79,
+      "oxidation+glycosylation": 4,
+      "c_methylation+halogenation": 3,
+      "o_methylation+halogenation": 4
+    }
+  },
+  "cumulative_total_rows": 165,
+  "augs_per_core": {
+    "mean": 3.6666666666666665,
+    "max": 4
+  },
+  "atoms_added": {
+    "mean": 14.363636363636363,
+    "median": 12.0
+  }
+}

@@ -1,0 +1,105 @@
+{
+  "name": "maxcore_gat",
+  "train_manifest": "/data/lukecarlate/max_subset/PolyketideClassifier/data/atom_attribution/maxcore/train_manifest.json",
+  "atom_labels_path": "/data/lukecarlate/max_subset/PolyketideClassifier/data/labels/triplet_atom_labels_maxcore.parquet",
+  "chunks_dir": "/data/lukecarlate/max_subset/PolyketideClassifier/data/labels/triplet_atom_labels_chunks_maxcore",
+  "split_map_path": "/data/lukecarlate/max_subset/PolyketideClassifier/data/atom_attribution/maxcore/triplet_split_map.parquet",
+  "catalog_parquet": "/data/lukecarlate/max_subset/PolyketideClassifier/data/processed/maxcore_triplets_catalog.parquet",
+  "n_labeled_triplets": 2700363,
+  "stats": {
+    "train": {
+      "n_atom_rows": 167267232,
+      "n_molecules": 2068609,
+      "n_triplets": 2161120,
+      "pks_atom_fraction_mean": 0.8330870388289799,
+      "by_source": [
+        {
+          "source": "acylation",
+          "n_atoms": 17853459,
+          "pks_frac": 0.889057969102794
+        },
+        {
+          "source": "enzymatic_tailoring",
+          "n_atoms": 2760682,
+          "pks_frac": 0.8619906240559398
+        },
+        {
+          "source": "glycosylation",
+          "n_atoms": 122287786,
+          "pks_frac": 0.8268806011419653
+        },
+        {
+          "source": "halogenation",
+          "n_atoms": 10731084,
+          "pks_frac": 0.9413355631173888
+        },
+        {
+          "source": "sequential",
+          "n_atoms": 5245736,
+          "pks_frac": 0.6986297061079704
+        },
+        {
+          "source": "stacked",
+          "n_atoms": 8388485,
+          "pks_frac": 0.7405324084146303
+        }
+      ]
+    },
+    "val": {
+      "n_atom_rows": 7685890,
+      "n_molecules": 268495,
+      "n_triplets": 269598,
+      "pks_atom_fraction_mean": 0.7047758945288054,
+      "by_source": [
+        {
+          "source": "glycosylation",
+          "n_atoms": 14114,
+          "pks_frac": 0.5823296018138019
+        },
+        {
+          "source": "halogenation",
+          "n_atoms": 6963,
+          "pks_frac": 0.991813873330461
+        },
+        {
+          "source": "sequential",
+          "n_atoms": 3807365,
+          "pks_frac": 0.6984223997436547
+        },
+        {
+          "source": "stacked",
+          "n_atoms": 3857448,
+          "pks_frac": 0.7109767908731368
+        }
+      ]
+    },
+    "test": {
+      "n_atom_rows": 7692976,
+      "n_molecules": 268531,
+      "n_triplets": 269645,
+      "pks_atom_fraction_mean": 0.7044325888966767,
+      "by_source": [
+        {
+          "source": "glycosylation",
+          "n_atoms": 14660,
+          "pks_frac": 0.5819236016371078
+        },
+        {
+          "source": "halogenation",
+          "n_atoms": 9567,
+          "pks_frac": 0.975854499843211
+        },
+        {
+          "source": "sequential",
+          "n_atoms": 3802444,
+          "pks_frac": 0.6982774762757847
+        },
+        {
+          "source": "stacked",
+          "n_atoms": 3866305,
+          "pks_frac": 0.7102789355728532
+        }
+      ]
+    }
+  }
+}

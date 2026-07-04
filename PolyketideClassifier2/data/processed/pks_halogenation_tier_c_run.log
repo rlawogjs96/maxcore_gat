@@ -1,0 +1,16 @@
+Loaded 4867 cores from ../data/processed/pks_products_tier_c_13_28ext_no_stereo_mal_mmal_mxmal_emal_allylmal_butmal_hmal_isobutmal_disobutmal_dcp_hexmal_pilot5k_SMILES.txt
+Total cores: 4867
+Resume: 10000 cores already processed, 4867 remaining
+Processed 2000/4867 cores | total rows: 33624
+Processed 4000/4867 cores | total rows: 40799
+
+============================================================
+HALOGENATION AUGMENTATION SUMMARY
+============================================================
+Cores processed:        4867
+Cores skipped:          58
+Augmentations this run: 16787
+Total rows in output:   43211
+Site classes:           {'aromatic': 8793, 'alpha_carbonyl': 690, 'allylic': 7304}
+Wrote ../data/processed/pks_halogenation_augmentations.parquet
+============================================================

@@ -1,0 +1,37 @@
+[
+  {
+    "pks_smiles": "CC(=O)C(C(=O)C(C=C(C(=O)C(C)C(=O)O)C(C)C)C(C)C)C(C)C",
+    "reason": "no_sequential_products",
+    "core_heavy": 25
+  },
+  {
+    "pks_smiles": "COC(=CC(OC)C(=O)C(C(=O)C(C)C(=O)c1ccc([N+](=O)[O-])cc1)C(C)C)C(=O)O",
+    "reason": "no_sequential_products",
+    "core_heavy": 31
+  },
+  {
+    "pks_smiles": "COC(=CC(C(=O)C(OC)C(C)=O)C(C)C)C(=O)C(C(=O)O)C(C)C",
+    "reason": "no_sequential_products",
+    "core_heavy": 25
+  },
+  {
+    "pks_smiles": "COC(C=C(C)C=C(OC)C(=O)O)=CC(C(C)=O)C(C)C",
+    "reason": "no_sequential_products",
+    "core_heavy": 21
+  },
+  {
+    "pks_smiles": "COC(C=C(C=C(C)C(=O)C(C=C(C)C(=O)O)OC)C(C)C)C(C)=O",
+    "reason": "no_sequential_products",
+    "core_heavy": 25
+  },
+  {
+    "pks_smiles": "CC(=O)C(C(=O)C(C)C(=O)C(C)C=C(C(=O)O)C(C)C)C(C)C",
+    "reason": "no_sequential_products",
+    "core_heavy": 23
+  },
+  {
+    "pks_smiles": "COC(C(=O)C(C(=O)O)C(C)C)C(=O)C(C(=O)C(C(=O)c1ccc([N+](=O)[O-])cc1)C(C)C)C(C)C",
+    "reason": "no_sequential_products",
+    "core_heavy": 35
+  }
+]

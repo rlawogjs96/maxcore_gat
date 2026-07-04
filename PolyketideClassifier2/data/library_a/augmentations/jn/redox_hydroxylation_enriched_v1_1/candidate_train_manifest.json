@@ -1,0 +1,87 @@
+{
+  "name": "redox_hydroxylation_enriched_v1_1",
+  "dataset_name": "redox_hydroxylation_enriched_v1_1",
+  "goal": "Redox-aware selection pilot with carbonyl_reduction/alcohol_oxidation preserved in final parquet",
+  "purpose": "MAXCore_GAT redox-aware smoke pilot, not final model corpus",
+  "source": "200-core JN whitelist stream generated with --redox-quota plus reduced large-tailoring balancing streams",
+  "augmentation_type": "synthetic_JN_tailoring",
+  "is_experimental": false,
+  "rule_policy": "Redox-focused training-balanced synthetic corpus; not natural post-PKS distribution",
+  "uses_case_study": false,
+  "uses_permissive_bulk": false,
+  "audit_policy": "not_audited for bulk; redox classes require spot checks before full training",
+  "target_train_pks_atom_fraction": [
+    0.45,
+    0.7
+  ],
+  "max_train_pks_atom_fraction_limit": 0.85,
+  "min_train_pks_atom_fraction_limit": 0.3,
+  "seed": 45,
+  "split_ratios": [
+    0.75,
+    0.15,
+    0.1
+  ],
+  "class_stratified_split": true,
+  "sources": [
+    {
+      "id": "jn_redox_quota",
+      "parquet": "data/library_a/augmentations/jn/redox_hydroxylation_enriched_v1_1/streams/jn_whitelist_redox_quota.parquet",
+      "source_tag": "synthetic_JN_tailoring",
+      "row_fraction": 1.0,
+      "filter_implausible": false,
+      "require_nonempty_tailoring_atoms": true,
+      "keep_tailoring_classes": [
+        "hetero_methylation",
+        "c_methylation",
+        "hydroxylation_proxy",
+        "alcohol_oxidation",
+        "carbonyl_reduction"
+      ],
+      "note": "Redox quota stream; preserves n_added=0 redox perturbations"
+    },
+    {
+      "id": "glycosylation_heavy",
+      "parquet": "data/library_a/augmentations/jn/balanced_tailoring_v1/streams/glycosylation_heavy.parquet",
+      "source_tag": "glycosylation_heavy",
+      "row_fraction": 0.25,
+      "filter_implausible": false,
+      "min_added_to_core_ratio": 1.0,
+      "note": "Reduced large glycosylation balance stream"
+    },
+    {
+      "id": "sequential_heavy",
+      "parquet": "data/library_a/augmentations/jn/balanced_tailoring_v1/streams/sequential_heavy.parquet",
+      "source_tag": "sequential_heavy",
+      "row_fraction": 0.25,
+      "filter_implausible": false,
+      "min_added_to_core_ratio": 1.0,
+      "note": "Reduced large multi-step balance stream"
+    },
+    {
+      "id": "stacked",
+      "parquet": "data/library_a/augmentations/jn/balanced_tailoring_v1/streams/stacked.parquet",
+      "source_tag": "stacked",
+      "row_fraction": 0.02,
+      "filter_implausible": false,
+      "note": "Minimal stacked glycosylation coverage"
+    }
+  ],
+  "exclude_paths": [
+    "data/previous_runs/",
+    "data/case_study/",
+    "data/processed/libraries/library_a/augmentations/jn/"
+  ],
+  "paths": {
+    "filtered_dir": "data/library_a/augmentations/jn/redox_hydroxylation_enriched_v1_1/maxcore_filtered",
+    "catalog_parquet": "data/library_a/augmentations/jn/redox_hydroxylation_enriched_v1_1/catalog.parquet",
+    "label_chunks_dir": "data/library_a/augmentations/jn/redox_hydroxylation_enriched_v1_1/atom_label_chunks",
+    "label_monolith": "data/library_a/augmentations/jn/redox_hydroxylation_enriched_v1_1/atom_labels.parquet",
+    "split_map": "data/library_a/augmentations/jn/redox_hydroxylation_enriched_v1_1/split_map.parquet",
+    "out_dir": "data/library_a/augmentations/jn/redox_hydroxylation_enriched_v1_1"
+  },
+  "notes": [
+    "Smoke pilot only; success means carbonyl_reduction survives final parquet and validation split.",
+    "Use pos_weight=0.2 for first smoke training."
+  ]
+}

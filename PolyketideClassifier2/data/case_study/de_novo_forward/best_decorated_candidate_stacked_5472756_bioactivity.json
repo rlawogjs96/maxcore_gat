@@ -1,0 +1,35 @@
+{
+  "triplet_id": 5472756,
+  "model": "BioactivityPredictor/models/mtl_bioactivity.pt",
+  "rm1_1_tasks": [
+    "Staphylococcus_aureus",
+    "Escherichia_coli",
+    "Klebsiella_pneumoniae",
+    "Acinetobacter_baumannii",
+    "Pseudomonas_aeruginosa",
+    "Enterococcus_faecium",
+    "cytotoxicity"
+  ],
+  "cytotox_max": 0.5,
+  "decorated_product": {
+    "smiles": "COC(C(O)C(C)C1OC(=O)C1C)C(OC1OC(C)CC(N(C)C)C1O)C(C)C(O)C1CCCC(C)C1",
+    "antibacterial_mean": 0.7634071707725525,
+    "antibacterial_max": 0.9997236132621765,
+    "cytotoxicity": 0.9002151489257812,
+    "passes_cytotox_filter": false,
+    "per_task": {
+      "Staphylococcus_aureus": 0.8923337459564209,
+      "Escherichia_coli": 0.7051969170570374,
+      "Klebsiella_pneumoniae": 0.815423309803009,
+      "Acinetobacter_baumannii": 0.8185454607009888,
+      "Pseudomonas_aeruginosa": 0.34922027587890625,
+      "Enterococcus_faecium": 0.9997236132621765,
+      "cytotoxicity": 0.9002151489257812
+    }
+  },
+  "pks_core_baseline": {
+    "smiles": "COC(C(O)C(C)C(O)C1CCCCC1)C(O)C(C)C1OC(=O)C1C",
+    "antibacterial_mean": 0.5335167050361633,
+    "cytotoxicity": 0.8016231656074524
+  }
+}

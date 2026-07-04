@@ -1,0 +1,13 @@
+{
+  "profile": "library_c",
+  "target": 35000,
+  "n_unique": 35000,
+  "batches": 20,
+  "total_raw_from_maker": 486472,
+  "reject_reasons": {
+    "halogen_tailoring": 199210,
+    "no_macrocycle": 227151,
+    "glycosylation": 2958
+  },
+  "elapsed_s": 2055.9
+}

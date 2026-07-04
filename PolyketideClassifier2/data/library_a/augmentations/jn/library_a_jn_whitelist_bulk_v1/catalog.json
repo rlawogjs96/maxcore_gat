@@ -1,0 +1,46 @@
+{
+  "catalog_parquet": "/data/lukecarlate/MaxCore_GAT/PolyketideClassifier2/data/library_a/augmentations/jn/library_a_jn_whitelist_bulk_v1/catalog.parquet",
+  "n_rows": 320000,
+  "n_unique_cores": 86679,
+  "n_unique_triplets": 320000,
+  "by_source": [
+    {
+      "id": "jn_whitelist_main",
+      "rows_in_filtered": 5677344,
+      "rows_in_catalog": 60000,
+      "row_fraction": 1.0,
+      "max_rows": 60000,
+      "oversample_factor": 1
+    },
+    {
+      "id": "glycosylation",
+      "rows_in_filtered": 112158,
+      "rows_in_catalog": 100000,
+      "row_fraction": 1.0,
+      "max_rows": 100000,
+      "oversample_factor": 1
+    },
+    {
+      "id": "stacked",
+      "rows_in_filtered": 114158,
+      "rows_in_catalog": 80000,
+      "row_fraction": 1.0,
+      "max_rows": 80000,
+      "oversample_factor": 1
+    },
+    {
+      "id": "sequential",
+      "rows_in_filtered": 99845,
+      "rows_in_catalog": 80000,
+      "row_fraction": 1.0,
+      "max_rows": 80000,
+      "oversample_factor": 1
+    }
+  ],
+  "source_counts": {
+    "glycosylation": 100000,
+    "stacked": 80000,
+    "sequential": 80000,
+    "synthetic_JN_tailoring": 60000
+  }
+}

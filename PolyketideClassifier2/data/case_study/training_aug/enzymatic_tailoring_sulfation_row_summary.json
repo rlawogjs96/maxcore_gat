@@ -1,0 +1,80 @@
+{
+  "name": "enzymatic_tailoring_sulfation_row",
+  "pks_smiles": "C=CCC(C(O)C(C)CC)C(O)C(CC)C(=O)O",
+  "aug_smiles": "C=CCC(C(O)C(CC)C(=O)O)C(OS(=O)(=O)O)C(C)CC",
+  "figure": "data/case_study/training_aug/enzymatic_tailoring_sulfation_row.png",
+  "caption": [
+    "Post-PKS tailoring: sulfation",
+    "Highlight: 1 core attachment site(s) | 5 product atom(s) in tailoring decoration + interface",
+    "",
+    "Sequence:",
+    "  (1) PKS core \u2014 18 heavy atoms; green = reactive site for tailoring",
+    "  (2) DORAnet forward expansion on JN3604IMT tailoring ruleset (sulfation edit)",
+    "  \u2192 product (+4 tailoring atoms); green = added decoration + bond to core",
+    "",
+    "Training generator: 02_generate_PKS_augmentations.py",
+    "JN3604IMT rule origin (cofactor-matched from tailoring rules TSV):",
+    "  \u2022 rule0048_1, cofactor SULFATE_DONOR_CoF \u2014 enzymes: AKR1C2, NCED52, O00204, O35400, Q06520",
+    "  \u2022 rule0047_1, cofactor SULFATE_ACCEPTOR_CoF \u2014 enzymes: A0A0H3L952, A0FIP8, A0QQ53, A1IGX9, A6QNK1"
+  ],
+  "core_atoms": 18,
+  "aug_atoms": 22,
+  "pks_labeled_atoms": 18,
+  "tailoring_atoms": 4,
+  "highlight_core_atoms": 1,
+  "highlight_aug_atoms": 5,
+  "source": "enzymatic_tailoring",
+  "tailoring_class": "sulfation",
+  "n_added_atoms": 4,
+  "triplet_id": null,
+  "labeling": "Green = tailoring decoration + PKS attachment site (not full PKS backbone)",
+  "generator": "02_generate_PKS_augmentations.py",
+  "mechanism": "DORAnet forward expansion on JN3604IMT tailoring ruleset (sulfation edit)",
+  "jn_ruleset": "JN3604IMT_tailoring_rules.tsv (PKS_TAILORING cofactor filter)",
+  "jn_cofactors": [
+    "SULFATE_DONOR_CoF",
+    "SULFATE_ACCEPTOR_CoF"
+  ],
+  "jn_rule_samples": [
+    {
+      "rule": "rule0048_1",
+      "enzymes": [
+        "AKR1C2",
+        "NCED52",
+        "O00204",
+        "O35400",
+        "Q06520",
+        "Q29YR5",
+        "Q3S3F7",
+        "Q6T261"
+      ],
+      "cofactor": "SULFATE_DONOR_CoF"
+    },
+    {
+      "rule": "rule0047_1",
+      "enzymes": [
+        "A0A0H3L952",
+        "A0FIP8",
+        "A0QQ53",
+        "A1IGX9",
+        "A6QNK1",
+        "A8XLL3",
+        "AKR1C2",
+        "CYP153A11"
+      ],
+      "cofactor": "SULFATE_ACCEPTOR_CoF"
+    }
+  ],
+  "sample_uniprot_ids": [
+    "AKR1C2",
+    "NCED52",
+    "O00204",
+    "O35400",
+    "Q06520",
+    "Q29YR5",
+    "Q3S3F7",
+    "Q6T261",
+    "A0A0H3L952",
+    "A0FIP8"
+  ]
+}

@@ -1,0 +1,353 @@
+{
+  "name": "medium_MEDIUM_oxidation+halogenation_6756126",
+  "pks_smiles": "CC(C=C1OC(=O)CC1=O)C(=O)c1ccc[nH]1",
+  "aug_smiles": "*c1ccc(C(=O)C(C)C=C(O)C(=O)C(O)*=*)[nH]1",
+  "figure": "data/case_study/realizability_medium/medium_MEDIUM_oxidation+halogenation_6756126.png",
+  "caption": [
+    "Post-PKS tailoring: oxidation \u2192 halogenation",
+    "Highlight: 3-panel cascade \u2014 green = PKS core; pink = step-1 tailoring (panel 2) then step-2 tailoring (panel 3)",
+    "",
+    "Sequence:",
+    "  (1) PKS core \u2014 17 heavy atoms; green = reactive site for tailoring",
+    "  (2) oxidation / reduction \u2014 see panel 2",
+    "  (3) C\u2013H halogenation \u2014 see panel 3",
+    "  (4) final product (+4 tailoring atoms vs core)",
+    "",
+    "Training generator: 02d_generate_stacked_augmentations.py",
+    "Enzyme family: multi-enzyme tailoring cascade",
+    "JN3604IMT rule origin (scaffold-ranked from tailoring rules TSV):",
+    "  \u2022 rule0004_13 [oxidation], cofactor NAD_CoF, rule scaffold aliphatic \u2014 enzymes: A2RRT9, A2SP36, C4B644, E9RFS9, E9RFT0",
+    "      retrieval level L2/3",
+    "      note: Substrate matched rule acceptor, but curated enzyme context is not PKS-tailoring.",
+    "  \u2022 rule0183_2 [halogenation], cofactor HBr, rule scaffold generic \u2014 enzymes: A4PEU6, A8CFB7",
+    "      retrieval level L2/3",
+    "      note: No non-trivial acceptor SMARTS on rule; only atom-map stubs like [#8:3] were filtered.",
+    "Overall enzyme retrieval: L2/3 (L1=cofactor, L2=reaction center, L3=scaffold-aware)",
+    "Note: Each step maps to a JN cofactor class; order encoded in tailoring_class",
+    "",
+    "Biological realizability audit (chemistry-first, not JN enzyme IDs):",
+    "  Verdict: MEDIUM",
+    "  Known tailoring chemistry and actinomycete enzyme families exist, but direct PKS cascade or scaffold precedent is partial or unobserved for this sequence.",
+    "  Cascade precedent: PARTIAL \u00b7 scaffold: generic (PARTIAL NP precedent)",
+    "  Related NPs: Halogenated hydroxylated polyketides in hybrid pathways",
+    "  Step 1 (oxidation): chemistry KNOWN, enzyme support STRONG, PKS precedent YES",
+    "      families: Cytochrome P450 monooxygenases, FAD-dependent oxidases / hydroxylases",
+    "  Step 2 (halogenation): chemistry KNOWN, enzyme support STRONG, PKS precedent YES",
+    "      families: FADH2-dependent tryptophan/halogenase family, Radical SAM halogenases"
+  ],
+  "realizability": {
+    "pks_smiles": "CC(C=C1OC(=O)CC1=O)C(=O)c1ccc[nH]1",
+    "aug_smiles": "*c1ccc(C(=O)C(C)C=C(O)C(=O)C(O)*=*)[nH]1",
+    "tailoring_class": "oxidation+halogenation",
+    "steps": [
+      {
+        "edit_class": "oxidation",
+        "substrate_smiles": "CC(C=C1OC(=O)CC1=O)C(=O)c1ccc[nH]1",
+        "structural_feasibility": {
+          "feasible": true,
+          "reason": "Substrate contains a plausible reaction handle for this edit class.",
+          "handles": [
+            "alpha_heteroatom_CH2",
+            "CH2"
+          ]
+        },
+        "chemistry_score": "KNOWN",
+        "chemistry_rationale": "P450 and FAD-dependent oxidations/hydroxylations are standard late-stage PKS tailoring steps on macrolides and aromatic polyketides.",
+        "enzyme_families": [
+          {
+            "name": "Cytochrome P450 monooxygenases (EryK-like)",
+            "support": "STRONG",
+            "actinomycete": true,
+            "pks_examples": [
+              "erythromycin C-12 hydroxylase",
+              "oleandomycin P450s"
+            ]
+          },
+          {
+            "name": "FAD-dependent oxidases / hydroxylases",
+            "support": "MODERATE",
+            "actinomycete": true,
+            "pks_examples": [
+              "aklavinone hydroxylase",
+              "rifamycin tailoring"
+            ]
+          }
+        ],
+        "enzyme_family_support": "STRONG",
+        "pks_precedent": "YES",
+        "pks_precedent_examples": [
+          "MIBiG BGC0000055 eryK (erythromycin C-12 hydroxylation)",
+          "MIBiG BGC0000136 rifamycin P450 tailoring"
+        ],
+        "jn_weak_evidence": {}
+      },
+      {
+        "edit_class": "halogenation",
+        "substrate_smiles": "*=*C(O)C(=O)C(O)=CC(C)C(=O)c1ccc[nH]1",
+        "structural_feasibility": {
+          "feasible": true,
+          "reason": "Substrate contains a plausible reaction handle for this edit class.",
+          "handles": [
+            "aromatic_CH"
+          ]
+        },
+        "chemistry_score": "KNOWN",
+        "chemistry_rationale": "FADH2-dependent and radical SAM halogenases install Cl/Br on aromatic and activated positions in bacterial natural product pathways including polyketide-derived scaffolds.",
+        "enzyme_families": [
+          {
+            "name": "FADH2-dependent tryptophan/halogenase family (Hal/SgcC3-like)",
+            "support": "STRONG",
+            "actinomycete": true,
+            "pks_examples": [
+              "salinosporamide pathway",
+              "rebeccamycin"
+            ]
+          },
+          {
+            "name": "Radical SAM halogenases",
+            "support": "MODERATE",
+            "actinomycete": true,
+            "pks_examples": [
+              "cryptophycin",
+              "polyketide hybrid halogenation"
+            ]
+          }
+        ],
+        "enzyme_family_support": "STRONG",
+        "pks_precedent": "YES",
+        "pks_precedent_examples": [
+          "MIBiG BGC0000899 salinosporamide (halogenated polyketide-derived)",
+          "MIBiG BGC0000219 elloramycin chlorination"
+        ],
+        "jn_weak_evidence": {}
+      }
+    ],
+    "cascade": {
+      "sequence": "oxidation+halogenation",
+      "sequence_precedent": "PARTIAL",
+      "sequence_notes": "Both enzyme classes actinomycete-compatible; combined order documented in select hybrid BGCs.",
+      "precedent_products": [
+        "Halogenated hydroxylated polyketides in hybrid pathways"
+      ],
+      "actinomycete_enzyme_classes": true,
+      "pks_core_scaffold": "macrolide",
+      "final_scaffold_family": "generic",
+      "final_scaffold_description": "Polyketide-like scaffold not assigned to a named NP class.",
+      "scaffold_precedent": "PARTIAL"
+    },
+    "verdict": "MEDIUM",
+    "verdict_reason": "Known tailoring chemistry and actinomycete enzyme families exist, but direct PKS cascade or scaffold precedent is partial or unobserved for this sequence."
+  },
+  "core_atoms": 17,
+  "aug_atoms": 19,
+  "pks_labeled_atoms": 15,
+  "tailoring_atoms": 4,
+  "highlight_core_atoms": 2,
+  "highlight_aug_atoms": 6,
+  "product_pks_atoms": 15,
+  "product_tailoring_atoms": 1,
+  "intermediate_atoms": 18,
+  "step1_tailoring_atoms": 3,
+  "step2_tailoring_atoms": 1,
+  "stacked_panels": 3,
+  "source": "stacked",
+  "tailoring_class": "oxidation+halogenation",
+  "n_added_atoms": 2,
+  "triplet_id": 6756126,
+  "labeling": "Green = tailoring decoration + PKS attachment site (not full PKS backbone)",
+  "generator": "02d_generate_stacked_augmentations.py",
+  "mechanism": "Sequential post-PKS tailoring (composed single-step edits)",
+  "enzyme_family": "multi-enzyme tailoring cascade",
+  "jn_note": "Each step maps to a JN cofactor class; order encoded in tailoring_class",
+  "jn_cofactor_analog": [
+    "NAD_CoF",
+    "FAD_CoF",
+    "O2",
+    "HBr",
+    "HCl"
+  ],
+  "jn_rule_samples": [
+    {
+      "rule": "rule0004_13",
+      "enzymes": [
+        "A2RRT9",
+        "A2SP36",
+        "C4B644",
+        "E9RFS9",
+        "E9RFT0",
+        "E9RFT1",
+        "E9RFT2",
+        "G1UBD1"
+      ],
+      "edit_class": "oxidation",
+      "smarts": "[#6;$([#6&!R]-[#6&!R]);!$([#6&!R]-[#6&!R]-&!@[#6&R]1-&@[#6&R]2(-&@[#6&R]-&@[#6&R]-&@[#6&R]-&@[#6&R]-&@[#6&R]-&@2-&@[#6&R]-&@[#6&R]-&@1)-&!@[#6&!R]):1].[#6:2]1=[#6:3]-[#7:4]-[#6:5]=[#6:6]-[#6:7]-1.[#8:8]=[#8:9]>>[#6:1]-[#8:8].[#6:2]1:[#6:7]:[#6:6]:[#6:5]:[#7+:4]:[#6:3]:1.[#8:9]",
+      "reactants": "Any;NADH_CoF;O2",
+      "rule_scaffold": "aliphatic",
+      "substrate_scaffold": "polyketide_macrolide",
+      "cofactor_match": true,
+      "cofactor_match_score": 1.0,
+      "reaction_center_match": true,
+      "reaction_center_match_score": 1.0,
+      "scaffold_match": true,
+      "scaffold_compat_score": 4.0,
+      "acceptor_detail": {
+        "acceptor_queries": [
+          "[#6;$([#6&!R]-[#6&!R]);!$([#6&!R]-[#6&!R]-&!@[#6&R]1-&@[#6&R]2(-&@[#6&R]-&@[#6&R]-&@[#6&R]-&@[#6&R]-&@[#6&R]-&@2-&@[#6&R]-&@[#6&R]-&@1)-&!@[#6&!R]):1]"
+        ],
+        "matched_queries": [
+          "[#6;$([#6&!R]-[#6&!R]);!$([#6&!R]-[#6&!R]-&!@[#6&R]1-&@[#6&R]2(-&@[#6&R]-&@[#6&R]-&@[#6&R]-&@[#6&R]-&@[#6&R]-&@2-&@[#6&R]-&@[#6&R]-&@1)-&!@[#6&!R]):1]"
+        ],
+        "match_type": "strict",
+        "acceptor_match_score": 10.0,
+        "loose_match_score": 0.0
+      },
+      "acceptor_match_score": 10.0,
+      "curated_enzyme_context_score": 0.0,
+      "curated_enzyme_context_parts": {
+        "edit_class_match": 0.0,
+        "scaffold_class_match": 0.0,
+        "pathway_context_match": 0.0,
+        "misannotation_penalty": 0.0
+      },
+      "rank_score": 14.0,
+      "retrieval_tiers": {
+        "retrieval_level": 2,
+        "L1_cofactor": true,
+        "L2_reaction_center": true,
+        "L3_scaffold_aware": false,
+        "substrate_scaffold": "polyketide_macrolide",
+        "rule_scaffold": "aliphatic",
+        "acceptor_match_type": "strict",
+        "matched_acceptor_queries": [
+          "[#6;$([#6&!R]-[#6&!R]);!$([#6&!R]-[#6&!R]-&!@[#6&R]1-&@[#6&R]2(-&@[#6&R]-&@[#6&R]-&@[#6&R]-&@[#6&R]-&@[#6&R]-&@2-&@[#6&R]-&@[#6&R]-&@1)-&!@[#6&!R]):1]"
+        ],
+        "top_enzyme_context_score": 0.0,
+        "notes": [
+          "Substrate matched rule acceptor, but curated enzyme context is not PKS-tailoring."
+        ]
+      },
+      "retrieval_source": "scaffold_ranked",
+      "cofactor": "NAD_CoF",
+      "step": "oxidation"
+    },
+    {
+      "rule": "rule0183_2",
+      "enzymes": [
+        "A4PEU6",
+        "A8CFB7"
+      ],
+      "edit_class": "halogenation",
+      "smarts": "[#17:1].[#6;$([#6&R]1-&@[#6&R](-&!@[#17&!R])-&@[#6&R](-&!@[#17&!R])-&@[#6&R]-&@[#6&R](-&@[#6&R]-&@1-&!@[#17&!R])-&!@[#17&!R]):2]-[#8:3]>>[#6:2]-[#17:1].[#8:3]",
+      "reactants": "HCl;Any",
+      "rule_scaffold": "generic",
+      "substrate_scaffold": "generic",
+      "cofactor_match": true,
+      "cofactor_match_score": 1.0,
+      "reaction_center_match": true,
+      "reaction_center_match_score": 1.0,
+      "scaffold_match": false,
+      "scaffold_compat_score": 1.0,
+      "acceptor_detail": {
+        "acceptor_queries": [],
+        "matched_queries": [],
+        "match_type": "none",
+        "acceptor_match_score": 0.0,
+        "loose_match_score": 0.0
+      },
+      "acceptor_match_score": 0.0,
+      "curated_enzyme_context_score": 0.0,
+      "curated_enzyme_context_parts": {
+        "edit_class_match": 0.0,
+        "scaffold_class_match": 0.0,
+        "pathway_context_match": 0.0,
+        "misannotation_penalty": 0.0
+      },
+      "rank_score": 1.0,
+      "retrieval_tiers": {
+        "retrieval_level": 2,
+        "L1_cofactor": true,
+        "L2_reaction_center": true,
+        "L3_scaffold_aware": false,
+        "substrate_scaffold": "generic",
+        "rule_scaffold": "generic",
+        "acceptor_match_type": "none",
+        "matched_acceptor_queries": [],
+        "top_enzyme_context_score": 0.0,
+        "notes": [
+          "No non-trivial acceptor SMARTS on rule; only atom-map stubs like [#8:3] were filtered."
+        ]
+      },
+      "retrieval_source": "scaffold_ranked",
+      "cofactor": "HBr",
+      "step": "halogenation"
+    }
+  ],
+  "enzyme_retrieval": {
+    "retrieval_ladder": {
+      "L1": "cofactor / donor class",
+      "L2": "reaction-center class (O/C/N, \u2026)",
+      "L3": "scaffold-aware rule + enzyme"
+    },
+    "overall_retrieval_level": 2,
+    "step_assessments": [
+      {
+        "step": "oxidation",
+        "rule": "rule0004_13",
+        "enzymes": [
+          "A2RRT9",
+          "A2SP36",
+          "C4B644",
+          "E9RFS9",
+          "E9RFT0"
+        ],
+        "retrieval_level": 2,
+        "L1_cofactor": true,
+        "L2_reaction_center": true,
+        "L3_scaffold_aware": false,
+        "substrate_scaffold": "polyketide_macrolide",
+        "rule_scaffold": "aliphatic",
+        "acceptor_match_type": "strict",
+        "matched_acceptor_queries": [
+          "[#6;$([#6&!R]-[#6&!R]);!$([#6&!R]-[#6&!R]-&!@[#6&R]1-&@[#6&R]2(-&@[#6&R]-&@[#6&R]-&@[#6&R]-&@[#6&R]-&@[#6&R]-&@2-&@[#6&R]-&@[#6&R]-&@1)-&!@[#6&!R]):1]"
+        ],
+        "top_enzyme_context_score": 0.0,
+        "notes": [
+          "Substrate matched rule acceptor, but curated enzyme context is not PKS-tailoring."
+        ]
+      },
+      {
+        "step": "halogenation",
+        "rule": "rule0183_2",
+        "enzymes": [
+          "A4PEU6",
+          "A8CFB7"
+        ],
+        "retrieval_level": 2,
+        "L1_cofactor": true,
+        "L2_reaction_center": true,
+        "L3_scaffold_aware": false,
+        "substrate_scaffold": "generic",
+        "rule_scaffold": "generic",
+        "acceptor_match_type": "none",
+        "matched_acceptor_queries": [],
+        "top_enzyme_context_score": 0.0,
+        "notes": [
+          "No non-trivial acceptor SMARTS on rule; only atom-map stubs like [#8:3] were filtered."
+        ]
+      }
+    ]
+  },
+  "sample_uniprot_ids": [
+    "A2RRT9",
+    "A2SP36",
+    "C4B644",
+    "E9RFS9",
+    "E9RFT0",
+    "E9RFT1",
+    "E9RFT2",
+    "G1UBD1",
+    "A4PEU6",
+    "A8CFB7"
+  ],
+  "intermediate_smiles": "*=*C(O)C(=O)C(O)=CC(C)C(=O)c1ccc[nH]1"
+}

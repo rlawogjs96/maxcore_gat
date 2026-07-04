@@ -1,0 +1,44 @@
+{
+  "name": "maxcore_gat_benchmark",
+  "tier1_in_domain": {
+    "script": "25_eval_atom_attribution.py",
+    "data_dir": "data/atom_attribution/maxcore",
+    "description": "Held-out triplet test — exact pks_precursor_atoms labels",
+    "min_tailoring_recall_by_source": {
+      "glycosylation": 0.9,
+      "stacked": 0.7,
+      "sequential": 0.7,
+      "acylation": 0.7,
+      "halogenation": 0.65,
+      "enzymatic_tailoring": 0.65
+    },
+    "min_pooled_tailoring_recall": 0.75,
+    "checkpoint_selection": true
+  },
+  "tier2_held_out_core": {
+    "description": "Same test split; cores in test must not appear in train (component split via triplet_split_map)",
+    "enforced_by": "build_atom_attribution_maxcore.py split stage"
+  },
+  "tier3_mibig_external": {
+    "script": "29c_eval_bgc_positive_control.py",
+    "raw_set": "raw_set.csv",
+    "description": "Weak positive control — report stratified, do not early-stop",
+    "report": [
+      "pks_fraction_mae_median",
+      "tailoring_recall_mean",
+      "per_bgc_csv",
+      "glycosylated_macrolide_subset",
+      "hard_cases_aculeximycin_bafilomycin"
+    ],
+    "checkpoint_selection": false
+  },
+  "tier4_substructure_probes": {
+    "description": "Optional — sugar / maleamate SMARTS recall on MIBiG finals",
+    "checkpoint_selection": false
+  },
+  "merge_preflight": {
+    "max_train_pks_atom_fraction_mean": 0.5,
+    "target_train_pks_atom_fraction": [0.35, 0.45],
+    "action_if_fail": "Lower stacked/sequential row_fraction or add Library B/C multi-step jobs before training"
+  }
+}

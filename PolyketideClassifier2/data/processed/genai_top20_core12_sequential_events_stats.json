@@ -1,0 +1,24 @@
+{
+  "core_id": 12,
+  "edit_weight_preset": "events",
+  "edit_weights": {
+    "glycosylation": 5,
+    "oxidation": 4,
+    "c_methylation": 3,
+    "o_methylation": 3,
+    "halogenation": 2,
+    "acylation": 2
+  },
+  "min_steps": 1,
+  "max_steps": 4,
+  "max_walks": 6,
+  "seed": 0,
+  "n_walks": 6,
+  "step_counts": {
+    "o_methylation": 3,
+    "c_methylation": 4,
+    "glycosylation": 4,
+    "oxidation": 2,
+    "acylation": 1
+  }
+}

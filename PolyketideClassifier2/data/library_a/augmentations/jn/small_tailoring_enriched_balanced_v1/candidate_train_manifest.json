@@ -1,0 +1,95 @@
+{
+  "name": "small_tailoring_enriched_balanced_v1",
+  "dataset_name": "small_tailoring_enriched_balanced_v1",
+  "goal": "Smoke pilot to test whether methylation/hydroxylation/redox small-tailoring classes produce learnable atom-level signal",
+  "purpose": "MAXCore_GAT small-tailoring smoke training pilot, not final model corpus",
+  "source": "Existing balanced_tailoring_v1 streams reweighted toward JN single-step small tailoring",
+  "augmentation_type": "synthetic_JN_tailoring",
+  "is_experimental": false,
+  "rule_policy": "Training-balanced synthetic corpus; not a natural post-PKS tailoring distribution",
+  "uses_case_study": false,
+  "uses_permissive_bulk": false,
+  "audit_policy": "not_audited for bulk; selective visual/rule-provenance spot checks required before full training",
+  "target_train_pks_atom_fraction": [
+    0.45,
+    0.6
+  ],
+  "max_train_pks_atom_fraction_limit": 0.65,
+  "min_train_pks_atom_fraction_limit": 0.3,
+  "seed": 43,
+  "split_ratios": [
+    0.75,
+    0.15,
+    0.1
+  ],
+  "class_stratified_split": true,
+  "sources": [
+    {
+      "id": "jn_small_tailoring",
+      "parquet": "data/library_a/augmentations/jn/balanced_tailoring_v1/streams/jn_whitelist.parquet",
+      "source_tag": "synthetic_JN_tailoring",
+      "row_fraction": 1.0,
+      "filter_implausible": false,
+      "require_nonempty_tailoring_atoms": true,
+      "keep_tailoring_classes": [
+        "hetero_methylation",
+        "c_methylation",
+        "hydroxylation_proxy",
+        "alcohol_oxidation",
+        "carbonyl_reduction"
+      ],
+      "note": "Full retained small single-step JN stream; carbonyl_reduction may be absent in this pilot"
+    },
+    {
+      "id": "glycosylation",
+      "parquet": "data/library_a/augmentations/jn/balanced_tailoring_v1/streams/glycosylation.parquet",
+      "source_tag": "glycosylation",
+      "row_fraction": 0.03,
+      "filter_implausible": false,
+      "note": "Low-ratio standard glycosylation coverage"
+    },
+    {
+      "id": "stacked",
+      "parquet": "data/library_a/augmentations/jn/balanced_tailoring_v1/streams/stacked.parquet",
+      "source_tag": "stacked",
+      "row_fraction": 0.03,
+      "filter_implausible": false,
+      "note": "Low-ratio stacked glycosylation coverage"
+    },
+    {
+      "id": "glycosylation_heavy",
+      "parquet": "data/library_a/augmentations/jn/balanced_tailoring_v1/streams/glycosylation_heavy.parquet",
+      "source_tag": "glycosylation_heavy",
+      "row_fraction": 0.75,
+      "filter_implausible": false,
+      "min_added_to_core_ratio": 1.0,
+      "note": "Reduced but retained large glycosylation balancing stream"
+    },
+    {
+      "id": "sequential_heavy",
+      "parquet": "data/library_a/augmentations/jn/balanced_tailoring_v1/streams/sequential_heavy.parquet",
+      "source_tag": "sequential_heavy",
+      "row_fraction": 0.75,
+      "filter_implausible": false,
+      "min_added_to_core_ratio": 1.0,
+      "note": "Reduced but retained multi-step large balancing stream"
+    }
+  ],
+  "exclude_paths": [
+    "data/previous_runs/",
+    "data/case_study/",
+    "data/processed/libraries/library_a/augmentations/jn/"
+  ],
+  "paths": {
+    "filtered_dir": "data/library_a/augmentations/jn/small_tailoring_enriched_balanced_v1/maxcore_filtered",
+    "catalog_parquet": "data/library_a/augmentations/jn/small_tailoring_enriched_balanced_v1/catalog.parquet",
+    "label_chunks_dir": "data/library_a/augmentations/jn/small_tailoring_enriched_balanced_v1/atom_label_chunks",
+    "label_monolith": "data/library_a/augmentations/jn/small_tailoring_enriched_balanced_v1/atom_labels.parquet",
+    "split_map": "data/library_a/augmentations/jn/small_tailoring_enriched_balanced_v1/split_map.parquet",
+    "out_dir": "data/library_a/augmentations/jn/small_tailoring_enriched_balanced_v1"
+  },
+  "notes": [
+    "Smoke pilot only; success is class-level small-tailoring recall moving above zero without glycosylation collapse.",
+    "If small-tailoring recall remains zero, next step is loss/sampling change rather than more dataset reweighting."
+  ]
+}

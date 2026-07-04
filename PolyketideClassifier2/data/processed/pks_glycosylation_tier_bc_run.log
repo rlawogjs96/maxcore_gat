@@ -1,0 +1,108 @@
+Sugar-count weights: {2: 20, 5: 3, 3: 5, 1: 23, 6: 2, 4: 1}
+Realism: max_glyco_ratio=0.75, tier_caps=on
+Loaded 10 sugars: ['D-glucose', 'L-rhamnose', 'D-desosamine', 'L-cladinose', 'D-mycaminose', 'L-mycarose', 'D-forosamine', 'D-olivose', 'L-oleandrose', 'D-digitoxose']
+Loaded 96978 cores from ../data/processed/pks_products_tier_b_4_12ext_no_stereo_mal_mmal_mxmal_emal_allylmal_hmal_SMILES.txt
+Loaded 97425 cores from ../data/processed/pks_products_tier_c_13_28ext_no_stereo_mal_mmal_mxmal_emal_allylmal_butmal_hmal_isobutmal_disobutmal_dcp_hexmal_SMILES.txt
+Total cores: 194403
+Resume: 25000 cores already processed, 179319 remaining
+Processed 2000/179319 cores | total rows: 118055
+Processed 4000/179319 cores | total rows: 129779
+Processed 6000/179319 cores | total rows: 141521
+Processed 8000/179319 cores | total rows: 153365
+Processed 10000/179319 cores | total rows: 165239
+Processed 12000/179319 cores | total rows: 176717
+Processed 14000/179319 cores | total rows: 188453
+Processed 16000/179319 cores | total rows: 200279
+Processed 18000/179319 cores | total rows: 212039
+Processed 20000/179319 cores | total rows: 223841
+Processed 22000/179319 cores | total rows: 235817
+Processed 24000/179319 cores | total rows: 247649
+Processed 26000/179319 cores | total rows: 259109
+Processed 28000/179319 cores | total rows: 270563
+Processed 30000/179319 cores | total rows: 282155
+Processed 34000/179319 cores | total rows: 305429
+Processed 36000/179319 cores | total rows: 317327
+Processed 38000/179319 cores | total rows: 329195
+Processed 40000/179319 cores | total rows: 340943
+Processed 42000/179319 cores | total rows: 352457
+Processed 44000/179319 cores | total rows: 364121
+Processed 46000/179319 cores | total rows: 375947
+Processed 48000/179319 cores | total rows: 387671
+Processed 50000/179319 cores | total rows: 399503
+Processed 52000/179319 cores | total rows: 411377
+Processed 54000/179319 cores | total rows: 423377
+Processed 56000/179319 cores | total rows: 434957
+Processed 58000/179319 cores | total rows: 446345
+Processed 60000/179319 cores | total rows: 457925
+Processed 62000/179319 cores | total rows: 469469
+Processed 64000/179319 cores | total rows: 480815
+Processed 66000/179319 cores | total rows: 492293
+Processed 68000/179319 cores | total rows: 504011
+Processed 70000/179319 cores | total rows: 515795
+Processed 72000/179319 cores | total rows: 527297
+Processed 74000/179319 cores | total rows: 538985
+Processed 76000/179319 cores | total rows: 550631
+Processed 78000/179319 cores | total rows: 562277
+Processed 80000/179319 cores | total rows: 573905
+Processed 82000/179319 cores | total rows: 585557
+Processed 84000/179319 cores | total rows: 597557
+Processed 86000/179319 cores | total rows: 609557
+Processed 88000/179319 cores | total rows: 621557
+Processed 90000/179319 cores | total rows: 633551
+Processed 92000/179319 cores | total rows: 645551
+Processed 94000/179319 cores | total rows: 657551
+Processed 96000/179319 cores | total rows: 669545
+Processed 98000/179319 cores | total rows: 681545
+Processed 100000/179319 cores | total rows: 693545
+Processed 102000/179319 cores | total rows: 705539
+Processed 104000/179319 cores | total rows: 717539
+Processed 106000/179319 cores | total rows: 729533
+Processed 108000/179319 cores | total rows: 741533
+Processed 110000/179319 cores | total rows: 753527
+Processed 112000/179319 cores | total rows: 765515
+Processed 114000/179319 cores | total rows: 777509
+Processed 116000/179319 cores | total rows: 789509
+Processed 118000/179319 cores | total rows: 801509
+Processed 120000/179319 cores | total rows: 813509
+Processed 122000/179319 cores | total rows: 825509
+Processed 124000/179319 cores | total rows: 837509
+Processed 126000/179319 cores | total rows: 849509
+Processed 128000/179319 cores | total rows: 861503
+Processed 130000/179319 cores | total rows: 873503
+Processed 132000/179319 cores | total rows: 885497
+Processed 134000/179319 cores | total rows: 897485
+Processed 136000/179319 cores | total rows: 909485
+Processed 138000/179319 cores | total rows: 921485
+Processed 140000/179319 cores | total rows: 933485
+Processed 142000/179319 cores | total rows: 945473
+Processed 144000/179319 cores | total rows: 957473
+Processed 146000/179319 cores | total rows: 969473
+Processed 148000/179319 cores | total rows: 981467
+Processed 150000/179319 cores | total rows: 993455
+Processed 152000/179319 cores | total rows: 1005455
+Processed 154000/179319 cores | total rows: 1017455
+Processed 156000/179319 cores | total rows: 1029455
+Processed 158000/179319 cores | total rows: 1041455
+Processed 160000/179319 cores | total rows: 1053449
+Processed 162000/179319 cores | total rows: 1065449
+Processed 164000/179319 cores | total rows: 1077449
+Processed 166000/179319 cores | total rows: 1089443
+Processed 168000/179319 cores | total rows: 1101443
+Processed 170000/179319 cores | total rows: 1113443
+Processed 172000/179319 cores | total rows: 1125443
+Processed 174000/179319 cores | total rows: 1137431
+Processed 176000/179319 cores | total rows: 1149431
+Processed 178000/179319 cores | total rows: 1161425
+
+============================================================
+GLYCOSYLATION AUGMENTATION SUMMARY
+============================================================
+Cores processed:        179319
+Cores skipped:          2157
+Augmentations this run: 1062972
+Total rows in output:   1169339
+Atoms added/aug: mean=18.4, median=19.0, min=9, max=70
+Glyco/PKS ratio: median=0.22, max=0.75, above_cap=0.0%
+Wrote ../data/processed/pks_glycosylation_augmentations.parquet
+Wrote ../data/processed/pks_glycosylation_stats.json
+============================================================

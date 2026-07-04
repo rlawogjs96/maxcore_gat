@@ -1,0 +1,107 @@
+Resume: 200 cores skipped, 96778 remaining
+Processed 1000/96778 cores | rows: 4489
+Processed 2000/96778 cores | rows: 8439
+Processed 3000/96778 cores | rows: 12402
+Processed 4000/96778 cores | rows: 16359
+Processed 5000/96778 cores | rows: 20340
+Processed 6000/96778 cores | rows: 24331
+Processed 7000/96778 cores | rows: 28292
+Processed 8000/96778 cores | rows: 32269
+Processed 9000/96778 cores | rows: 36246
+Processed 10000/96778 cores | rows: 40175
+Processed 11000/96778 cores | rows: 44099
+Processed 12000/96778 cores | rows: 48032
+Processed 13000/96778 cores | rows: 51941
+Processed 14000/96778 cores | rows: 55869
+Processed 15000/96778 cores | rows: 59827
+Processed 16000/96778 cores | rows: 63783
+Processed 17000/96778 cores | rows: 67754
+Processed 18000/96778 cores | rows: 71716
+Processed 19000/96778 cores | rows: 75694
+Processed 20000/96778 cores | rows: 79639
+Processed 21000/96778 cores | rows: 83628
+Processed 22000/96778 cores | rows: 87587
+Processed 23000/96778 cores | rows: 91577
+Processed 24000/96778 cores | rows: 95546
+Processed 25000/96778 cores | rows: 99535
+Processed 26000/96778 cores | rows: 103454
+Processed 27000/96778 cores | rows: 107420
+Processed 28000/96778 cores | rows: 111402
+Processed 29000/96778 cores | rows: 115367
+Processed 30000/96778 cores | rows: 119350
+Processed 31000/96778 cores | rows: 123340
+Processed 32000/96778 cores | rows: 127302
+Processed 33000/96778 cores | rows: 131275
+Processed 34000/96778 cores | rows: 135262
+Processed 35000/96778 cores | rows: 139239
+Processed 36000/96778 cores | rows: 143239
+Processed 37000/96778 cores | rows: 147238
+Processed 38000/96778 cores | rows: 151238
+Processed 39000/96778 cores | rows: 155187
+Processed 40000/96778 cores | rows: 159130
+Processed 41000/96778 cores | rows: 163036
+Processed 42000/96778 cores | rows: 166983
+Processed 43000/96778 cores | rows: 170887
+Processed 44000/96778 cores | rows: 174832
+Processed 45000/96778 cores | rows: 178793
+Processed 46000/96778 cores | rows: 182747
+Processed 47000/96778 cores | rows: 186689
+Processed 48000/96778 cores | rows: 190667
+Processed 49000/96778 cores | rows: 194626
+Processed 50000/96778 cores | rows: 198615
+Processed 51000/96778 cores | rows: 202593
+Processed 52000/96778 cores | rows: 206585
+Processed 53000/96778 cores | rows: 210567
+Processed 54000/96778 cores | rows: 214559
+Processed 55000/96778 cores | rows: 218512
+Processed 56000/96778 cores | rows: 222453
+Processed 57000/96778 cores | rows: 226421
+Processed 58000/96778 cores | rows: 230374
+Processed 59000/96778 cores | rows: 234334
+Processed 60000/96778 cores | rows: 238311
+Processed 61000/96778 cores | rows: 242305
+Processed 62000/96778 cores | rows: 246259
+Processed 63000/96778 cores | rows: 250232
+Processed 64000/96778 cores | rows: 254209
+Processed 65000/96778 cores | rows: 258203
+Processed 66000/96778 cores | rows: 262170
+Processed 67000/96778 cores | rows: 266169
+Processed 68000/96778 cores | rows: 270169
+Processed 69000/96778 cores | rows: 274169
+Processed 70000/96778 cores | rows: 278128
+Processed 71000/96778 cores | rows: 282035
+Processed 72000/96778 cores | rows: 285941
+Processed 73000/96778 cores | rows: 289864
+Processed 74000/96778 cores | rows: 293779
+Processed 75000/96778 cores | rows: 297672
+Processed 76000/96778 cores | rows: 301508
+Processed 77000/96778 cores | rows: 305336
+Processed 78000/96778 cores | rows: 308953
+Processed 79000/96778 cores | rows: 312621
+Processed 80000/96778 cores | rows: 316303
+Processed 81000/96778 cores | rows: 320136
+Processed 82000/96778 cores | rows: 324048
+Processed 83000/96778 cores | rows: 327887
+Processed 84000/96778 cores | rows: 331805
+Processed 85000/96778 cores | rows: 335742
+Processed 86000/96778 cores | rows: 339532
+Processed 87000/96778 cores | rows: 343358
+Processed 88000/96778 cores | rows: 347262
+Processed 89000/96778 cores | rows: 351116
+Processed 90000/96778 cores | rows: 355004
+Processed 91000/96778 cores | rows: 358878
+Processed 92000/96778 cores | rows: 362807
+Processed 93000/96778 cores | rows: 366582
+Processed 94000/96778 cores | rows: 370242
+Processed 95000/96778 cores | rows: 374008
+Processed 96000/96778 cores | rows: 377790
+
+============================================================
+STACKED AUGMENTATION SUMMARY
+============================================================
+Cores processed:     96778
+Cores skipped:     378
+Augmentations:     380050
+Total rows:          380740
+Stack breakdown:     {'oxidation+glycosylation': 10315, 'c_methylation+halogenation': 77100, 'o_methylation+glycosylation': 100411, 'c_methylation+glycosylation': 106649, 'o_methylation+halogenation': 81451, 'oxidation+halogenation': 4124}
+============================================================

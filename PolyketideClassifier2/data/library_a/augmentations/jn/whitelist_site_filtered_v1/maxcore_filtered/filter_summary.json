@@ -1,0 +1,10 @@
+[
+  {
+    "id": "whitelist_site_filtered_v1",
+    "input": "/data/lukecarlate/MaxCore_GAT/PolyketideClassifier/data/library_a/augmentations/jn/whitelist_site_filtered_v1/augmentations.parquet",
+    "output": "/data/lukecarlate/MaxCore_GAT/PolyketideClassifier/data/library_a/augmentations/jn/whitelist_site_filtered_v1/maxcore_filtered/whitelist_site_filtered_v1.parquet",
+    "rows_in": 300,
+    "rows_out": 300,
+    "dropped": 0
+  }
+]

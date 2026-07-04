@@ -1,0 +1,83 @@
+{
+  "name": "glycosylation_glycosylation_2063763",
+  "pks_smiles": "C=CCC(=CC(CC=C)CC(C)C(O)C(OC)C(=O)C=CC(OC)C(O)C(CC)C(O)C(CC=C)C(O)C(C)C)C(=O)C(CC=C)C(O)C(C=C(O)C(O)C1OC1=O)CC",
+  "aug_smiles": "C=CCC(=CC(CC=C)CC(C)C(O)C(OC)C(=O)C=CC(OC)C(O)C(CC)C(O)C(CC=C)C(O)C(C)C)C(=O)C(CC=C)C(OC1OC(C)C(O)C(N(C)C)C1O)C(C=C(O)C(O)C1OC1=O)CC",
+  "figure": "data/case_study/training_aug/glycosylation_glycosylation_2063763.png",
+  "caption": [
+    "Post-PKS tailoring: glycosylation",
+    "Highlight: 1 core attachment site(s) | 13 product atom(s) in tailoring decoration + interface",
+    "",
+    "Sequence:",
+    "  (1) PKS core \u2014 60 heavy atoms; green = reactive site for tailoring",
+    "  (2) O-glycosidic condensation (aglycone\u2013O \u2014 sugar anomeric C, \u2212H\u2082O)",
+    "  \u2192 product (+12 tailoring atoms); green = added decoration + bond to core",
+    "",
+    "Training generator: 02b_generate_glycosylation_augmentations.py",
+    "Enzyme family: glycosyltransferases (GT)",
+    "JN3604IMT rule origin (cofactor-matched from tailoring rules TSV):",
+    "  \u2022 rule0009_01, cofactor GLUCOSYL_DONOR_CoF \u2014 enzymes: A0A0H3M5A8, A0QZ12, A2DSR8, A2DZE8, A2E3C6",
+    "  \u2022 rule0008_02, cofactor GLUCOSYL_ACCEPTOR_CoF \u2014 enzymes: B1NYI6, B1NYI7, B1NYI9, B1NYJ0, C7F8A4",
+    "Note: Biomimetic sugar library; JN glucosyl operators are scaffold-locked and do not fire on novel PKS aglycones"
+  ],
+  "core_atoms": 60,
+  "aug_atoms": 72,
+  "pks_labeled_atoms": 60,
+  "tailoring_atoms": 12,
+  "highlight_core_atoms": 1,
+  "highlight_aug_atoms": 13,
+  "source": "glycosylation",
+  "tailoring_class": "glycosylation",
+  "n_added_atoms": 12,
+  "triplet_id": 2063763,
+  "labeling": "Green = tailoring decoration + PKS attachment site (not full PKS backbone)",
+  "generator": "02b_generate_glycosylation_augmentations.py",
+  "mechanism": "O-glycosidic condensation (aglycone\u2013O \u2014 sugar anomeric C, \u2212H\u2082O)",
+  "enzyme_family": "glycosyltransferases (GT)",
+  "jn_note": "Biomimetic sugar library; JN glucosyl operators are scaffold-locked and do not fire on novel PKS aglycones",
+  "jn_cofactor_analog": [
+    "GLUCOSYL_DONOR_CoF",
+    "GLUCOSYL_ACCEPTOR_CoF"
+  ],
+  "jn_rule_samples": [
+    {
+      "rule": "rule0009_01",
+      "enzymes": [
+        "A0A0H3M5A8",
+        "A0QZ12",
+        "A2DSR8",
+        "A2DZE8",
+        "A2E3C6",
+        "A2EK20",
+        "A2ELE6",
+        "A5GFZ5"
+      ],
+      "cofactor": "GLUCOSYL_DONOR_CoF"
+    },
+    {
+      "rule": "rule0008_02",
+      "enzymes": [
+        "B1NYI6",
+        "B1NYI7",
+        "B1NYI9",
+        "B1NYJ0",
+        "C7F8A4",
+        "C9WPJ9",
+        "C9WPK1",
+        "P19449"
+      ],
+      "cofactor": "GLUCOSYL_ACCEPTOR_CoF"
+    }
+  ],
+  "sample_uniprot_ids": [
+    "A0A0H3M5A8",
+    "A0QZ12",
+    "A2DSR8",
+    "A2DZE8",
+    "A2E3C6",
+    "A2EK20",
+    "A2ELE6",
+    "A5GFZ5",
+    "B1NYI6",
+    "B1NYI7"
+  ]
+}

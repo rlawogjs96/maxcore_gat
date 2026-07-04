@@ -1,0 +1,79 @@
+{
+  "inputs": [
+    "../data/processed/libraries/library_a/pks_library_a_bulk_no_stereo_SMILES.txt"
+  ],
+  "gen": 1,
+  "max_augs": 6,
+  "ruleset": "PKS_TAILORING_WHITELIST_SITE_FILTERED_V1",
+  "dataset_version": "whitelist_site_filtered_v1",
+  "allowed_parent_rules": [
+    "rule0002",
+    "rule0003",
+    "rule0004",
+    "rule0009",
+    "rule0011",
+    "rule0024",
+    "rule0042",
+    "rule0043"
+  ],
+  "edit_quotas": {
+    "halogenation": 1,
+    "methylation": 1,
+    "o_methylation": 1,
+    "oxidation": 2,
+    "acylation": 1
+  },
+  "redox_quota": false,
+  "redox_tailoring_classes": [
+    "carbonyl_reduction",
+    "alcohol_oxidation"
+  ],
+  "selection_candidate_tailoring_class_counts": {
+    "alcohol_oxidation": 26725,
+    "c_methylation": 197527,
+    "carbonyl_reduction": 26700,
+    "glycosylation": 38078,
+    "hetero_methylation": 38673,
+    "hydroxylation_proxy": 209468,
+    "acyl_transfer": 2033,
+    "beta_keto_acid_decarboxylation": 3059
+  },
+  "selection_kept_tailoring_class_counts": {
+    "c_methylation": 7789,
+    "hetero_methylation": 18595,
+    "hydroxylation_proxy": 18976,
+    "glycosylation": 9415,
+    "acyl_transfer": 2033,
+    "beta_keto_acid_decarboxylation": 3059,
+    "alcohol_oxidation": 121,
+    "carbonyl_reduction": 12
+  },
+  "batch_size_setting": 10000,
+  "triplet_id_start": 31000000,
+  "this_batch": {
+    "cores_processed": 10000,
+    "cores_successful": 10000,
+    "cores_skipped": 0,
+    "augmentations_generated": 60000
+  },
+  "cumulative": {
+    "total_augmentations": 6000000,
+    "total_skipped": 0
+  },
+  "this_batch_skip_reasons": {
+    "no_products": 0,
+    "no_tailoring_kept": 0,
+    "rdkit_error": 0
+  },
+  "this_batch_augs_per_core": {
+    "mean": 6.0,
+    "median": 6.0,
+    "max": 6
+  },
+  "this_batch_atoms_added": {
+    "mean": 2.5282833333333334,
+    "median": 1.0,
+    "min": -3,
+    "max": 11
+  }
+}

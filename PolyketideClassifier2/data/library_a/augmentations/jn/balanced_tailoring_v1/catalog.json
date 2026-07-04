@@ -1,0 +1,58 @@
+{
+  "catalog_parquet": "/data/lukecarlate/MaxCore_GAT/PolyketideClassifier/data/library_a/augmentations/jn/balanced_tailoring_v1/catalog.parquet",
+  "n_rows": 159,
+  "n_unique_cores": 44,
+  "n_unique_triplets": 159,
+  "by_source": [
+    {
+      "id": "jn_whitelist",
+      "rows_in_filtered": 289,
+      "rows_in_catalog": 9,
+      "row_fraction": 0.03,
+      "oversample_factor": 1
+    },
+    {
+      "id": "glycosylation",
+      "rows_in_filtered": 264,
+      "rows_in_catalog": 13,
+      "row_fraction": 0.05,
+      "oversample_factor": 1
+    },
+    {
+      "id": "stacked",
+      "rows_in_filtered": 165,
+      "rows_in_catalog": 8,
+      "row_fraction": 0.05,
+      "oversample_factor": 1
+    },
+    {
+      "id": "sequential",
+      "rows_in_filtered": 194,
+      "rows_in_catalog": 10,
+      "row_fraction": 0.05,
+      "oversample_factor": 1
+    },
+    {
+      "id": "glycosylation_heavy",
+      "rows_in_filtered": 55,
+      "rows_in_catalog": 55,
+      "row_fraction": 1.0,
+      "oversample_factor": 1
+    },
+    {
+      "id": "sequential_heavy",
+      "rows_in_filtered": 64,
+      "rows_in_catalog": 64,
+      "row_fraction": 1.0,
+      "oversample_factor": 1
+    }
+  ],
+  "source_counts": {
+    "sequential_heavy": 64,
+    "glycosylation_heavy": 55,
+    "glycosylation": 13,
+    "sequential": 10,
+    "synthetic_JN_tailoring": 9,
+    "stacked": 8
+  }
+}

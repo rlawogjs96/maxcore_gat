@@ -1,0 +1,69 @@
+{
+  "catalog_parquet": "/data/lukecarlate/MaxCore_GAT/PolyketideClassifier/data/library_a/augmentations/jn/redox_hydroxylation_enriched_v1_1/catalog.parquet",
+  "n_rows": 1176,
+  "n_unique_cores": 200,
+  "source_counts": {
+    "synthetic_JN_tailoring": 1143,
+    "sequential_heavy": 16,
+    "glycosylation_heavy": 14,
+    "stacked": 3
+  },
+  "tailoring_burden_counts": {
+    "small": 1142,
+    "multi_step": 19,
+    "large": 15
+  },
+  "tailoring_class_counts": {
+    "alcohol_oxidation": 302,
+    "carbonyl_reduction": 265,
+    "hydroxylation_proxy": 233,
+    "hetero_methylation": 201,
+    "c_methylation": 142,
+    "None": 14,
+    "glycosylation+c_methylation+c_methylation+glycosylation+glycosylation+glycosylation": 2,
+    "oxidation+glycosylation+glycosylation+glycosylation+o_methylation+o_methylation": 1,
+    "glycosylation+c_methylation+glycosylation+glycosylation+o_methylation+acylation": 1,
+    "c_methylation+glycosylation+glycosylation+acylation": 1,
+    "o_methylation+c_methylation+glycosylation+c_methylation+acylation+glycosylation": 1,
+    "glycosylation+glycosylation+acylation+o_methylation+glycosylation+glycosylation": 1,
+    "glycosylation+glycosylation+glycosylation": 1,
+    "o_methylation+glycosylation+glycosylation+acylation+acylation+glycosylation": 1,
+    "glycosylation+glycosylation+o_methylation+c_methylation+glycosylation+acylation": 1,
+    "glycosylation+glycosylation+glycosylation+o_methylation": 1,
+    "glycosylation+acylation+c_methylation+oxidation+glycosylation+o_methylation": 1,
+    "acylation+glycosylation+c_methylation+glycosylation+c_methylation+acylation": 1,
+    "glycosylation+glycosylation+glycosylation+c_methylation+o_methylation+c_methylation": 1,
+    "glycosylation+glycosylation+glycosylation+o_methylation+o_methylation+glycosylation": 1,
+    "glycosylation+c_methylation+glycosylation+acylation+o_methylation+c_methylation": 1,
+    "c_methylation+glycosylation": 1,
+    "c_methylation+halogenation": 1,
+    "o_methylation+glycosylation": 1
+  },
+  "parent_rule_counts": {
+    "rule0002": 302,
+    "rule0003": 265,
+    "rule0004": 233,
+    "rule0011": 201,
+    "rule0043": 142,
+    "None": 33
+  },
+  "n_added_atoms": {
+    "min": 0.0,
+    "median": 1.0,
+    "p90": 1.0,
+    "max": 64.0,
+    "bins": {
+      "negative": 0,
+      "zero": 567,
+      "small_1_2": 576,
+      "medium_3_6": 0,
+      "large_7_plus": 33
+    }
+  },
+  "embedded_tailoring_atom_indices": {
+    "missing_rows": 33,
+    "empty_embedded_rows": 0,
+    "mean_len": 0.9804421768707483,
+    "median_len": 1.0
+  }
+}
